@@ -9,3 +9,50 @@ Para el correcto funcionamiento de la dirección, cada rueda delantera tiene que
 # Simulación de un coche con dirección de Ackerman
 
 Para simular el vehículo vamos a usar el simulador [Gazebo](https://gazebosim.org/home). 
+
+## CitySim
+Como primera toma de contacto, voy a tratar de hacer funcionar el mundo de [citySim](https://github.com/osrf/citysim).
+
+Para usarlo:
+
+Nos descargamos el repositorio de citySim
+
+Dentro del directorio raíz del repositorio hacemos:
+```
+mkdir build
+cd build
+cmake ..
+make install
+```
+
+Tras tratar de compilar el repositorio, falla con este error:
+```
+CMake Error at CMakeLists.txt:29 (find_package):
+  Could not find a configuration file for package "gazebo" that is compatible
+  with requested version "9".
+
+  The following configuration files were considered but not accepted:
+
+    /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake, version: 11.10.2
+    /lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake, version: 11.10.2
+```
+Como vemos, citySim requiere de tener gazebo version 9 instalado. Parece no aceptar gazebo 11 (instalado).
+
+Antes de instalar gazebo 9, he tratado de modificar la parte del _CMakeLists.txt_ en la cual se establece la versión requerida de Gazebo.
+Cambiando _find_package(gazebo 9 REQUIRED)_ por _find_package(gazebo 11 REQUIRED)_
+
+El resultado es:
+```
+/home/vidi/tfg/citysim/plugins/TrafficLightsGUIPlugin.cc: In member function ‘void gazebo::TrafficLightsGUIPlugin::OnKeyPress(ConstAnyPtr&)’:
+/home/vidi/tfg/citysim/plugins/TrafficLightsGUIPlugin.cc:80:52: error: incomplete type ‘gazebo::common::Color’ used in nested name specifier
+   80 |   auto red = std::make_pair(gazebo::common::Color::Red, "red");
+```
+No compila. Gazebo 11 no sigue la sintaxis debida. Para solucionar esto, hay que modificar el código de citysim.
+
+
+
+Para actualizar el mundo de ejemplo, ejecutamos el generador del mundo:
+```
+cd worlds
+erb simple_city.world.erb > simple_city.world
+```
