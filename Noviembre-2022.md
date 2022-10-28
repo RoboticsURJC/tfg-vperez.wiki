@@ -8,4 +8,4 @@ Para el correcto funcionamiento de la dirección, cada rueda delantera tiene que
 
 # Simulación de un coche con dirección de Ackerman
 
-Para simular el vehículo vamos a usar el famoso simulador [Gazebo](https://gazebosim.org/home). 
+Para simular el vehículo vamos a usar el simulador [Gazebo](https://gazebosim.org/home). 
