@@ -62,7 +62,7 @@ Como el fallo, en principio, lo da en el plugin del semáforo, voy a intentar ha
 Este paquete es muy viejo (Se hizo para ubuntu 16.04 y Ros1 Kinetic). En principio la demo corre en un docker. El nvidia-docker que requiere, además está deprecated.
 Hay que modificarlo:
 - Necesito la descripción del modelo: Se encuentra en **/prius_description** (Además tiene los modelos de cada parte por separado)
-- Necesito un plugin que sea capaz de leer de un topic un cierto formato de mensaje M que mueva en el mundo de gazebo cada joint: En principio, hay uno en **/car_demo/plugins** (Habrá que extraerlo de ahí y aprender a usarlo/modificarlo para gazebo11).
+- Necesito un plugin que sea capaz de leer de un topic un cierto formato de mensaje M que mueva en el mundo de gazebo cada joint: En principio, hay uno en **/car_demo/plugins** (Habrá que extraerlo de ahí y aprender a usarlo/modificarlo para gazebo11 y ros2).
 - Necesito el formato de mensaje M: Este se encuentra en **/prius_msgs**.
 - Necesito un launcher que lanze tanto el modelo del coche, como los plugins necesarios.
 
@@ -75,3 +75,5 @@ Creamos el paquete de ROS2 con:
 `
 ros2 pkg create "CarSim2" --dependencies rclcpp"
 `
+Un gran reto es conseguir mover el coche en gazebo11 usando los topics de ROS2.
+El plugin existente está hecho para ROS1 y es extenso. Además usa la API de gazebo9.
