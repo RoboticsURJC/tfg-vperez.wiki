@@ -68,7 +68,7 @@ Hay que modificarlo:
 
 El reto aquí reside en conseguir hacer funcionar un paquete bastante antiguo, en Ubuntu 22.04 ROS2 Humble y gazebo11. (Todo actualizado).
 
-Para crear el nuevo paquete, he usado esta [fuente](https://automaticaddison.com/organizing-files-and-folders-inside-a-ros-2-package/) para hacerme a la idea de cómo es un paquete bien estructurado en ROS2.
+Para crear el nuevo paquete, he usado esta [fuente](https://automaticaddison.com/organizing-files-and-folders-inside-a-ros-2-package/) y [fuente](https://automaticaddison.com/how-to-load-a-world-file-into-gazebo-ros-2/) para hacerme a la idea de cómo es un paquete bien estructurado en ROS2.
 
 Creamos el paquete de ROS2 con:  
 
