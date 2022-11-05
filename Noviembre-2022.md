@@ -59,11 +59,11 @@ erb simple_city.world.erb > simple_city.world
 
 ## Solo el [Toyota](https://github.com/osrf/car_demo) de CitySim
 Como el fallo, en principio, lo da en el plugin del semáforo, voy a intentar hacer funcionar el paquete del coche sin más.
-Este paquete es muy viejo (Se hizo para ubuntu 16.04). En principio la demo corre en un docker. El nvidia-docker que requiere, además está deprecated.
+Este paquete es muy viejo (Se hizo para ubuntu 16.04 y Ros1 Kinetic). En principio la demo corre en un docker. El nvidia-docker que requiere, además está deprecated.
 Hay que modificarlo:
 - Necesito la descripción del modelo: Se encuentra en **/prius_description** (Además tiene los modelos de cada parte por separado)
 - Necesito un plugin que sea capaz de leer de un topic un cierto formato de mensaje M que mueva en el mundo de gazebo cada joint: En principio, hay uno en **/car_demo/plugins** (Habrá que extraerlo de ahí y aprender a usarlo/modificarlo para gazebo11).
 - Necesito el formato de mensaje M: Este se encuentra en **/prius_msgs**.
 - Necesito un launcher que lanze tanto el modelo del coche, como los plugins necesarios.
 
-El reto aquí reside en conseguir hacer funcionar un paquete bastante antiguo en Ubuntu 22.04 Ros2 Humble y gazebo11. (Todo actualizado).
+El reto aquí reside en conseguir hacer funcionar un paquete bastante antiguo, en Ubuntu 22.04 ROS2 Humble y gazebo11. (Todo actualizado).
