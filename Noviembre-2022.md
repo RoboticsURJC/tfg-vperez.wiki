@@ -70,7 +70,8 @@ El reto aquí reside en conseguir hacer funcionar un paquete bastante antiguo, e
 
 Para crear el nuevo paquete, he usado esta [fuente](https://automaticaddison.com/organizing-files-and-folders-inside-a-ros-2-package/) para hacerme a la idea de cómo es un paquete bien estructurado en ROS2.
 
-Creamos el paquete de ROS2 con:
+Creamos el paquete de ROS2 con:  
+
 `
 ros2 pkg create "CarSim2" --dependencies rclcpp"
 `
