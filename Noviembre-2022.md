@@ -73,7 +73,7 @@ Para crear el nuevo paquete, he usado esta [fuente](https://automaticaddison.com
 Creamos el paquete de ROS2 con:  
 
 `
-ros2 pkg create "CarSim2" --dependencies rclcpp"
+ros2 pkg create "car_sim2" --dependencies rclcpp"
 `
 Un gran reto es conseguir mover el coche en gazebo11 usando los topics de ROS2.
 El plugin existente está hecho para ROS1 y es extenso. Además usa la API de gazebo9.
