@@ -56,3 +56,7 @@ Para actualizar el mundo de ejemplo, ejecutamos el generador del mundo:
 cd worlds
 erb simple_city.world.erb > simple_city.world
 ```
+
+## Solo el [Toyota](https://github.com/osrf/car_demo) de CitySim
+Como el fallo, en principio, lo da en el plugin del semáforo, voy a intentar hacer funcionar el paquete del coche sin más.
+Este paquete es muy viejo (Se hizo para ubuntu 16.04). En principio la demo corre en un docker. El nvidia-docker que requiere, además está deprecated.
