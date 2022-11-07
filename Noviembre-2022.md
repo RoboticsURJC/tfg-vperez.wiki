@@ -77,3 +77,14 @@ ros2 pkg create "car_sim2" --dependencies rclcpp"
 `
 Un gran reto es conseguir mover el coche en gazebo11 usando los topics de ROS2.
 El plugin existente está hecho para ROS1 y es extenso. Además usa la API de gazebo9.
+
+Para convertir un .urdf a .sdf
+sudo gz sdf -p prius.urdf > prius.sdf
+
+para que me lo admita gazebo:
+models/nombres/
+
+model.sdf
+model.config
+
+
