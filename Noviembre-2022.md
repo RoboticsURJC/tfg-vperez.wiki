@@ -133,3 +133,18 @@ Problemas de links
 EN CAMBIO VOLVI A LANZARLO Y SI FUNCIONO.
 PARECE IR PERFECTO...
 ![image](https://user-images.githubusercontent.com/56694109/201399939-58d53c3c-ab93-4e30-93ce-0c961ae95ab9.png)
+
+Ahora quiero ver como mover el robot mediante topics:
+        Node(
+            package="car_demo",
+            executable="prius_teleop_keyboard.py",
+            name="prius_teleop",
+            prefix=["xterm -hold -e"],
+            output="screen",
+        ),
+
+veo esta parte en el launch. Este programa en python sirve para teleoperarlo mediante las teclas. Voy a  ver como funciona.
+
+
+Formato del mensaje:
+
