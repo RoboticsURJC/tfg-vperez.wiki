@@ -88,3 +88,48 @@ model.sdf
 model.config
 https://github.com/NovoG93/car_demo
 
+## Probando la nueva version a ver
+
+De momento he necesitado bajarme Xacro https://github.com/ros/xacro/tree/hydro-devel
+Esto si funciona a la primera. No he necesitado hacer el vcs import.
+![image](https://user-images.githubusercontent.com/56694109/201398606-67d2cc49-6828-4b5a-91d4-3a1afbe0b2ad.png)
+
+Problema:
+![image](https://user-images.githubusercontent.com/56694109/201398803-d6775baf-f35b-44a1-9a1e-6885cbd90536.png)
+El robot no aparece en gazebo y muchos errores:
+Traceback (most recent call last):
+  File "/opt/ros/humble/lib/python3.10/site-packages/launch/actions/execute_local.py", line 545, in __execute_process
+    transport, self._subprocess_protocol = await async_execute_process(
+  File "/opt/ros/humble/lib/python3.10/site-packages/osrf_pycommon/process_utils/async_execute_process_asyncio/impl.py", line 139, in async_execute_process
+    transport, protocol = await _async_execute_process_nopty(
+  File "/opt/ros/humble/lib/python3.10/site-packages/osrf_pycommon/process_utils/async_execute_process_asyncio/impl.py", line 45, in _async_execute_process_nopty
+    transport, protocol = await loop.subprocess_exec(
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 1667, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+  File "/usr/lib/python3.10/asyncio/unix_events.py", line 207, in _make_subprocess_transport
+    transp = _UnixSubprocessTransport(self, protocol, args, shell,
+  File "/usr/lib/python3.10/asyncio/base_subprocess.py", line 36, in __init__
+    self._start(args=args, shell=shell, stdin=stdin, stdout=stdout,
+  File "/usr/lib/python3.10/asyncio/unix_events.py", line 799, in _start
+    self._proc = subprocess.Popen(
+  File "/usr/lib/python3.10/subprocess.py", line 969, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.10/subprocess.py", line 1845, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'xterm'
+
+Problemas de links
+[rviz2-2]          at line 93 in ./src/buffer_core.cpp
+[rviz2-2] Warning: Invalid frame ID "front_right_wheel" passed to canTransform argument source_frame - frame does not exist
+[rviz2-2]          at line 93 in ./src/buffer_core.cpp
+[rviz2-2] Warning: Invalid frame ID "rear_left_wheel" passed to canTransform argument source_frame - frame does not exist
+[rviz2-2]          at line 93 in ./src/buffer_core.cpp
+[rviz2-2] Warning: Invalid frame ID "rear_right_wheel" passed to canTransform argument source_frame - frame does not exist
+[rviz2-2]          at line 93 in ./src/buffer_core.cpp
+[rviz2-2] Warning: Invalid frame ID "steering_wheel" passed to canTransform argument source_frame - frame does not exist
+[rviz2-2]          at line 93 in ./src/buffer_core.cpp
+
+
+EN CAMBIO VOLVI A LANZARLO Y SI FUNCIONO.
+PARECE IR PERFECTO...
+![image](https://user-images.githubusercontent.com/56694109/201399939-58d53c3c-ab93-4e30-93ce-0c961ae95ab9.png)
