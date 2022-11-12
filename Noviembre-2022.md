@@ -204,12 +204,12 @@ float64 brake
 Dirección: valores de -1 a 1 . 1 es girado al máximo a la izquierda
 ```
 float64 steer
-``
-Caja de cambios, puede tener diferentes valores:
-NO_COMMAND no cambiamos nada
-NEUTRAL punto muerto
-FORWARD marcha adelante
-REVERSE marcha atrás
+``` 
+Caja de cambios, puede tener diferentes valores:  
+- NO_COMMAND no cambiamos nada
+- NEUTRAL punto muerto
+- FORWARD marcha adelante
+- REVERSE marcha atrás
 ```
 uint8 shift_gears
 ```
