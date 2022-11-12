@@ -162,3 +162,54 @@ uint8 FORWARD=2
 uint8 REVERSE=3
 
 uint8 shift_gears
+
+
+# Búsquedas de debilidades y fortalezas del paquete car_demo nuevo
+
+## Sensores a bordo
+![image](https://user-images.githubusercontent.com/56694109/201484161-a1bdc83b-4a2f-44cd-b47c-347c0f785d59.png)
+### Sonar:
+4 adelante y 4 atrás. Sólo "ven" aquello por delante y por detrás del coche a una distancia máxima de 4m.
+Al ser de tipo sonar, tienen un cono de detección.
+
+### Láser:
+Posee 3 sensores. De los cuales solo parece funcionar el centerLaser. Este es un lidar 360º. 
+Pero tiene puntos ciegos:
+El haz del láser parece provenir del techo del vehículo. Esto hace que el techo haga cierta oclusión de los objetos más cercanos al vehículo.
+Situación real aparcamiento:
+![image](https://user-images.githubusercontent.com/56694109/201484832-3a5db1fc-6499-42d9-9834-f09d01b7cae1.png)
+Visión del lidar:
+![image](https://user-images.githubusercontent.com/56694109/201484861-abda2b44-c3a2-4f04-9533-039e00e6a64f.png)
+Para coches puede valer. Pero si el obstáculo es más bajo, no lo puede detectar.
+Además no tiene sónar laterales. ¿Debería incorporarlos?
+Los únicos sensores que sí lo ven son las cámaras de los espejos. ¿Por medio de visión y YOLO o similares será capaz de detectar obstáculos bajos a los laterales?
+
+### Cámaras:
+4 cámaras: Frontal, trasera, retrovisor derecho, retrovisor izquierdo. 
+
+
+## Control del vehículo
+
+Este paquete, tiene un plugin que toma los mensajes del topic __/prius/control__ y hace mover el modelo en el simulador. 
+Es decir, para controlar el coche, necesitamos publicar mensajes en ese topic. Los mensajes de control tienen los siguientes campos:
+
+Acelerador: valores de 0 a 1
+```
+float64 throttle 
+```
+Freno: valores de 0 a 1
+```
+float64 brake
+```
+Dirección: valores de -1 a 1 . 1 es girado al máximo a la izquierda
+```
+float64 steer
+``
+Caja de cambios, puede tener diferentes valores:
+NO_COMMAND no cambiamos nada
+NEUTRAL punto muerto
+FORWARD marcha adelante
+REVERSE marcha atrás
+```
+uint8 shift_gears
+```
