@@ -130,6 +130,8 @@ Problemas de links
 [rviz2-2]          at line 93 in ./src/buffer_core.cpp
 
 
+COSAS APRENDIDAS: No usar repos antiguos desactualizados y abandonados
+
 EN CAMBIO VOLVI A LANZARLO Y SI FUNCIONO.
 PARECE IR PERFECTO...
 ![image](https://user-images.githubusercontent.com/56694109/201399939-58d53c3c-ab93-4e30-93ce-0c961ae95ab9.png)
@@ -213,3 +215,9 @@ Caja de cambios, puede tener diferentes valores:
 ```
 uint8 shift_gears
 ```
+
+# Pensando en el modelo software de la solución
+El software debe comprenderse de varios módulos:
+- Uno que convierta los datos de los sensores en información relevante para el sistema. (Percepción)
+- Uno que en función de lo conocido planifique las maniobras. (Deliberación)
+- Uno que se encargue de orquestar los actuadores obedeciendo al módulo deliberativo (Actuación)
