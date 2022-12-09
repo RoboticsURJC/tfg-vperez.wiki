@@ -130,10 +130,9 @@ Problemas de links
 [rviz2-2]          at line 93 in ./src/buffer_core.cpp
 
 
-COSAS APRENDIDAS: No usar repos antiguos desactualizados y abandonados
+cosas aprendidas: No usar repos antiguos desactualizados y abandonados
 
-EN CAMBIO VOLVI A LANZARLO Y SI FUNCIONO.
-PARECE IR PERFECTO...
+Volví a arrancarlo y arrancó...
 ![image](https://user-images.githubusercontent.com/56694109/201399939-58d53c3c-ab93-4e30-93ce-0c961ae95ab9.png)
 
 Ahora quiero ver como mover el robot mediante topics:
