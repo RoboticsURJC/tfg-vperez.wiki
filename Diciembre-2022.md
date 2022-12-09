@@ -7,5 +7,8 @@ Antes de comenzar a realizar mi propio software, he investigado en papers de int
 * No hay una solución global y robusta. Muchas de ellas se basan en que adelante-atrás exista otro vehículo o demás referencias.
 
 
-
-## 
+# Nuevo método:
+Se me ha ocurrido una posible forma de generar una curva para colocar un vehículo no holonómico en casi cualquier espacio, teniendo en cuenta las posibles configuraciones y colisiones.
+Presentación del método:
+Consiste en generar nodos partiendo del punto de origen. Los nodos contienen información de posición y orientación en el plano _(x,y, theta)_ y el ángulo de la dirección en ese momento.
+El objetivo es expandir cada nodo según el espacio de configuraciones y utilizar un algoritmo de búsqueda con costes y eurística, como A* para encontrar la manera más eficiente y directa de encarar el aparcamiento. Además de eliminar los nodos que llevarían al vehículo a una posible colisión. El algoritmo finaliza cuando un nodo tiene una trayectoria posible para llegar al nodo final con la configuración necesaria (x,y,theta) que requiere la posición de la plaza de aparcamiento.
