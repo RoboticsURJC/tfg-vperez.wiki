@@ -1,6 +1,17 @@
-# Indagando el estado del arte
-Antes de comenzar a realizar mi propio software, he investigado en papers de internet. De ellos he extraído conceptos varios. 
-* Hay gente que afirma que su método funciona pero no aporta pruebas.
+# Buscando una manera de realizar trayectorias conforme al modelo Ackermann
+Las trayectorias que puede realizar un vehículo con dirección de Ackermann están bastante restringidas y su cálculo es complejo. Esto es debido a que no es un sistema holonómico. Antes de probar o inventar métodos es interesante ver el estado del arte y ver como otros lo han solucionado, si así fuera.
+Por ejemplo, haciendo uso de Google Schoolar conseguí acceso a los siguientes papers:
+
+
+
+
+El que resultó ser más relevante para mi fue:
+
+
+Este paper publicado en ieee y presentado en la ICRA de 2021, explica la creación teórica de un algoritmo de planificación de trayectorias para sistemas no holonómicos de tipo Ackermann. 
+
+
+De ellos he extraído conceptos varios. 
 * Métodos matemáticos complejos que aplican en espacios sin obstáculos complejos.
 * Algunos métodos no son generales: Solo para un tipo de aparcamiento concreto en un entorno concreto y obstáculos de forma concreta.
 * La mayoría de los métodos generan trayectorias si el aparcamiento se puede hacer de una vez, sin maniobrar demasiado.
