@@ -6,7 +6,7 @@ Por ejemplo, haciendo uso de Google Schoolar conseguí acceso a los siguientes p
 * [Towards an Online RRT-based Path Planning Algorithm for Ackermann-steering Vehicles](https://ieeexplore.ieee.org/abstract/document/9561207/?casa_token=pbNQVC33X8gAAAAA:SHs1f-EdQx7E0yhUxFKWZEmXadxV2RFnvD-h_4j2VchRtUTPI8SJzzXrKg6jZ30068segmEG1Q)
 * [Real time Ackerman steering angle control for self-driving car autonomous navigation](https://ieeexplore.ieee.org/abstract/document/8981710/?casa_token=vccUnmGpbg4AAAAA:7Vwavo0-Hr-kSe2ofQwYay44Ce3SqONALdDMRmFNBiG2T1HHIZSk4UyHlly_OdLF0rhq4wlI5g)
 * [Automatic parking path optimization based on bezier curve fitting](https://ieeexplore.ieee.org/abstract/document/6308145/?casa_token=nzi3siGHp0UAAAAA:KH7lnWb1HzgqeZ3OW8yE1S40XapnuMy0hfO637lc11C28rWZMgUbB3Z3t0KtZkVFgMmvoXjCGA)
-* [A local planner for Ackermann-driven vehicles in ROS SBPL](A local planner for Ackermann-driven vehicles in ROS SBPL)
+* [A local planner for Ackermann-driven vehicles in ROS SBPL](https://ieeexplore.ieee.org/abstract/document/7359518/)
 * [Modelling Autonomous Parallel Parking Procedure for Car-like Robot Avrora Unior in Gazebo Simulator](https://alife-robotics.co.jp/members2020/icarob/data/html/data/OS/OS18/OS18-1.pdf)
 
 El que resultó ser más relevante para mi fue:
