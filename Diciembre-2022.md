@@ -50,3 +50,9 @@ Donde a es la coordenada x del centro y b es la coordenada y. r corresponde con 
 Aquí está el primer círculo que he generado usando la librería simbólica:
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/3668811641aa02fa14b40617f99a6aca3520e482/img/FirstCircle.png)
 
+Intersección de 2 circunferencias. La intersección de 2 circunferencias puede no existir, ser 2 puntos o ser infinitos puntos.
+Por la naturaleza de nuestro problema, sí o sí será el segundo caso. 
+Para hallar la intersección entre dos funciones debemos resolver el sistema de ecuaciones que forman las ecuaciones de ambas.
+Si por ejemplo restamos la ec2 a la ec1, eliminamos los términos elevados al cuadrado y obtenemos la ecuación de la cuerda de circunferencia que pasa por ambos puntos.
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/e944ac9a4d3678aa423133fcf809a003405c3902/img/LineIntersection.png)
+
