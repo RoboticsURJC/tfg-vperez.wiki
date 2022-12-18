@@ -41,5 +41,10 @@ Los nodos hijos serán aquellos a una distancia R del nodo anterior (distancia p
 Nos apoyaremos en el modelo matemático de la circunferencia. En concreto en la ecuación general de la circunferencia.
 Para realizar esto simbólicamente y parametrizado, usaremos la librería de Sympy que permite realizar ecuaciones simbólicas como se haría en Matlab. Esto nos permite definir las ecuaciones con los literales x e y y realizar diversas operaciones algebraicas.
 
+Para expresar la circunferencia en forma matemática en un ordenador la más sencilla de desarrollar con esta librería sería:
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/79f5068346a0d04d2c913759a9b84afc854d9291/img/CircleEc.png)
+Donde a es la coordenada x del centro y b es la coordenada y. r corresponde con el radio deseado.
+
 Aquí está el primer círculo que he generado usando la librería simbólica:
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/3668811641aa02fa14b40617f99a6aca3520e482/img/FirstCircle.png)
+
