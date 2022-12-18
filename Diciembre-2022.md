@@ -40,4 +40,6 @@ Los nodos hijos serán aquellos a una distancia R del nodo anterior (distancia p
 **¿Cómo hallar los puntos de intersección**
 Nos apoyaremos en el modelo matemático de la circunferencia. En concreto en la ecuación general de la circunferencia.
 Para realizar esto simbólicamente y parametrizado, usaremos la librería de Sympy que permite realizar ecuaciones simbólicas como se haría en Matlab. Esto nos permite definir las ecuaciones con los literales x e y y realizar diversas operaciones algebraicas.
- 
+
+Aquí está el primer círculo que he generado usando la librería simbólica:
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/d1a9f330f1b2d44678b38cc76d7ee73409282adf/img/FirstParametricCircle.png)
