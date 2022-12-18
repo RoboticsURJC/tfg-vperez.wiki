@@ -56,3 +56,6 @@ Para hallar la intersección entre dos funciones debemos resolver el sistema de 
 Si por ejemplo restamos la ec2 a la ec1, eliminamos los términos elevados al cuadrado y obtenemos la ecuación de la cuerda de circunferencia que pasa por ambos puntos.
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/e944ac9a4d3678aa423133fcf809a003405c3902/img/LineIntersection.png)
 
+Ahora, como nos interesa obtener los dos puntos, debemos substituir la ecuación obtenida mediante la resta, en alguna de las dos ecuaciones de la circunferencia para obtener los puntos. Por ejemplo usaré la circunferencia 1.  
+
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/a6f32adf6fe7413d0a4f02434a6103e7ce18a25c/img/PointExtraction.png)
