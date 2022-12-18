@@ -30,3 +30,14 @@ El objetivo es expandir cada nodo según el espacio de configuraciones y utiliza
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/bf6fc729b1bbd5a687e7277117c778bc8ba8b294/img/NewMethod.jpeg)
 
 
+  
+# Comenzando con el algoritmo de planificación de rutas Ackermann
+## Expansión de nodos 
+Como este algoritmo consiste en una secuencia de nodos alcanzables, necesitamos posicionar esos nodos según las restricciones del modelo en cuestión. En esta parte se requiere de la mayor precisión matemática para asegurar que los nodos hijo generados son posibles de alcanzar en el momento t+1.
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/5009e95f402690f6e7beb18236d0d6206a344297/img/childs.jpg)
+Para ello nos basamos en el modelo geométrico del movimiento con dirección de Ackermann.
+Los nodos hijos serán aquellos a una distancia R del nodo anterior (distancia pequeña a poder ser) y que cumplan la trayectoria para un ángulo de giro dado. En términos geométricos. La intersección entre la circunferencia de radio R y la circunferencia de la trayectoria para ese ángulo.
+**¿Cómo hallar los puntos de intersección**
+Nos apoyaremos en el modelo matemático de la circunferencia. En concreto en la ecuación general de la circunferencia.
+Para realizar esto simbólicamente y parametrizado, usaremos la librería de Sympy que permite realizar ecuaciones simbólicas como se haría en Matlab. Esto nos permite definir las ecuaciones con los literales x e y y realizar diversas operaciones algebraicas.
+ 
