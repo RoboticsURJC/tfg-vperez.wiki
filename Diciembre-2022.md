@@ -59,3 +59,7 @@ Si por ejemplo restamos la ec2 a la ec1, eliminamos los términos elevados al cu
 Ahora, como nos interesa obtener los dos puntos, debemos substituir la ecuación obtenida mediante la resta, en alguna de las dos ecuaciones de la circunferencia para obtener los puntos. Por ejemplo usaré la circunferencia 1.  
 
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/a6f32adf6fe7413d0a4f02434a6103e7ce18a25c/img/PointExtraction.png)
+
+### Hallar los puntos de giro del vehículo
+Los puntos de giro dependerán de la geometría del coche y el ángulo de dirección dado en ese instante. Se definen como la intersección de la recta que contiene el eje trasero con la recta perpendicular de la rueda.
+Esto es sencillo calcular de forma simbólica con el mismo planteamiento anterior. 
