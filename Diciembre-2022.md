@@ -86,4 +86,13 @@ Para eso debemos conocer el largo de ese arco de circunferencia.
 Sabiendo el punto de inicio (0,0) ,el punto final (x,y) del hijo y el tamaño de la circunferencia se puede extraer el largo del arco.
 Se busca conocer el ángulo que forman los dos puntos y eso es dividido por 360. Eso se multiplica por el diámetro total de la circunferencia y ya obtenemos el largo correcto.
 Hagamos una prueba:
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/ee52c5dda33a3ef09fa85a768f37d24339ce0f88/img/costs_v1.png)
+
+#### Problema: Diferencia muy ligera en los costes usando el largo del arco de circunferencia como coste
+Como vemos en la imagen anterior, el arco de circunferencia es ligeramente más grande según giramos más la dirección, pero es poco notable. El algoritmo de búsqueda puede tener problemas con estos costes tan similares. Por ello hay que "amplificarlos".
+Para ello vamos a suponer que el coste ideal es coste de avanzar recto. En el ejemplo anterior es 5.0 . Si vemos las diferencias segun giramos a la izq/derecha: +0.0010, +0.00028, +0.0
+Podemos multiplicar estos números por una constante para amplificarlo sin afectar a la lógica del algoritmo.
+Así tenemos los costes si multiplicamos la diferencia por 4000:
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/acdc7ca122f4fa13bccf009f511288d48e8d0b2c/img/costs_v2.png)
+
 
