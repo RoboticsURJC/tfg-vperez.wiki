@@ -64,3 +64,10 @@ Ahora, como nos interesa obtener los dos puntos, debemos substituir la ecuación
 Los puntos de giro dependerán de la geometría del coche y el ángulo de dirección dado en ese instante. Para un mismo coche, y dado un determinado ángulo de dirección, se le corresponde un único punto de giro respecto el cual va a rotar todos los puntos del vehículo.
 Se define como la intersección de la recta que contiene el eje trasero con la recta perpendicular de las ruedas delanteras (en nuestro caso, de la rueda ficticia).
 Esto es sencillo calcular de forma simbólica con el mismo planteamiento anterior usando trigonometría.
+
+### Sistemas de referencia
+
+
+
+### Problemas usando el sistema de referencia absoluto
+Para calcular la posición de los siguientes nodos, dado una orientación y angulo de dirección, llegué a la conclusión de que no se puede realizar el cálculo en el sistema de referencia absoluto debido a que necesitaba saber la intersección de una recta que pasa por el eje trasero y una circunferencia en el frente del vehículo. El problema era definir una recta. Las rectas se caracterizan por una pendiente y la pendiente se considera infinita si la recta es vertical. Esto no tendría sentido en nuestra solución y podría dar problemas cuando el vehículo se encuentra mirando hacia la derecha/izquierda en el sistema de referencia global. Por ello, es necesario hacer los cálculos en el sistema relativo al coche y luego convertir los resultados a coordenadas absolutas.
