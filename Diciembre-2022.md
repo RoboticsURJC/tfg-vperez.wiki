@@ -34,7 +34,7 @@ El objetivo es expandir cada nodo según el espacio de configuraciones y utiliza
 # Comenzando con el algoritmo de planificación de rutas Ackermann
 ## Expansión de nodos 
 Como este algoritmo consiste en una secuencia de nodos alcanzables, necesitamos posicionar esos nodos según las restricciones del modelo en cuestión. En esta parte se requiere de la mayor precisión matemática para asegurar que los nodos hijo generados son posibles de alcanzar en el momento t+1.
-![](https://github.com/RoboticsURJC/tfg-vperez/blob/5009e95f402690f6e7beb18236d0d6206a344297/img/childs.jpg)
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/a3d71b6a2d3fd0186ccd5f6d38e38004d6750fda/img/AckermanExplain.PNG)
 Para ello nos basamos en el modelo geométrico del movimiento con dirección de Ackermann.
 Los nodos hijos serán aquellos a una distancia R del nodo anterior (distancia pequeña a poder ser) y que cumplan la trayectoria para un ángulo de giro dado. En términos geométricos. La intersección entre la circunferencia de radio R y la circunferencia de la trayectoria para ese ángulo.
 **¿Cómo hallar los puntos de intersección**
@@ -66,8 +66,7 @@ Se define como la intersección de la recta que contiene el eje trasero con la r
 Esto es sencillo calcular de forma simbólica con el mismo planteamiento anterior usando trigonometría.
 
 ### Sistemas de referencia
-
-
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/a3d71b6a2d3fd0186ccd5f6d38e38004d6750fda/img/ReferenceSystems.PNG)
 
 ### Problemas usando el sistema de referencia absoluto
 Para calcular la posición de los siguientes nodos, dado una orientación y angulo de dirección, llegué a la conclusión de que no se puede realizar el cálculo en el sistema de referencia absoluto debido a que necesitaba saber la intersección de una recta que pasa por el eje trasero y una circunferencia en el frente del vehículo. El problema era definir una recta. Las rectas se caracterizan por una pendiente y la pendiente se considera infinita si la recta es vertical. Esto no tendría sentido en nuestra solución y podría dar problemas cuando el vehículo se encuentra mirando hacia la derecha/izquierda en el sistema de referencia global. Por ello, es necesario hacer los cálculos en el sistema relativo al coche y luego convertir los resultados a coordenadas absolutas.
