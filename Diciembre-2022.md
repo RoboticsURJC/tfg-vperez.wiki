@@ -78,3 +78,12 @@ El cómputo de llevar un coche de dimensiones normales de un punto a otro separa
 ### Resultado de expandir el nodo 0,0:
 ![image](https://user-images.githubusercontent.com/56694109/210133814-6d6d3c92-a458-47f5-a100-3dee4ab6ba13.png)
 
+### Sistema de costes
+El algoritmo que se pretende desarrollar depende de una serie de costes. El coste se define como la distancia desde un nodo padre hasta el nodo hijo. Aunque todos los hijos se encuentran a la misma distancia euclídea del padre, la trayectoria real para llegar al hijo no es una línea, sino una curva.
+El sistema de costes es ideal para premiar aquellas trayectorias que contengan avances en recto y no tantas ondulaciones. Este es el punto de mejora principal que se busca para mejorar el paper mencionado anteriormente. Obtener trayectorias más realistas.
+Para empezar con una idea de los costes, vamos a suponer que el coste es la distancia recorrida de padre a hijo. Obviamente la menor es cuando la dirección está enderezada puesto que la trayectoria es recta.
+Para eso debemos conocer el largo de ese arco de circunferencia.
+Sabiendo el punto de inicio (0,0) ,el punto final (x,y) del hijo y el tamaño de la circunferencia se puede extraer el largo del arco.
+Se busca conocer el ángulo que forman los dos puntos y eso es dividido por 360. Eso se multiplica por el diámetro total de la circunferencia y ya obtenemos el largo correcto.
+Hagamos una prueba:
+
