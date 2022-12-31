@@ -95,5 +95,8 @@ Para ello vamos a suponer que el coste ideal es coste de avanzar recto. En el ej
 Podemos multiplicar estos números por una constante para amplificarlo sin afectar a la lógica del algoritmo.
 Así tenemos los costes si multiplicamos la diferencia por 4000:
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/acdc7ca122f4fa13bccf009f511288d48e8d0b2c/img/costs_v2.png)
+Ahora el coste es más evidente.
+
+### Nodo hijo: orientacion
 
 
