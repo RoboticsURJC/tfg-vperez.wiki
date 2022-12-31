@@ -61,5 +61,6 @@ Ahora, como nos interesa obtener los dos puntos, debemos substituir la ecuación
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/a6f32adf6fe7413d0a4f02434a6103e7ce18a25c/img/PointExtraction.png)
 
 ### Hallar los puntos de giro del vehículo
-Los puntos de giro dependerán de la geometría del coche y el ángulo de dirección dado en ese instante. Se definen como la intersección de la recta que contiene el eje trasero con la recta perpendicular de la rueda.
-Esto es sencillo calcular de forma simbólica con el mismo planteamiento anterior. 
+Los puntos de giro dependerán de la geometría del coche y el ángulo de dirección dado en ese instante. Para un mismo coche, y dado un determinado ángulo de dirección, se le corresponde un único punto de giro respecto el cual va a rotar todos los puntos del vehículo.
+Se define como la intersección de la recta que contiene el eje trasero con la recta perpendicular de las ruedas delanteras (en nuestro caso, de la rueda ficticia).
+Esto es sencillo calcular de forma simbólica con el mismo planteamiento anterior usando trigonometría.
