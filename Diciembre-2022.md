@@ -85,7 +85,8 @@ Para empezar con una idea de los costes, vamos a suponer que el coste es la dist
 Para eso debemos conocer el largo de ese arco de circunferencia.
 Sabiendo el punto de inicio (0,0) ,el punto final (x,y) del hijo y el tamaño de la circunferencia se puede extraer el largo del arco.
 Se busca conocer el ángulo que forman los dos puntos y eso es dividido por 360. Eso se multiplica por el diámetro total de la circunferencia y ya obtenemos el largo correcto.
-Hagamos una prueba:
+Hagamos una prueba:  
+
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/ee52c5dda33a3ef09fa85a768f37d24339ce0f88/img/costs_v1.png)
 
 #### Problema: Diferencia muy ligera en los costes usando el largo del arco de circunferencia como coste
