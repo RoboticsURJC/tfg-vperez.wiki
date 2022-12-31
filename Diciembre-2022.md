@@ -94,9 +94,12 @@ Como vemos en la imagen anterior, el arco de circunferencia es ligeramente más 
 Para ello vamos a suponer que el coste ideal es coste de avanzar recto. En el ejemplo anterior es 5.0 . Si vemos las diferencias segun giramos a la izq/derecha: +0.0010, +0.00028, +0.0
 Podemos multiplicar estos números por una constante para amplificarlo sin afectar a la lógica del algoritmo.
 Así tenemos los costes si multiplicamos la diferencia por 4000:
-![](https://github.com/RoboticsURJC/tfg-vperez/blob/acdc7ca122f4fa13bccf009f511288d48e8d0b2c/img/costs_v2.png)
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/acdc7ca122f4fa13bccf009f511288d48e8d0b2c/img/costs_v2.png)  
+
 Ahora el coste es más evidente.
 
 ### Nodo hijo: orientacion
+Ahora, toca determinar la orientación de cada nodo hijo. De momento, como estamos pre-computando los hijos, el estado (x,y, thetha) va a depender del estado del padre. Posteriormente se tienen que extrapolar a coordenadas absolutas. Recordemos que hacemos esto por un tema de eficiencia.
+La orientación del nodo hijo será la recta tangente en el nodo hijo a la circunferencia de giro en la dirección del avance.
 
 
