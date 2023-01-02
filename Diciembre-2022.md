@@ -100,6 +100,8 @@ Ahora el coste es más evidente.
 
 ### Nodo hijo: orientacion
 Ahora, toca determinar la orientación de cada nodo hijo. De momento, como estamos pre-computando los hijos, el estado (x,y, thetha) va a depender del estado del padre. Posteriormente se tienen que extrapolar a coordenadas absolutas. Recordemos que hacemos esto por un tema de eficiencia.
-La orientación del nodo hijo será la recta tangente en el nodo hijo a la circunferencia de giro en la dirección del avance.
+La orientación del hijo se puede extrapolar sabiendo la pendiente de la recta perpendicular a la recta que pasa por el centro de giro y por el hijo.
+Se puede hallar la pendiente de una recta perpendicular a otra: pendiente_recta2 = -1/(pendiente_recta1).
+
 
 
