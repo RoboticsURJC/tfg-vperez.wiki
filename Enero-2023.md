@@ -1,1 +1,8 @@
-.
+### Algoritmo de búsqueda, expansión y heurística
+El algoritmo que se pretende utilizar es A-Estrella (capaz de encontrar el camino más corto y utiliza heurística).
+Para implementar el algoritmo necesitamos expansión de nodos, costes (ya los tenemos) y una heurística coherente.
+#### Expansión de nodos
+Gran parte de la eficiencia reside en el uso de la expansión inicial realizada en el pre-cómputo realizado anteriormente. La función de expansión debe tomar de entrada un nodo (x,y,theta) y utilizar la información pre-computada de expansión (genérica) para expandir este nodo en diferentes hijos. La pre-computada es genérica y relativa. De tal manera que se puede extrapolar dado un x,y,theta determinado sin tener que re calcular toda la geometría de nuevo. 
+
+
+
