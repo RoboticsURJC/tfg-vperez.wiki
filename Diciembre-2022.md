@@ -102,7 +102,11 @@ Ahora el coste es más evidente.
 Ahora, toca determinar la orientación de cada nodo hijo. De momento, como estamos pre-computando los hijos, el estado (x,y, thetha) va a depender del estado del padre. Posteriormente se tienen que extrapolar a coordenadas absolutas. Recordemos que hacemos esto por un tema de eficiencia.
 La orientación del hijo se puede extrapolar sabiendo la pendiente de la recta perpendicular a la recta que pasa por el centro de giro y por el hijo.
 Se puede hallar la pendiente de una recta perpendicular a otra: pendiente_recta2 = -1/(pendiente_recta1).
-Una recta tiene dos sentidos, y por tanto dos orientaciones en nuestro caso. Así que se tiene que tener en cuenta según el ángulo de la rueda si es positivo o negativo.
+Una recta tiene dos sentidos, y por tanto dos orientaciones en nuestro caso.
+Para convertir la pendiente nueva a grados, se uso math.atan(). No era posible usar math.atan2() debido a que solo se tiene un número que caracteriza la pendiente. Por ello se tiene que sumar PI a consciencia en función del signo del grado de la dirección. 
+Tras resolver este inconveniente se pudieron obtener las diferentes orientaciones de los hijos:
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/0efec295eaed156ace143268ec28ff07c9344d8b/img/childAnglesComputed.png)
+Se muestran en grados para que sea más sencillo de ver. Se imprimen en orden de giro de la dirección. Desde giro completo a la derecha hasta el giro completo hacia la izquierda.
 
 
 
