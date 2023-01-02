@@ -102,6 +102,7 @@ Ahora el coste es más evidente.
 Ahora, toca determinar la orientación de cada nodo hijo. De momento, como estamos pre-computando los hijos, el estado (x,y, thetha) va a depender del estado del padre. Posteriormente se tienen que extrapolar a coordenadas absolutas. Recordemos que hacemos esto por un tema de eficiencia.
 La orientación del hijo se puede extrapolar sabiendo la pendiente de la recta perpendicular a la recta que pasa por el centro de giro y por el hijo.
 Se puede hallar la pendiente de una recta perpendicular a otra: pendiente_recta2 = -1/(pendiente_recta1).
+Una recta tiene dos sentidos, y por tanto dos orientaciones en nuestro caso. Así que se tiene que tener en cuenta según el ángulo de la rueda si es positivo o negativo.
 
 
 
