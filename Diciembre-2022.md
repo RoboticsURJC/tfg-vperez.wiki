@@ -103,8 +103,9 @@ Ahora, toca determinar la orientación de cada nodo hijo. De momento, como estam
 La orientación del hijo se puede extrapolar sabiendo la pendiente de la recta perpendicular a la recta que pasa por el centro de giro y por el hijo.
 Se puede hallar la pendiente de una recta perpendicular a otra: pendiente_recta2 = -1/(pendiente_recta1).
 Una recta tiene dos sentidos, y por tanto dos orientaciones en nuestro caso.
-Para convertir la pendiente nueva a grados, se uso math.atan(). No era posible usar math.atan2() debido a que solo se tiene un número que caracteriza la pendiente. Por ello se tiene que sumar PI a consciencia en función del signo del grado de la dirección. 
-Tras resolver este inconveniente se pudieron obtener las diferentes orientaciones de los hijos:
+Para convertir la pendiente nueva a grados, se uso math.atan(). Atan nos devuelve un valor entre -pi y pi. Hay que tenerlo en cuenta a la hora de tomar el ángulo y sumarle pi si fuese necesario. Además siempre se le suma pi/2 para que el ángulo sea relativo al eje Y y no al eje X. Esto hace que posteriormente al usar este dato sea más fácil de relativizar al resto de nodos.
+En esta foto se ve relativo al eje X. Posteriormente se realizó el cambio a relativo al eje Y.
+
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/0efec295eaed156ace143268ec28ff07c9344d8b/img/childAnglesComputed.png)
 Se muestran en grados para que sea más sencillo de ver. Se imprimen en orden de giro de la dirección. Desde giro completo a la derecha hasta el giro completo hacia la izquierda.
 
