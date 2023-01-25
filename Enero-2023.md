@@ -7,7 +7,13 @@ Gran parte de la eficiencia reside en el uso de la expansión inicial realizada 
 Existen diferentes tipos de heurística, como pueden ser distancia de Manhattan, distancia euclídea u otras creadas a conciencia para adaptarse a la geometría del problema.
 De momento, empezaremos usando la distancia euclídea ya que comenzamos en un entorno sin obstáculos ni paredes y es factible ir en línea recta de un punto a un punto B.
 
+### Pruebas: 
 
+
+### Probemas:
+Algo falla. No se comporta como debería según la lógica. Un vehículo largo debe de girar peor que uno corto y a penas se nota la diferencia.
+Además a veces no consigue encontrar la solución al problema de búsqueda en un tiempo coherente. Desconozco si es un problema de planteamiento del algoritmo o un error en el código.
+Además el número de hijos y la distancia de expansión no debería afectar a la trayectoria en gran medida, solo al tiempo de cómputo. En la práctica deforma la trayectoria y no debería.
 
 
 
