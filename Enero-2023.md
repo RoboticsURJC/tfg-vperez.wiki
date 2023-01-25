@@ -15,6 +15,12 @@ Algo falla. No se comporta como debería según la lógica. Un vehículo largo d
 Además a veces no consigue encontrar la solución al problema de búsqueda en un tiempo coherente. Desconozco si es un problema de planteamiento del algoritmo o un error en el código.
 Además el número de hijos y la distancia de expansión no debería afectar a la trayectoria en gran medida, solo al tiempo de cómputo. En la práctica deforma la trayectoria y no debería. Por si no fuera poco, el algoritmo a veces arroja una lista de waypoints que no llevan al objetivo (error en programación a corregir).
 
+### ¿Realmente un vehículo largo tiene un radio de giro mucho más grande que uno corto?
+La verdad es que este es un punto que me asombra. Según mi algoritmo la diferencia es pequeña entre un vehículo de 3m y uno de 7m. ¿Pero esto es así de verdad o falla algo en la geometría definida?.
+
+### ¿El ancho del coche afecta?
+Según esta geometría definida no.
+
 
 
 
