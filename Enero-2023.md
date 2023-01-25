@@ -13,7 +13,7 @@ De momento, empezaremos usando la distancia euclídea ya que comenzamos en un en
 ### Probemas:
 Algo falla. No se comporta como debería según la lógica. Un vehículo largo debe de girar peor que uno corto y a penas se nota la diferencia.
 Además a veces no consigue encontrar la solución al problema de búsqueda en un tiempo coherente. Desconozco si es un problema de planteamiento del algoritmo o un error en el código.
-Además el número de hijos y la distancia de expansión no debería afectar a la trayectoria en gran medida, solo al tiempo de cómputo. En la práctica deforma la trayectoria y no debería.
+Además el número de hijos y la distancia de expansión no debería afectar a la trayectoria en gran medida, solo al tiempo de cómputo. En la práctica deforma la trayectoria y no debería. Por si no fuera poco, el algoritmo a veces arroja una lista de waypoints que no llevan al objetivo (error en programación a corregir).
 
 
 
