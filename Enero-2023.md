@@ -15,9 +15,13 @@ Algo falla. No se comporta como debería según la lógica. Un vehículo largo d
 Además a veces no consigue encontrar la solución al problema de búsqueda en un tiempo coherente. Desconozco si es un problema de planteamiento del algoritmo o un error en el código.
 Además el número de hijos y la distancia de expansión no debería afectar a la trayectoria en gran medida, solo al tiempo de cómputo. En la práctica deforma la trayectoria y no debería. 
 
-### ¿Realmente un vehículo largo tiene un radio de giro mucho más grande que uno corto?
-La verdad es que este es un punto que me asombra. Según mi algoritmo la diferencia es pequeña entre un vehículo de 3m y uno de 7m. ¿Pero esto es así de verdad o falla algo en la geometría definida?.
+### Resolviendo el problema más grave: El giro no es realista más allá de 1 waypoint -> problema de geometría
+En este dibujo se ilustra bien el problema.
 
+Básicamente el problema reside en que para el cómputo de los nuevos waypoints vuelve a expandir todos sus ángulos de giro pero cuando el coche ya se encuentra en su punto de giro máximo no debería poder girar aún más la dirección. En el modelo actual existe un bug que si lo permite y hace esta trayectoria nada realista.
+Posibles mitigaciones:
+- En la expansión del nodo tener en cuenta el ángulo de giro anterior y no permitir rebasarlo. (Posible opción sencilla, además optimiza la búsqueda).
+- Cambiar completamente la parte de expansión (poco viable de momento).
 ### ¿El ancho del coche afecta?
 Según esta geometría definida no.
 
