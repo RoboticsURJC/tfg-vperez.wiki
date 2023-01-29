@@ -28,5 +28,3 @@ Según esta geometría definida no.
 ### Optimización comparación de waypoints
 En el algoritmo A estrella se necesita saber si un nodo ha sido ya expandido. Hasta ahora se añadía el nodo sin más y después se comprobaba si estaba en la lista comprobando x y theha. Esto era muy costoso. Ahora se hace por medio de un ID. Cada nodo nuevo tiene un número que se identifica y se usa el built-in "in" para hacer al comprobación. Esto es mucho más eficiente. 
 
-### Optimizando el cómputo de la geometría. 
-Como he recalcado antes, la geometría es la parte más costosa de calcular. Tarda 14 segundos. Pero solo es necesario hacerlo 1 vez para cada configuración de coche. Para hacer la ejecución más rápida, he creado un fichero auxiliar que se genera automáticamente al cambiar la forma del coche y se utiliza para guardar la información de geometría entre ejecuciones.
