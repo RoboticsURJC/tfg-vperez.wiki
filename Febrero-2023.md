@@ -16,10 +16,10 @@ Los motores Nema se pueden clasificar en función de su escala y de su par dentr
 Nema 8, Nema 14, Nema 17, Nema 23, Nema 34 etc. Y dentro de cada escala tener más o menos par en función de lo largo que sea el motor.
 Como iba diciendo, se usarán Nema 17 puesto que son de una escala ideal para el robot que se piensa construir. Como curiosidad, este es el tamaño de motor paso a paso usado en las impresoras 3D de uso personal.
 Estos motores tienen una resolución de 1.8º, aún así puede ser insuficiente para tareas muy finas. Es por esto que se precisará de un conjunto reductor que dote de más resolución a cada joint y de un par mayor. Más adelante se evaluarán las distintas formas de trasformar la potencia del motor para obtener más par y menos velocidad.
-# Electrónica
+### Electrónica
 Al usar motores paso a paso, necesitamos de una electrónica un poco más compleja que genere las señales que mueven estos motores. El nombre que se le da a estos módulos es "driver paso a paso". Se requiere un driver por cada motor utilizado. En nuestro caso serían 3. Estos drivers son componentes hardware con una serie de entradas digitales por las cuales un microcontrolador indica el sentido y el número de pasos que se quiere mover dicho motor. Existen placas (open hardware también) que permiten montar los drivers directamente junto con el microcontrolador, todo en la misma placa. Además incorporan entradas para finales de carrera y otro tipo de sensores/actuadores. Son conocidos como "CNC shields" o "Stepper shields" ya que son usadas para controlar los ejes de las máquinas CNC. Para nuestra aplicación nos vienen perfecto. Estas placas suelen tener comunicación con el PC mediante USB puerto serie.
 En cuanto a la alimentación del conjunto, se debe de elegir una fuente de alimentación en función del voltaje que admite la cnc-shield y del voltaje que se desea aplicar a los motores. Generalmente estos motores suelen alimentarse entre 12 y 24v y tienen un consumo elevado (Hasta 2 amperios por motor). Es por esto que se requiere usar fuentes de alimentación potentes. Por ejemplo, para nuestra aplicación sería ideal una fuente de alimentación de 24v que pueda dar de forma continua 7A, 6 entre los 3 motores y un pequeño margen. Se considera que la parte lógica (microcontrolador) apenas consume nada ya que suele recibir la alimentación por el puerto USB del ordenador.
 
-# Software del microcontrolador
+### Software del microcontrolador
 
 
