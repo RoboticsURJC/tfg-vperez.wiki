@@ -36,4 +36,5 @@ Esta geometría es muy interesante para nuestro propósito, ya que permite mante
 ### Sensores
 Los robots manipuladores convencionales, no suelen incorporar apenas sensores. Están pensados como máquinas para realizar tareas repetitivas en entornos controlados. Últimamente, se están poniendo de moda los co-bots, robots colaborativos. Estos incorporan sensores para sentir colisiones y la intervención humana. En nuestro caso, partimos de harware low-cost, pero alguno de los drivers paso a paso del mercado, tienen la capacidad de detectar colisiones por medio de la monitorización de la corriente demandada por el motor. En nuestro caso, vamos a usar unos drivers económicos con esta función para darle un toque perceptivo al brazo. Aún así, esto es la base de un manipulador. Si se desea se le podría añadir cámaras, sensores de tacto, sensores para analizar el color de una pieza, inductivos para conocer si son metálicos etc. Recordemos que al fin y al cabo el microcontrolador usado está basado en un ESP32 y tiene compatibilidad completa con el IDE de Arduino.
 
+## Eligiendo componentes hardware
 
