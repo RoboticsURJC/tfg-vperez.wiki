@@ -5,3 +5,7 @@ Como mencionaba, la nueva idea pretende ser algo más tangible. Quiero enfocar m
 ## ¿Qué debe aportar este proyecto?
 Debe aportar una solución sencilla, barata y abierta para todo aquel que quiera introducir manipulación a sus proyectos de ROS en el ámbito educativo. Una herramienta barata pero funcional para enseñar Move It en las universidades y centros de enseñanza. Además de una guía para todo aquel que se atreva a diseñar su propio brazo robótico y quiera saber que pasos seguir para poderlo manejar desde el ecosistema ROS.
 
+## Anatomía del manipulador
+El manipulador tiene que poder situar su "end-effector" (terminación del brazo) en cualquier punto dentro de su espacio de trabajo (zonas las cuales puede alcanzar el end-effector en función de la geometría del robot). Para realizar esto bastaría con un robot con 3 grados de libertad. Pero con 3 DOF no podemos garantizar con que orientación llegamos al punto XYZ. 
+Los robot industriales suelen tener 5 o 6 DOF para poder rotar objetos y tener mejor maniobrabilidad. 
+En nuestro caso queremos un robot educativo y este debe de ser lo más sencillo de utilizar posible. Además debe de ser lo más asequible posible. Menos DOF implica menos motores, rodamientos, menos peso y por tanto motores más pequeños y baratos.
