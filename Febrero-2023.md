@@ -33,4 +33,7 @@ Fuente: [Estructuras mecánicas II](https://github.com/myTeachingURJC/Mecatronic
 
 Esta geometría es muy interesante para nuestro propósito, ya que permite mantener los motores (trozos de hierro bastante pesados) en la base del robot, lo que libera de mucha carga en el brazo e inercias que jugarían en contra de la fuerza que aplican los motores. Por esto se utilizan en paletizado, se consigue mucha velocidad con ellos y tienen bastante fuerza ya que no tienen que cargar con partes pesadas del propio robot.
 
+### Sensores
+Los robots manipuladores convencionales, no suelen incorporar apenas sensores. Están pensados como máquinas para realizar tareas repetitivas en entornos controlados. Últimamente, se están poniendo de moda los co-bots, robots colaborativos. Estos incorporan sensores para sentir colisiones y la intervención humana. En nuestro caso, partimos de harware low-cost, pero alguno de los drivers paso a paso del mercado, tienen la capacidad de detectar colisiones por medio de la monitorización de la corriente demandada por el motor. En nuestro caso, vamos a usar unos drivers económicos con esta función para darle un toque perceptivo al brazo. Aún así, esto es la base de un manipulador. Si se desea se le podría añadir cámaras, sensores de tacto, sensores para analizar el color de una pieza, inductivos para conocer si son metálicos etc. Recordemos que al fin y al cabo el microcontrolador usado está basado en un ESP32 y tiene compatibilidad completa con el IDE de Arduino.
+
 
