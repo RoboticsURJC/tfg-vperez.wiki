@@ -21,6 +21,16 @@ Al usar motores paso a paso, necesitamos de una electrónica un poco más comple
 En cuanto a la alimentación del conjunto, se debe de elegir una fuente de alimentación en función del voltaje que admite la cnc-shield y del voltaje que se desea aplicar a los motores. Generalmente estos motores suelen alimentarse entre 12 y 24v y tienen un consumo elevado (Hasta 2 amperios por motor). Es por esto que se requiere usar fuentes de alimentación potentes. Por ejemplo, para nuestra aplicación sería ideal una fuente de alimentación de 24v que pueda dar de forma continua 7A, 6 entre los 3 motores y un pequeño margen. Se considera que la parte lógica (microcontrolador) apenas consume nada ya que suele recibir la alimentación por el puerto USB del ordenador.
 
 ### Software del microcontrolador
-Para controlar los actuadores se pretende hacer uso de un controlador para CNC de código abierto, como por ejemplo GRBL. Se deberá adaptar para poder cumplir con la geometría del robot. Están pensados para controlar máquinas de joints de desplazamiento lineal. Haciendo uso de esto, podemos comandarle órdenes de movimiento usando el código G o G-CODE en inglés, y el controlador GRBL orquestaría los actuadores.
+Para controlar los actuadores se pretende hacer uso de un controlador para CNC de código abierto, como por ejemplo GRBL. Se deberá adaptar para poder cumplir con la geometría del robot. Están pensados para controlar máquinas de joints de desplazamiento lineal. Haciendo uso de esto, podemos comandarle órdenes de movimiento usando el código G o G-CODE en inglés, y el controlador GRBL orquestaría los actuadores. Las órdenes de GRBL se pueden introducir en una tarjeta SD o ,lo que se desea implementar, vía comunicación serial.
+
+### Geometría
+La geometría del manipulador es la distribución de los joints y movimientos posibles que definen el comportamiento en el espacio de trabajo.
+En este caso, se desea un robot basado en dos paralelepípedos que mantiene el end-effector siempre paralelo al suelo. Aquí se puede ver una animación generada por Juan Gonzalez-Gómez (Obijuan) del modelo alámbrico de un robot de este estilo. (Comúnmente usado en robots de paletizado industrial).  
+Aquí se ven 2 DOF. El tercero sería la rotación de la base del robot.
+
+**![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-05.gif)**  
+Fuente: [Estructuras mecánicas II](https://github.com/myTeachingURJC/Mecatronica/wiki/S3:-Estructuras-mec%C3%A1nicas-(II))  
+
+Esta geometría es muy interesante para nuestro propósito, ya que permite mantener los motores (trozos de hierro bastante pesados) en la base del robot, lo que libera de mucha carga en el brazo e inercias que jugarían en contra de la fuerza que aplican los motores. Por esto se utilizan en paletizado, se consigue mucha velocidad con ellos y tienen bastante fuerza ya que no tienen que cargar con partes pesadas del propio robot.
 
 
