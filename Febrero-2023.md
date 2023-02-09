@@ -21,5 +21,6 @@ Al usar motores paso a paso, necesitamos de una electrónica un poco más comple
 En cuanto a la alimentación del conjunto, se debe de elegir una fuente de alimentación en función del voltaje que admite la cnc-shield y del voltaje que se desea aplicar a los motores. Generalmente estos motores suelen alimentarse entre 12 y 24v y tienen un consumo elevado (Hasta 2 amperios por motor). Es por esto que se requiere usar fuentes de alimentación potentes. Por ejemplo, para nuestra aplicación sería ideal una fuente de alimentación de 24v que pueda dar de forma continua 7A, 6 entre los 3 motores y un pequeño margen. Se considera que la parte lógica (microcontrolador) apenas consume nada ya que suele recibir la alimentación por el puerto USB del ordenador.
 
 ### Software del microcontrolador
+Para controlar los actuadores se pretende hacer uso de un controlador para CNC de código abierto, como por ejemplo GRBL. Se deberá adaptar para poder cumplir con la geometría del robot. Están pensados para controlar máquinas de joints de desplazamiento lineal. Haciendo uso de esto, podemos comandarle órdenes de movimiento usando el código G o G-CODE en inglés, y el controlador GRBL orquestaría los actuadores.
 
 
