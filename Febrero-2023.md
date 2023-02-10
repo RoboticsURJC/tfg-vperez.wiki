@@ -120,4 +120,8 @@ Podemos encontrar una así por 15€ en páginas chinas. Si se puede invertir m�
 ### Resto de componentes 
 El resto de componentes son rodamientos, tornillos, tuercas, plástico de impresión 3D, alguna correa dentada, etc. Según se diseñe y se avance con el proyecto se irán demandando más componentes.  
 
+## Diseño alámbrico del manipulador
+Ya se ha mostrado anteriormente el movimiento del sistema que utiliza un brazo con esta geometría tan particular. No solo existe una única forma. Es un concepto que se puede adaptar a la aplicación que queramos, diferentes tamaños de cada parte del brazo, giro angular máximo ...  
+Por esto, tenemos que conocer el tamaño que le queremos dar al conjunto, o al menos, conocer su forma a escala. (Ya se aumentará en función de las necesidades).  
+Para hacer pruebas, es muy útil el software de CAD [FreeCad](https://www.freecad.org/). Nos permite en el apartado de "Boceto" crear un diseño y aprovechar los grados de libertad para mover el sistema y ver como se comporta. Todo esto sin tener que hacer ninguna pieza todavía.
 
