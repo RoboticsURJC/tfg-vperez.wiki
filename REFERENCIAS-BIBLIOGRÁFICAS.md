@@ -5,6 +5,6 @@ En este paper se cuenta brevemente a groso modo la experiencia de haber implemen
 El uso del espacio tri-dimensional. Se propone hacer con motores paso a paso, lo que elimina el traqueteo de los servos y le aporta mucha más robustez. Utilizará software libre y genérico para el control. Basándose en código G, haciendo del robot algo mucho más escalable y estandarizado.
 
 - [La propia página de documentación de Move It!](https://moveit.picknik.ai/humble/index.html)  
-Se encuentra muy bien documentado y con tutoriales. Pero solo aporta el software de alto nivel. Útil para aprender usando robots simulados profesionales.
+Se encuentra muy bien documentado y con tutoriales. Pero solo aporta el software de alto nivel. Útil para aprender usando robots simulados profesionales.  
 **¿Qué se aporta en mi proyecto respecto al software?**
 Se implementa un nodo ROS que aplica en el apartado "Controllers" de la arquitectura Move It. Se encargará de subscribirse al topic de salida del Move It y convertir toda esa información en código G entendible para nuestro manipulador y trasmitirlo mediante el puerto serie del ordenador.
