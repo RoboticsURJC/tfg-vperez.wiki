@@ -1,2 +1,2 @@
 Aquí se listan las fuentes de información que han aportado al proyecto:
-- ...
+- [Design and Implementation of a Robotic Arm using ROS and MoveIt!](https://ieeexplore.ieee.org/abstract/document/8261666/?casa_token=6fGlPrusKEUAAAAA:Zj6vnajB_nsm6tNI82q-XISIw1MlNFP25lM1S-IEZYXgExbvjY-9kxvFpExCqWp6gnf1dGzFdw)
