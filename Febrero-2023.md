@@ -107,6 +107,13 @@ Aquí se puede elegir lo más barato: A4988 pero es un driver ruidoso y no muy p
 En sí se diferencian por la corriente que soportan y por las tecnologías que le añaden más control sobre el motor (sensor de temperatura del driver, comunicación UART, control de consumo para calcular límites de los joints...)  
 En este proyecto se busca optimizar el robot para que sea funcional y barato. Por ello he comprado ambos drivers, A4988 y el más completo, TMC2209. 3€ vs 10€. Se probarán ambos para comparar en la práctica si merece la pena pagar 7 euros más. Todo suma y si queremos que sea asequible para todo el mundo debemos recortar al máximo.
 
+#### Alimentación
+Como hemos dicho anteriormente, es necesario alimentar al manipulador con al menos 12-24v y 6A. Para esto, debemos conseguir una fuente de alimentación que pueda dar esa potencia. Aquí hay tantas opciones como marcas. Una mala fuente puede echar a perder toda la electrónica y añadir ruido eléctrico al sistema haciendo que los motores hagan más ruido molesto de lo normal.  
+Los motores elegidos, dicen consumir 1.3A (Suelen rondar los 1.7A) por lo que es poco. Juega a nuestra favor a la hora de elegir la fuente. En este caso, 
+el mínimo sería de 3.9A. Pero lo correcto sería elegir una de 5A para dejar margen y evitar forzar una fuente de alimentación china.
 
+Si suponemos que alimentamos el conjunto a 24v, necesitamos una fuente de 24v 120w de salida. Aún así no todos los motores se moverán a la par y el consumo real será menor. Pero estas fuentes, si son chinas no dan realmente lo que anuncian. Un poco más de potencia no hace mal. El motor tomará solo la que necesita y la fuente no estará al 100% continuamente.  
+
+Podemos encontrar una así por 15€ en páginas chinas. Si se puede invertir más en una de calidad, es recomendable hacerlo. Para motores alimentados a 12v se pueden usar viejas fuentes de PC que entregan 6A.
 
 
