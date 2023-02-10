@@ -53,5 +53,13 @@ Existen dos formas coherentes de realizar una reducción de este tipo de motores
 Nótese que se ha descartado el uso de engranajes como forma de reducción debido a que es inevitable el "backlash" (holgura) en este tipo de sistemas DIY. Una holgura en un sistema que necesita de mucha resolución, es inadmisible. Para esta aplicación se evitará al máximo este problema.
 
 Vamos a evaluar la primera opción: 
-- Partimos que la polea que se acopla al motor es del tipo GT2 (como las impresoras 3D) de 20T. Siendo esta la nomenclatura utilizada para referirse al número de dientes de la polea. Por lo que para conseguir una reducción de 1:50 necesitaríamos una polea de 50 veces la primera o concatenar una serie de ellas. En el primer caso serían 1000 dientes! Podemos usar [esta página](https://avtehnik.github.io/gt2-gear-genaretor/) para hacernos a la idea de como de grande sería una polea respecto a la que ya conocemos de 20T. Como vemos es absurdamente grande. Si por ejemplo concatenamos 20 -> 60-20 -> 60-20 -> 60. Estaríamos consiguiendo una reducción de 3 * 3 * 3 = 1:27 y aún así necesitaríamos de otra más para llegar al ratio deseado.
+- Partimos que la polea que se acopla al motor es del tipo GT2 (como las impresoras 3D) de 20T. Siendo esta la nomenclatura utilizada para referirse al número de dientes de la polea. Por lo que para conseguir una reducción de 1:50 necesitaríamos una polea de 50 veces la primera o concatenar una serie de ellas. En el primer caso serían 1000 dientes! Podemos usar [esta página](https://avtehnik.github.io/gt2-gear-genaretor/) para hacernos a la idea de como de grande sería una polea respecto a la que ya conocemos de 20T. Como vemos es absurdamente grande. Si por ejemplo concatenamos 20 -> 60-20 -> 60-20 -> 60. Estaríamos consiguiendo una reducción de 3 * 3 * 3 = 1:27 y aún así necesitaríamos de otra más para llegar al ratio deseado.  
+Aquí se puede ver la comparación de tamaños de una a otra. Se necesitarían 4 de las grandes.  
+
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/a73e4e78150461c4951505edceecafa35e0c3b9e/img/GT2%2020%20to%2060.png)
+
+Se podría usar este método: zero backlash y cumple la especificación. El costo económico sería de unos 11 € el motor + 4 correas de unos 280mm (4 x 1€) + imprimir 3 poleas conjuntas de 60 y 20 dientes (3 x 0.7€) en PLA + al menos 6 rodamientos, 2 por polea (6 € en total) = aprox 23€ por actuador.
+
+Pros: precio, zero backlash.
+Contras: aumentar la complejidad y tamaño del robot innecesariamente.
 
