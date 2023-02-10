@@ -142,4 +142,6 @@ Con una herramienta montada quedaría tal que así (de aquí al final del proyec
 Se puede obtener el archivo del modelo alámbrico desde [aquí](https://github.com/RoboticsURJC/tfg-vperez/raw/main/src/manipulator_design/ManipuladorAl%C3%A1mbrico.FCStd)  
 
 ## Comenzando con el boceto 3D
-Ahora, hay que definir como será la mecánica exacta de nuestro manipulador. Respetando, claro está, el modelo alámbrico. En esta geometría prácticamente todos los joints son pasivos a excepción de los dos brazos que giran individualmente y constituyen ambos grados de libertad.
+Ahora, hay que definir como será la mecánica exacta de nuestro manipulador. Respetando, claro está, el modelo alámbrico. En esta geometría prácticamente todos los joints son pasivos a excepción de los dos brazos que giran individualmente y constituyen ambos grados de libertad.  
+He realizado el siguiente boceto a mano con el fin de ubicar en el espacio los diferentes segmentos que constituyen la cadena cinemática.  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/fe71ca00efbc4ea4f8cf7718cb72ffb50779e784/img/bocetoManipulador.jpeg)
