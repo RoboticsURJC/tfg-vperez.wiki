@@ -136,5 +136,4 @@ Se puede ver que al robot le cuesta acercar el end-effector debido a una singula
 Ahora nos vamos a centrar en conseguir un diseño alámbrico que sea capaz de tener la menor cantidad de singularidades y la mayor maniobrabilidad. Para eso toca jugar con los largos de cada paralelepípedo para lograr ajustarlo.
 Aquí tenemos el diseño parametrizado. Tenemos las variables que se encuentran abajo a la izquierda.  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/c4397f5601f6e68bc4048b672f2aac290583c6a1/img/ParalelepipedoRestricciones.png)  
-
-
+Tras probar un buen rato he llegado a la conclusión que lo que marca la diferencia es tener el antebrazo igual prácticamente al brazo y tener un ancho de parelelepípedo. Esto último lo hace más aparatoso y feo, pero mucho mas solvente y además al tener más palanca evita que se atasquen los puntos de rotación.
