@@ -113,7 +113,7 @@ Los motores elegidos, dicen consumir 1.3A (Suelen rondar los 1.7A) por lo que es
 el mínimo sería de 3.9A. Pero lo correcto sería elegir una de 5A para dejar margen y evitar forzar una fuente de alimentación china.
 
 Si suponemos que alimentamos el conjunto a 24v, necesitamos una fuente de 24v 120w de salida. Aún así no todos los motores se moverán a la par y el consumo real será menor. Pero estas fuentes, si son chinas no dan realmente lo que anuncian. Un poco más de potencia no hace mal. El motor tomará solo la que necesita y la fuente no estará al 100% continuamente. 
-También será objeto de este proyecto, evaluar el consumo real en el prototipo para encontrar el harware idóneo para esta aplicación.
+También será objeto de este proyecto, evaluar el consumo real en el prototipo para encontrar el harware idóneo para esta aplicación. En este caso se ha comprado una fuente de 150w (muy sobrado de potencia) ya que el precio era céntimos mayor a una de 120w y la puedo utilizar para otros proyectos que voy realizando. El costo ha sido de 15€ envío incluido.
 
 Podemos encontrar una así por 15€ en páginas chinas. Si se puede invertir más en una de calidad, es recomendable hacerlo. Para motores alimentados a 12v se pueden usar viejas fuentes de PC que entregan 6A.
 
