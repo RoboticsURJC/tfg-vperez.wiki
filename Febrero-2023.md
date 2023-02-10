@@ -130,5 +130,8 @@ Así queda un modelo hecho a mano alzada de esta geometría:
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/ff7fe2902e5e6497efaae83aafd65ff1739a0070/img/AprendiendoModeloAlambrico.gif)  
 Se pueden ver ambos grados de libertad en la base del robot.  
 Ahora que tenemos algo con lo que jugar, podemos llevar al robot a las singularidades (estado en el que las condiciones matemáticas que describen el comportamiento de un robot se vuelven indeterminadas o infinitas) y descubrir los límites del robot. Además jugar con el largo de cada segmento para variar su comportamiento. 
-Se puede ver que al robot le cuesta acercar el end-effector debido a una singularidad.
+Se puede ver que al robot le cuesta acercar el end-effector debido a una singularidad. Aún así, es bastante solvente.
+
+### Optimizando el diseño alámbrico
+Ahora nos vamos a centrar en conseguir un diseño alámbrico que sea capaz de tener la menor cantidad de singularidades y la mayor maniobrabilidad. Para eso toca jugar con los largos de cada paralelepípedo para lograr ajustarlo.
 
