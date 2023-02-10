@@ -123,5 +123,6 @@ El resto de componentes son rodamientos, tornillos, tuercas, plástico de impres
 ## Diseño alámbrico del manipulador
 Ya se ha mostrado anteriormente el movimiento del sistema que utiliza un brazo con esta geometría tan particular. No solo existe una única forma. Es un concepto que se puede adaptar a la aplicación que queramos, diferentes tamaños de cada parte del brazo, giro angular máximo ...  
 Por esto, tenemos que conocer el tamaño que le queremos dar al conjunto, o al menos, conocer su forma a escala. (Ya se aumentará en función de las necesidades).  
-Para hacer pruebas, es muy útil el software de CAD [FreeCad](https://www.freecad.org/). Nos permite en el apartado de "Boceto" crear un diseño y aprovechar los grados de libertad para mover el sistema y ver como se comporta. Todo esto sin tener que hacer ninguna pieza todavía.
+Para hacer pruebas, es muy útil el software de CAD [FreeCad](https://www.freecad.org/). Nos permite en el apartado de "Boceto" crear un diseño y aprovechar los grados de libertad para mover el sistema y ver como se comporta. Todo esto sin tener que hacer ninguna pieza todavía.  
 
+Para entender el concepto, me he basado en el tutorial de Mecatrónica de Obijuan: [Estructuras mecánicas II](https://github.com/myTeachingURJC/Mecatronica/wiki/S3:-Estructuras-mec%C3%A1nicas-(II))  
