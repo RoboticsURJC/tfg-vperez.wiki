@@ -117,7 +117,7 @@ También será objeto de este proyecto, evaluar el consumo real en el prototipo 
 
 Podemos encontrar una así por 15€ en páginas chinas. Si se puede invertir más en una de calidad, es recomendable hacerlo. Para motores alimentados a 12v se pueden usar viejas fuentes de PC que entregan 6A.
 
-
-
+### Resto de componentes 
+El resto de componentes son rodamientos, tornillos, tuercas, plástico de impresión 3D, alguna correa dentada, etc. Según se diseñe y se avance con el proyecto se irán demandando más componentes.  
 
 
