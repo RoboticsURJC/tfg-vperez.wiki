@@ -139,3 +139,5 @@ Aquí tenemos el diseño parametrizado. Tenemos las variables que se encuentran 
 Tras probar un buen rato he llegado a la conclusión que lo que marca la diferencia es tener el antebrazo igual prácticamente al brazo y tener un ancho de paralelepípedo. Esto último lo hace más aparatoso y feo, pero mucho mas solvente y además al tener más palanca evita que se atasquen los puntos de rotación.
 Con una herramienta montada quedaría tal que así (de aquí al final del proyecto puede variar el modelo alámbrico en caso de mejoras):  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/8fae0b57fcaf6a14e7b1cf9cbcb77d5b56b45f8e/img/Robot%20limitsText.png)
+Se puede obtener el archivo de FreeCad del modelo alámbrico desde [aquí](https://github.com/RoboticsURJC/tfg-vperez/raw/main/src/manipulator_design/ManipuladorAl%C3%A1mbrico.FCStd)  
+
