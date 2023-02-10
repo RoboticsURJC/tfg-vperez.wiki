@@ -1,2 +1,2 @@
-Aquí se listan diferentes fuentes de información que han aportado al proyecto:
+Aquí se listan las fuentes de información que han aportado al proyecto:
 - ...
