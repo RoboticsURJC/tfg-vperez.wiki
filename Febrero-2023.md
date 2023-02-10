@@ -52,4 +52,6 @@ Existen dos formas coherentes de realizar una reducción de este tipo de motores
 - Comprar el motor con una reductora planetaria incorporada.
 Nótese que se ha descartado el uso de engranajes como forma de reducción debido a que es inevitable el "backlash" (holgura) en este tipo de sistemas DIY. Una holgura en un sistema que necesita de mucha resolución, es inadmisible. Para esta aplicación se evitará al máximo este problema.
 
+Vamos a evaluar la primera opción: 
+- Partimos que la polea que se acopla al motor es del tipo GT2 (como las impresoras 3D) de 20T. Siendo esta la nomenclatura utilizada para referirse al número de dientes de la polea. Por lo que para conseguir una reducción de 1:50 necesitaríamos una polea de 50 veces la primera o concatenar una serie de ellas. En el primer caso serían 1000 dientes! Podemos usar [esta página](https://avtehnik.github.io/gt2-gear-genaretor/) para hacernos a la idea de como de grande sería una polea respecto a la que ya conocemos de 20T.
 
