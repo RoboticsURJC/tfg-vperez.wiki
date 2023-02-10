@@ -37,4 +37,19 @@ Esta geometría es muy interesante para nuestro propósito, ya que permite mante
 Los robots manipuladores convencionales, no suelen incorporar apenas sensores. Están pensados como máquinas para realizar tareas repetitivas en entornos controlados. Últimamente, se están poniendo de moda los co-bots, robots colaborativos. Estos incorporan sensores para sentir colisiones y la intervención humana. En nuestro caso, partimos de harware low-cost, pero alguno de los drivers paso a paso del mercado, tienen la capacidad de detectar colisiones por medio de la monitorización de la corriente demandada por el motor. En nuestro caso, vamos a usar unos drivers económicos con esta función para darle un toque perceptivo al brazo. Aún así, esto es la base de un manipulador. Si se desea se le podría añadir cámaras, sensores de tacto, sensores para analizar el color de una pieza, inductivos para conocer si son metálicos etc. Recordemos que al fin y al cabo el microcontrolador usado está basado en un ESP32 y tiene compatibilidad completa con el IDE de Arduino.
 
 ## Eligiendo componentes hardware
+En esta sección se investigará para evaluar el coste-beneficio de los componentes que constituirán el manipulador. Se propondrán una serie de componentes y se establecerá cuales de ellos en conjunto cumplen de la forma más eficiente todos los compromisos.
+
+### Motores
+En función de la geometría establecida surgen una serie de compromisos. Resolución, payload (carga útil que puede mover en el end-effector), precio, velocidad, complejidad del mecanismo/montaje.
+
+Como hemos dicho anteriormente, se pretende usar motores paso a paso del tipo Nema 17. Estos motores tienen una resolución de 1.8º, es decir que tienen 200 pasos por vuelta. Esto es si en la configuración del driver se establece como "paso completo". El rotor del motor permanece en un polo Norte o en un polo Sur en cada estado de reposo. Pero el driver utilizado puede funcionar con "microstepping", esto es, utilizar una corriente diferente en las bobinas Norte y Sur, pudiendo establecer el rotor en una posición intermedia entre ambos estados aumentando mucho la resolución y reduciendo el ruido. Pero perdemos un poco de par y si exigimos demasiado al motor podemos perder algún paso (en estos sistemas de bucle abierto es un problema). 
+El manipulador necesita de 2 DOF con el mismo tipo de motor. (Los grados de libertad que no corresponden con la rotación de la base). Estos tienen que mover angularmente el paralelepípedo en una diferencia angular pequeña, por lo que se va a usar una parte pequeña del rango del motor y por tanto vamos a perder resolución. Es por eso que se busca un motor con algún tipo de reductora. El motor dará mas pasos por cada grado girado.  
+
+Tras investigar en internet y ver la ["competencia"](https://es.aliexpress.com/item/32953685916.html?spm=2114.12010615.8148356.3.9bdc57c8uX9QwN&gatewayAdapt=glo2esp), he descubierto que suelen estar equipados con una reductora de ratio 1:50. Lo que aumenta en 50 la resolución del motor.
+
+Existen dos formas coherentes de realizar una reducción de este tipo de motores para este tipo de aplicación:
+- Usar una serie de poleas GT2 hasta lograr la resolución deseada. O usar una bastante grande.
+- Comprar el motor con una reductora planetaria incorporada.
+Nótese que se ha descartado el uso de engranajes como forma de reducción debido a que es inevitable el "backlash" (holgura) en este tipo de sistemas DIY. Una holgura en un sistema que necesita de mucha resolución, es inadmisible. Para esta aplicación se evitará al máximo este problema.
+
 
