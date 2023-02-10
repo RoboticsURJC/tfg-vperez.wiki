@@ -126,7 +126,9 @@ Por esto, tenemos que conocer el tamaño que le queremos dar al conjunto, o al m
 Para hacer pruebas, es muy útil el software de CAD [FreeCad](https://www.freecad.org/). Nos permite en el apartado de "Boceto" crear un diseño y aprovechar los grados de libertad para mover el sistema y ver como se comporta. Todo esto sin tener que hacer ninguna pieza todavía.  
 
 Para entender el concepto, me he basado en el tutorial de Mecatrónica de Obijuan: [Estructuras mecánicas II](https://github.com/myTeachingURJC/Mecatronica/wiki/S3:-Estructuras-mec%C3%A1nicas-(II))  
-Así queda un modelo hecho a mano alzada para conocer las particularidades y singularidades de esta geometría:  
+Así queda un modelo hecho a mano alzada de esta geometría:  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/ff7fe2902e5e6497efaae83aafd65ff1739a0070/img/AprendiendoModeloAlambrico.gif)  
 Se pueden ver ambos grados de libertad en la base del robot.  
+Ahora que tenemos algo con lo que jugar, podemos llevar al robot a las singularidades (estado en el que las condiciones matemáticas que describen el comportamiento de un robot se vuelven indeterminadas o infinitas) y descubrir los límites del robot. Además jugar con el largo de cada segmento para variar su comportamiento. 
+Se puede ver que al robot le cuesta acercar el end-effector debido a una singularidad.
 
