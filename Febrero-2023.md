@@ -83,7 +83,12 @@ Los cables requeridos no tienen que ser muy largos, con 50cm puede valer. El pre
 
 #### Lógica
 La lógica del manipulador queda a cargo del shield que nosotros deseemos. Hay dos opciones comúnmente usadas: 
-- Shield super barato basado en Arduino Uno (clon).
+- Shield super barato basado en Arduino Uno (clon).  
 
-- Shield un poco más costoso basado en ESP con wifi y demás florituras.
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/8526460937cd91df923312be848f9c7f3be5f14f/img/CNCShield.png)  
+
+- Shield MKS un poco más costoso basado en ESP con wifi y demás florituras. La wiki de [Maker Base DLC32](https://github.com/makerbase-mks/MKS-DLC32)   
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/8526460937cd91df923312be848f9c7f3be5f14f/img/MKS.png)  
+
+Ambas son open-hardware y el precio es menor a 18€. Existen otras opciones pero para el propósito estas son las más adecuadas. (Número de ejes, salidas, firmware etc.)
 
