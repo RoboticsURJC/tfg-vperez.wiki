@@ -1,2 +1,5 @@
 Aquí se listan las fuentes de información que han aportado al proyecto:
-- [Design and Implementation of a Robotic Arm using ROS and MoveIt!](https://ieeexplore.ieee.org/abstract/document/8261666/?casa_token=6fGlPrusKEUAAAAA:Zj6vnajB_nsm6tNI82q-XISIw1MlNFP25lM1S-IEZYXgExbvjY-9kxvFpExCqWp6gnf1dGzFdw)
+- [Design and Implementation of a Robotic Arm using ROS and MoveIt!](https://ieeexplore.ieee.org/abstract/document/8261666/?casa_token=6fGlPrusKEUAAAAA:Zj6vnajB_nsm6tNI82q-XISIw1MlNFP25lM1S-IEZYXgExbvjY-9kxvFpExCqWp6gnf1dGzFdw)  
+En este paper se cuenta brevemente a groso modo la experiencia de haber implementado un brazo DIY en el entorno de Move It. El autor realiza un brazo muy simple con servos normales y 3 DOF pero restringidos a 2 DOF, puesto que al usarlos todos en el mismo plano, no puede acceder a un punto 3D. Pero si acceder a un punto 2D con cualquier orientación.  
+**¿Qué se aporta en mi proyecto respecto a este paper?**
+El uso del espacio tri-dimensional. Se propone hacer con motores paso a paso, lo que elimina el traqueteo de los servos y le aporta mucha más robustez. Utilizará software libre y genérico para el control. Basándose en código G, haciendo del robot algo mucho más escalable y estandarizado.
