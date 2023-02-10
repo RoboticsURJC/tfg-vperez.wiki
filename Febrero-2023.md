@@ -134,4 +134,7 @@ Se puede ver que al robot le cuesta acercar el end-effector debido a una singula
 
 ### Optimizando el diseño alámbrico
 Ahora nos vamos a centrar en conseguir un diseño alámbrico que sea capaz de tener la menor cantidad de singularidades y la mayor maniobrabilidad. Para eso toca jugar con los largos de cada paralelepípedo para lograr ajustarlo.
+Aquí tenemos el diseño parametrizado. Tenemos las variables que se encuentran abajo a la izquierda.  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/c4397f5601f6e68bc4048b672f2aac290583c6a1/img/ParalelepipedoRestricciones.png)  
+
 
