@@ -92,5 +92,15 @@ La lógica del manipulador queda a cargo del shield que nosotros deseemos. Hay d
 
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/8526460937cd91df923312be848f9c7f3be5f14f/img/MKS.png)  
 
-Ambas son open-hardware y el precio es menor a 18€. Existen otras opciones pero para el propósito estas son las más adecuadas. (Número de ejes, salidas, firmware etc.)
+Ambas son open-hardware y el precio es menor a 18€. Existen otras opciones pero para el propósito estas son las más adecuadas. (Número de ejes, salidas, firmware etc.)  
+Ambas dan una buena solución al problema. Lo que dependerá realmente será de los drivers. Aún así la MKS tiene una MCU de 32bits vs los 8bits del Arduino, por lo que en la teoría tiene mayor capacidad de cómputo y resolución. En la práctica no se aprecia tanto. Usaremos la segunda opción de momento. Si se desea recortar el precio al máximo se puede usar la primera.
+
+#### Drivers paso a paso
+La parte importante de la electrónica. Lo que se encarga de oscilar las señales de potencia que se envían a cada motor.  
+Un driver de baja calidad añade vibración al motor, ruido y se calienta demasiado. Un driver bueno es más costoso pero más preciso.
+Como vamos a usar motores de pequeño tamaño, no vamos a necesitar de un driver tan grande como un TB6600. Además el shield nos permite conectar unos drivers que siguen un estándar de pines y se suelen montar en este tipo de placas.
+Los más famosos son:  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/0cb46c4e2b560a1cb2508e2c3df7f1a962bd3090/img/drievrs.png)  
+Podemos descartar algunos.
+
 
