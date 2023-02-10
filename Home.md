@@ -1,4 +1,4 @@
-~~# ¿En qué consiste el proyecto?
+~~# ¿En qué consiste el proyecto?~~
 Consiste en realizar un sistema de aparcamiento automático de código abierto, paramétrico y configurable para vehículos con  
 geometría de dirección **Ackermann**, es decir, el sistema de giro de un coche real.
 
