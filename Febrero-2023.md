@@ -86,25 +86,25 @@ La lógica del manipulador queda a cargo del shield que nosotros deseemos. Hay d
 - Shield super barato basado en Arduino Uno (clon).  
 
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/8526460937cd91df923312be848f9c7f3be5f14f/img/CNCShield.png)  
-
-- Shield MKS un poco más costoso basado en ESP con wifi y demás florituras. La wiki de [Maker Base DLC32](https://github.com/makerbase-mks/MKS-DLC32)    
+ 
+- Shield MKS un poco más costoso basado en ESP con wifi y demás florituras. La wiki de [Maker Base DLC32](https://github.com/makerbase-mks/MKS-DLC32)     
   
 
-![](https://github.com/RoboticsURJC/tfg-vperez/blob/8526460937cd91df923312be848f9c7f3be5f14f/img/MKS.png)  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/8526460937cd91df923312be848f9c7f3be5f14f/img/MKS.png)   
 
-Ambas son open-hardware y el precio es menor a 18€. Existen otras opciones pero para el propósito estas son las más adecuadas. (Número de ejes, salidas, firmware etc.)  
-Ambas dan una buena solución al problema. Lo que dependerá realmente será de los drivers. Aún así la MKS tiene una MCU de 32bits vs los 8bits del Arduino, por lo que en la teoría tiene mayor capacidad de cómputo y resolución. En la práctica no se aprecia tanto. Usaremos la segunda opción de momento. Si se desea recortar el precio al máximo se puede usar la primera.
+Ambas son open-hardware y el precio es menor a 18€. Existen otras opciones pero para el propósito estas son las más adecuadas. (Número de ejes, salidas, firmware etc.)   
+Ambas dan una buena solución al problema. Lo que dependerá realmente será de los drivers. Aún así la MKS tiene una MCU de 32bits vs los 8bits del Arduino, por lo que en la teoría tiene mayor capacidad de cómputo y resolución. En la práctica no se aprecia tanto. Usaremos la segunda opción de momento. Si se desea recortar el precio al máximo se puede usar la primera.  
 
 #### Drivers paso a paso
-La parte importante de la electrónica. Lo que se encarga de oscilar las señales de potencia que se envían a cada motor.  
-Un driver de baja calidad añade vibración al motor, ruido y se calienta demasiado. Un driver bueno es más costoso pero más preciso.
-Como vamos a usar motores de pequeño tamaño, no vamos a necesitar de un driver tan grande como un TB6600. Además el shield nos permite conectar unos drivers que siguen un estándar de pines y se suelen montar en este tipo de placas.
+La parte importante de la electrónica. Lo que se encarga de oscilar las señales de potencia que se envían a cada motor.   
+Un driver de baja calidad añade vibración al motor, ruido y se calienta demasiado. Un driver bueno es más costoso pero más preciso.  
+Como vamos a usar motores de pequeño tamaño, no vamos a necesitar de un driver tan grande como un TB6600. Además el shield nos permite conectar unos drivers que siguen un estándar de pines y se suelen montar en este tipo de placas.  
 Los más famosos son:  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/0cb46c4e2b560a1cb2508e2c3df7f1a962bd3090/img/drievrs.png)  
 Los precios, correspondientemente son: 1€, 2€, 2.8€, 2.8€, 3.4€  
 Precios por los 3 que se necesitan: 3€, 6€, 8.4€, 8.4€, 10.2€  
-Aquí se puede elegir lo más barato: A4988 pero es un driver ruidoso y no muy preciso. Pero cumple su cometido.
-En sí se diferencian por la corriente que soportan y por las tecnologías que le añaden más control sobre el motor (sensor de temperatura del driver, comunicación UART, control de consumo para calcular límites de los joints...)
+Aquí se puede elegir lo más barato: A4988 pero es un driver ruidoso y no muy preciso. Pero cumple su cometido.  
+En sí se diferencian por la corriente que soportan y por las tecnologías que le añaden más control sobre el motor (sensor de temperatura del driver, comunicación UART, control de consumo para calcular límites de los joints...)  
 En este proyecto se busca optimizar el robot para que sea funcional y barato. Por ello he comprado ambos drivers, A4988 y el más completo, TMC2209. 3€ vs 10€. Se probarán ambos para comparar en la práctica si merece la pena pagar 7 euros más. Todo suma y si queremos que sea asequible para todo el mundo debemos recortar al máximo.
 
 
