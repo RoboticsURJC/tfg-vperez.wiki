@@ -60,6 +60,18 @@ Aquí se puede ver la comparación de tamaños de una a otra. Se necesitarían 4
 
 Se podría usar este método: zero backlash y cumple la especificación. El costo económico sería de unos 11 € el motor + 4 correas de unos 280mm (4 x 1€) + imprimir 3 poleas conjuntas de 60 y 20 dientes (3 x 0.7€) en PLA + al menos 6 rodamientos, 2 por polea (6 € en total) = aprox 23€ por actuador.
 
-Pros: precio, zero backlash.
-Contras: aumentar la complejidad y tamaño del robot innecesariamente.
+**Pros:** precio, zero backlash.
+**Contras:** aumentar la complejidad y tamaño del robot innecesariamente.
+
+Vamos a evaluar la segunda opción:
+La segunda opción es la comercial. Comprar ya el conjunto hecho. Aquí no hay mucha ciencia que aplicar. El vendedor te dice el ratio y tu eliges. Como curiosidad no suele haber mucha diferencia entre distintos ratios dentro de un modelo, por lo que suele costar prácticamente lo mismo un ratio 1:3 que un ratio 1:120. En nuestro caso vamos a seguir apostando por el ratio 1:50. El precio aproximado, si se busca bien, es de aprox. 26 € (envío + motor + reductor).
+
+**Pros** no es excesivamente caro, muy compacto, fácil de acoplar y montar para alguien que está aprendiendo, full-metal.
+**Contras** usar engranajes planetarios y si la calidad es mala puede tener un ligero backlash.
+
+En mi opinión, la segunda opción es mucho mejor a la larga y la diferencia en precio es ínfima. Para mí es un claro vencedor pese a lo que parecía en un principio.
+Se puede buscar este tipo de motores en páginas chinas, estilo Aliexpress y encontrarse rondando los 30€. En Amazon y similares te venden el mismo producto más caro (unos 45€) pero con un servicio al cliente y tiempo de entrega muy bueno. En mi opinión, si hay tiempo, Aliexpress.  
+
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/b97474c522ea3bc7d8306e0939de73dc9c39c3d0/img/Motor%20precio.png)
+
 
