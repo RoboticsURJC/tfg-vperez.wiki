@@ -72,6 +72,18 @@ La segunda opción es la comercial. Comprar ya el conjunto hecho. Aquí no hay m
 En mi opinión, la segunda opción es mucho mejor a la larga y la diferencia en precio es ínfima. Para mí es un claro vencedor pese a lo que parecía en un principio.
 Se puede buscar este tipo de motores en páginas chinas, estilo Aliexpress y encontrarse rondando los 30€. En Amazon y similares te venden el mismo producto más caro (unos 45€) pero con un servicio al cliente y tiempo de entrega muy bueno. En mi opinión, si hay tiempo, Aliexpress.  
 
-![](https://github.com/RoboticsURJC/tfg-vperez/blob/b97474c522ea3bc7d8306e0939de73dc9c39c3d0/img/Motor%20precio.png)
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/b97474c522ea3bc7d8306e0939de73dc9c39c3d0/img/Motor%20precio.png)  
 
+De este tipo se necesitarían al menos 2 idénticos. Para el grado de libertad de la rotación se podría usar una reducción diferente.
+
+Además se le debe de añadir el precio de los cables que conectan los 3 motores con el shield. En nuestro caso, usamos motores bipolares por lo que utilizan 4 cables. Pero el conector del motor es de 6. 2 de ellos no se utilizan. En el shield elegido (más adelante se hablará de él) tiene un conector de 4 cables. El tipo de conector que encaja en el motor es: XH2.54 de 6 pines macho. El tipo de conector que encaja en la placa es: XH2.54 de 4 pines macho. Aún así dependiendo de la placa puede usar un conector hembra Du-Pont. Eso depende del shield.  
+Los cables requeridos no tienen que ser muy largos, con 50cm puede valer. El precio de los 3 cables rondará los 4€.
+
+### Electrónica 
+
+#### Lógica
+La lógica del manipulador queda a cargo del shield que nosotros deseemos. Hay dos opciones comúnmente usadas: 
+- Shield super barato basado en Arduino Uno (clon).
+
+- Shield un poco más costoso basado en ESP con wifi y demás florituras.
 
