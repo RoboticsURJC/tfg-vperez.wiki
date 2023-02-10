@@ -101,8 +101,8 @@ Un driver de baja calidad añade vibración al motor, ruido y se calienta demasi
 Como vamos a usar motores de pequeño tamaño, no vamos a necesitar de un driver tan grande como un TB6600. Además el shield nos permite conectar unos drivers que siguen un estándar de pines y se suelen montar en este tipo de placas.
 Los más famosos son:  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/0cb46c4e2b560a1cb2508e2c3df7f1a962bd3090/img/drievrs.png)  
-Los precios, correspondientemente son: 1€, 2€, 2.8€, 2.8€, 3.4€
-Precios por los 3 que se necesitan: 3€, 6€, 8.4€, 8.4€, 10.2€
+Los precios, correspondientemente son: 1€, 2€, 2.8€, 2.8€, 3.4€  
+Precios por los 3 que se necesitan: 3€, 6€, 8.4€, 8.4€, 10.2€  
 Aquí se puede elegir lo más barato: A4988 pero es un driver ruidoso y no muy preciso. Pero cumple su cometido.
 En sí se diferencian por la corriente que soportan y por las tecnologías que le añaden más control sobre el motor (sensor de temperatura del driver, comunicación UART, control de consumo para calcular límites de los joints...)
 En este proyecto se busca optimizar el robot para que sea funcional y barato. Por ello he comprado ambos drivers, A4988 y el más completo, TMC2209. 3€ vs 10€. Se probarán ambos para comparar en la práctica si merece la pena pagar 7 euros más. Todo suma y si queremos que sea asequible para todo el mundo debemos recortar al máximo.
