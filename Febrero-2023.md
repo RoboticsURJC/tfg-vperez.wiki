@@ -169,3 +169,18 @@ Los motores son bastante pesados y todo el peso de la estructura recae sobre ell
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/30ddf7eb628a59b4d6c945741f8d83d9cd9cb6e4/img/soporte_real_modelo.png)  
   
 Ahora, es cuando debemos establecer el tamaño de nuestro manipulador. En función de algún segmento o ancho, debemos de establecer la escala. Una buena idea es mirar lo que ya existe y ver que dimensiones aproximadas tiene una cierta parte. Probablemente no te digan con exactitud lo que mide, pero podemos estimarlo. Un tamaño demasiado pequeño haría un manipulador poco útil y uno demasiado grande añadiría una fuerza extra sobre el motor lo que haría que se perdiese fuerza utilizable.
+Aquí se puede ver una imagen de un robot que utiliza motores similares:  
+![](https://i.pinimg.com/736x/2c/16/8b/2c168bf1359588ad3cf25509e920bde5.jpg)  
+Podemos establecer que el paralelepípedo superior tiene un largo de aprox. 20cm. A partir de esto, debemos hacer una regla de 3 y extraer todas las medidas.  
+Por ejemplo, a partir del diseño alámbrico, las variables quedarían asi:  
+(Siendo largoParalelepipedo2 = 18cm y en diseño = 6cm  -> Escalar todo 3x)
+| Variable      | Modelo alámbrico | Diseño real |
+| ------------- | ------------- | ------------- |
+| LargoParalelepipedo1  | 80mm  |249mm |
+| AnchoParalelepipedo1-1  | 26mm  | 78.9mm |
+| AnchoParalelepipedo1-2  | 30mm  | 90mm |
+| LargoParalelepipedo2  | 60mm  | 180mm |
+| AnchoParalelepipedo2  | 20mm  | 60mm |
+| LargoCodo | 20mm  | 60mm |
+| AnguloBase | 130º  | 130º|
+
