@@ -144,4 +144,18 @@ Se puede obtener el archivo del modelo alámbrico desde [aquí](https://github.c
 ## Comenzando con el boceto 3D
 Ahora, hay que definir como será la mecánica exacta de nuestro manipulador. Respetando, claro está, el modelo alámbrico. En esta geometría prácticamente todos los joints son pasivos a excepción de los dos brazos que giran individualmente y constituyen ambos grados de libertad.  
 He realizado el siguiente boceto a mano con el fin de ubicar en el espacio los diferentes segmentos que constituyen la cadena cinemática.  
-![](https://github.com/RoboticsURJC/tfg-vperez/blob/fe71ca00efbc4ea4f8cf7718cb72ffb50779e784/img/bocetoManipulador.jpeg)
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/fe71ca00efbc4ea4f8cf7718cb72ffb50779e784/img/bocetoManipulador.jpeg)  
+Hacer un boceto es muy útil antes de empezar a diseñar. Sirve para organizar las ideas y situar cada pieza en su posición sin que choquen entre ellas. Esto no es un diseño minucioso de lo que será el brazo.  
+## Comenzando con las pruebas en 3D
+Ahora, se recomienda empezar a diseñar lo que será un prototipo. Consiste en plasmar lo del boceto en objetos reales 3D y ver como se comporta. Debe ser simple, pero representar las características generales que se pretenden conseguir. Es útil para probar los límites reales de las articulaciones, encontrar puntos flacos, saber de antemano las zonas que necesitarán de más grosor de material (conocer como de endeble es), tolerancias etc. Pero la más importante es saber si es funcional y viable, antes de invertir tiempo y dinero en construir el real.  
+Para ello, me he basado en el diseño alámbrico que hemos realizado antes, y lo he escalado hasta un punto que me resulte rápido de imprimir y barato.  
+Después he seguido el boceto 3D dibujado a mano, y he escogido un ancho de pieza acorde con el tamaño. Para simplificar más la construcción, he usado el propio hilo de PLA como eje de las articulaciones, por lo que los agujeros de los ejes tienen 2mm de diámetro.  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/3865b27d14ae0e92997f076bbdb231d2f1a0cc5e/img/manipulador_prototipo.png)
+
+### Imprimiendo el modelo
+Para imprimir el modelo, dispuse todas las piezas en la misma tirada de impresión. Como son muy pequeñas apenas tardó 2h y ya tenía todas listas para montar. Usé PLA amarillo para los ejes de las piezas y fundí los extremos con un mechero y el dedo, para evitar que se salgan los "pasadores". Para mi sorpresa, quedó muy resistente y giraba sin resistencia ya que el hilo de PLA es liso.  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/3865b27d14ae0e92997f076bbdb231d2f1a0cc5e/img/prototipo_foto2.JPEG)  
+Ahora solo quedaba probar el movimiento usando los dos grados de libertad de esta parte del brazo.  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/3865b27d14ae0e92997f076bbdb231d2f1a0cc5e/img/manipulador_prototipo.gif)  
+
+
