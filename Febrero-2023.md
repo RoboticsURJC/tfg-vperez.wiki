@@ -164,4 +164,7 @@ El funcionamiento es más que correcto. Este modelo a escala me va a venir muy b
 ## Comenzando con el diseño CAD real
 Tras probar el funcionamiento y encontrar las fortalezas/debilidades, me dispongo a tratar de diseñar, poco a poco, el modelo real en base a lo anterior.  
 Para diseñarlo y hacer cambios rápidos, uso el software Fusion 360. NO es software libre pero existe una versión gratuita que me permite realizar todo esto sin limitaciones, además de verse visualmente mucho mejor. Aún así, el diseño final será realizado en FreeCAD puesto que el propósito es crear un proyecto con alma libre.  
-Lo primero que he realizado es diseñar el motor en 3D en base a las medidas que la página me ha proporcionado. Cuando llegue el motor se medirá manualmente por si las moscas. Tras esto, he 
+Lo primero que he realizado es diseñar el motor en 3D en base a las medidas que la página me ha proporcionado. Cuando llegue el motor se medirá manualmente por si las moscas. Tras esto, he dispuesto ambos en la posición que quiero que tomen y les he diseñado un soporte para sujetarlos a la base.  
+Los motores son bastante pesados y todo el peso de la estructura recae sobre ellos, por lo que es conveniente hacer un soporte así de robusto. Además considerando que trabajamos con plástico y no metal.  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/30ddf7eb628a59b4d6c945741f8d83d9cd9cb6e4/img/soporte_real_modelo.png)  
+
