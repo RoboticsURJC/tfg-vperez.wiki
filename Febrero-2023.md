@@ -176,7 +176,7 @@ Por ejemplo, a partir del diseño alámbrico, las variables quedarían asi:
 (Siendo largoParalelepipedo2 = 18cm y en diseño = 6cm  -> Escalar todo 3x)
 | Variable      | Modelo alámbrico | Diseño real |
 | ------------- | ------------- | ------------- |
-| LargoParalelepipedo1  | 80mm  |249mm |
+| LargoParalelepipedo1  | 80mm  |240mm |
 | AnchoParalelepipedo1-1  | 26mm  | 78.9mm |
 | AnchoParalelepipedo1-2  | 30mm  | 90mm |
 | LargoParalelepipedo2  | 60mm  | 180mm |
