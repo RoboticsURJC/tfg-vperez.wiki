@@ -157,5 +157,9 @@ Para imprimir el modelo, dispuse todas las piezas en la misma tirada de impresi�
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/3865b27d14ae0e92997f076bbdb231d2f1a0cc5e/img/prototipo_foto2.JPEG)  
 Ahora solo quedaba probar el movimiento usando los dos grados de libertad de esta parte del brazo.  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/3865b27d14ae0e92997f076bbdb231d2f1a0cc5e/img/manipulador_prototipo.gif)  
+  
+
+El funcionamiento es más que correcto. Este modelo a escala me va a venir muy bien a la hora de diseñar el real. Por ejemplo, tuve que añadir dos arandelas finas en el eje del codo, ya que los salientes de los ejes de las articulaciones rozaban entre sí y bloqueaban el movimiento. En el modelo real ya se que debería diseñarlo con un espaciador. Además puedo ver que cuanto más finos son los segmentos del brazo más puedo cerrarlo sin que colisione con sí mismo. En el diseño real intentaré hacerlos finos pero sin sacrificar rigidez. Aún así se perderá un poco de recorrido. Por lo demás, creo que está bastante bien. Siento que tengo que tener cuidado con las holguras de los ejes puesto que si tiene mucha, podría suponer un traqueteo en el brazo.  
+
 
 
