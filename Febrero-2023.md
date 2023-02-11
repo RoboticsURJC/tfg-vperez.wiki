@@ -161,5 +161,7 @@ Ahora solo quedaba probar el movimiento usando los dos grados de libertad de est
 
 El funcionamiento es más que correcto. Este modelo a escala me va a venir muy bien a la hora de diseñar el real. Por ejemplo, tuve que añadir dos arandelas finas en el eje del codo, ya que los salientes de los ejes de las articulaciones rozaban entre sí y bloqueaban el movimiento. En el modelo real ya se que debería diseñarlo con un espaciador. Además puedo ver que cuanto más finos son los segmentos del brazo más puedo cerrarlo sin que colisione con sí mismo. En el diseño real intentaré hacerlos finos pero sin sacrificar rigidez. Aún así se perderá un poco de recorrido. Por lo demás, creo que está bastante bien. Siento que tengo que tener cuidado con las holguras de los ejes puesto que si tiene mucha, podría suponer un traqueteo en el brazo.  
 
-
-
+## Comenzando con el diseño CAD real
+Tras probar el funcionamiento y encontrar las fortalezas/debilidades, me dispongo a tratar de diseñar, poco a poco, el modelo real en base a lo anterior.  
+Para diseñarlo y hacer cambios rápidos, uso el software Fusion 360. NO es software libre pero existe una versión gratuita que me permite realizar todo esto sin limitaciones, además de verse visualmente mucho mejor. Aún así, el diseño final será realizado en FreeCAD puesto que el propósito es crear un proyecto con alma libre.  
+Lo primero que he realizado es diseñar el motor en 3D en base a las medidas que la página me ha proporcionado. Cuando llegue el motor se medirá manualmente por si las moscas. Tras esto, he 
