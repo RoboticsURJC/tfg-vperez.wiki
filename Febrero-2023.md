@@ -167,4 +167,5 @@ Para diseñarlo y hacer cambios rápidos, uso el software Fusion 360. NO es soft
 Lo primero que he realizado es diseñar el motor en 3D en base a las medidas que la página me ha proporcionado. Cuando llegue el motor se medirá manualmente por si las moscas. Tras esto, he dispuesto ambos en la posición que quiero que tomen y les he diseñado un soporte para sujetarlos a la base.  
 Los motores son bastante pesados y todo el peso de la estructura recae sobre ellos, por lo que es conveniente hacer un soporte así de robusto. Además considerando que trabajamos con plástico y no metal.  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/30ddf7eb628a59b4d6c945741f8d83d9cd9cb6e4/img/soporte_real_modelo.png)  
-
+  
+Ahora, es cuando debemos establecer el tamaño de nuestro manipulador. En función de algún segmento o ancho, debemos de establecer la escala. Una buena idea es mirar lo que ya existe y ver que dimensiones aproximadas tiene una cierta parte. Probablemente no te digan con exactitud lo que mide, pero podemos estimarlo. Un tamaño demasiado pequeño haría un manipulador poco útil y uno demasiado grande añadiría una fuerza extra sobre el motor lo que haría que se perdiese fuerza utilizable.
