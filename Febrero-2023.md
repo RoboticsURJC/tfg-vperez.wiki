@@ -171,16 +171,16 @@ Los motores son bastante pesados y todo el peso de la estructura recae sobre ell
 Ahora, es cuando debemos establecer el tamaño de nuestro manipulador. En función de algún segmento o ancho, debemos de establecer la escala. Una buena idea es mirar lo que ya existe y ver que dimensiones aproximadas tiene una cierta parte. Probablemente no te digan con exactitud lo que mide, pero podemos estimarlo. Un tamaño demasiado pequeño haría un manipulador poco útil y uno demasiado grande añadiría una fuerza extra sobre el motor lo que haría que se perdiese fuerza utilizable.
 Aquí se puede ver una imagen de un robot que utiliza motores similares:  
 ![](https://i.pinimg.com/736x/2c/16/8b/2c168bf1359588ad3cf25509e920bde5.jpg)  
-Podemos establecer que el paralelepípedo superior tiene un largo de aprox. 15cm (22 cm es el total). A partir de esto, debemos hacer una regla de 3 y extraer todas las medidas.  
+Podemos establecer que el paralelepípedo superior tiene un largo de aprox. 16cm (22 cm es el total). A partir de esto, debemos hacer una regla de 3 y extraer todas las medidas.  
 Por ejemplo, a partir del diseño alámbrico, las variables quedarían así:  
-(Siendo largoParalelepipedo2 = 15cm y en diseño = 6cm  -> Escalar todo 2.5x)
+(Siendo largoParalelepipedo2 = 16.25cm y en diseño = 6.5cm  -> Escalar todo 2.5x)
 | Variable      | Modelo alámbrico | Diseño real |
 | ------------- | ------------- | ------------- |
-| LargoParalelepipedo1  | 80mm  |200mm |
+| LargoParalelepipedo1  | 75mm  |187.5mm |
 | AnchoParalelepipedo1-1  | 26mm  | 65mm |
 | AnchoParalelepipedo1-2  | 30mm  | 75mm |
-| LargoParalelepipedo2  | 60mm  | 150mm |
-| AnchoParalelepipedo2  | 20mm  | 50mm |
-| LargoCodo | 20mm  | 50mm |
+| LargoParalelepipedo2  | 65mm  | 162.5mm |
+| AnchoParalelepipedo2  | 25mm  | 62.5mm |
+| LargoCodo | 30mm  | 75mm |
 | AnguloBase | 130º  | 130º|
 
