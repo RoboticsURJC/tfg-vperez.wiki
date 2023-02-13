@@ -192,6 +192,7 @@ Así queda la cinemática inversa:
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/d30819146e00c5303ae1ac3fa599998887f9cfe7/img/invert_kinematics.jpg)
 
 #### Entendiendo el paralelogramo como una cadena cinemática abierta
-En este momento, me percaté de que el ángulo de la barra larga es siempre 180 grados menos que theta. Sumado a lo anterior: "ancho del paralelogramo 1 no afecta en nada en el comportamiento del end-effector". Me di cuenta que podía definir el comportamiento como una cadena cinemática abierta tradicional de un robot tipo RR. Esto es una gran ventaja puesto que este tipo de mecánica si la admite URDF y el IK simple que incorpora move it. Todavía queda solucionar el apartado visual, pero esto es un gran avance.
+En este momento, me percaté de que el ángulo de la barra larga es siempre 180 grados menos que theta. Sumado a lo anterior: "ancho del paralelogramo 1 no afecta en nada en el comportamiento del end-effector". Me di cuenta que podía definir el comportamiento como una cadena cinemática abierta tradicional de un robot tipo RR. Esto es una gran ventaja puesto que este tipo de mecánica si la admite URDF y el IK simple que incorpora move it. Todavía queda solucionar el apartado visual, pero esto es un gran avance.  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/3939602b1c305c039503790a77a01ec958a8eb1b/img/parallel-to-RR.jpg)  
 
 
