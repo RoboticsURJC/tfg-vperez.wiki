@@ -183,12 +183,13 @@ Entonces, me dispuse a entender las entrañas del funcionamiento de este tipo de
 Primero, quise hallar la cinemática directa para poder expresar un punto (x,y) en función de ambos grados de libertad (alpha, theta).  
 Para ello, partí del modelo alámbrico simplificado. Simplificado, puesto que eliminé de los cálculos el segundo paralelogramo ya que deducí que su único propósito era mantener el end-effector paralelo al suelo y por tanto de momento podía obviarlo.  
 El dibujo y la cinemática resulta así:  
-
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/d30819146e00c5303ae1ac3fa599998887f9cfe7/img/direct_kinematics.jpg)  
 Aquí, empezó mi primera deducción. El ancho del paralelogramo 1 no afecta en nada en el comportamiento del end-effector.
 
 #### Calculando la cinemática inversa.
 Para realizarla, partí de la cinemática inversa y usé Matlab para expresar las ecuaciones en función de alpha y theta.  Para esto usé la symbolic toolbox. Esto también se puede realizar en python mediante sympy. El resultado que me arrojaba era muy largo puesto que se ve que evitaba el uso de raíces cuadradas en la solución y la "simplificación" no era lo que yo me esperaba. Por esto, lo realicé a mano. No se tarda tanto y queda más simplificado desde el punto de vista humano. 
 Así queda la cinemática inversa:  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/d30819146e00c5303ae1ac3fa599998887f9cfe7/img/invert_kinematics.jpg)
 
 #### Entendiendo el paralelogramo como una cadena cinemática abierta
 En este momento, me percaté de que el ángulo de la barra larga es siempre 180 grados menos que theta. Sumado a lo anterior: "ancho del paralelogramo 1 no afecta en nada en el comportamiento del end-effector". Me di cuenta que podía definir el comportamiento como una cadena cinemática abierta tradicional de un robot tipo RR. Esto es una gran ventaja puesto que este tipo de mecánica si la admite URDF y el IK simple que incorpora move it. Todavía queda solucionar el apartado visual, pero esto es un gran avance.
