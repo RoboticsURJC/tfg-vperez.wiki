@@ -175,6 +175,7 @@ Intenté probar a hacer uno muy simple, pero me encontré dos problemas. El prim
 ### Tratando de solucionar el problema de cinemática cerrada 
 Se necesitan principalmente dos cosas para implementar el robot en Move It: un URDF visual que contenga colisiones y ciertos movimientos y un URDF que contenga la información necesaria de los joints para que el módulo de IK (inverse kinematics) sea capaz de entregar el valor al que hay que situar cada grado de libertad si se quiere conseguir alcanzar un punto (x,y).  
 Generalmente con un URDF para las dos cosas sirve a la perfección, puesto que al fin al cabo son lo mismo. Pero en robots con paralelogramos, la cosa cambia y mucho, ya que **no están soportados** en move it por la limitación del URDF.  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/2603f77fd3536e24c4b61347cfeb2b581e799515/img/closed-open_kinematics.jpg)
 
 Entonces, me dispuse a entender las entrañas del funcionamiento de este tipo de robots para obtener un módulo de IK apto. Es entonces cuando empecé a simplificar el modelo alámbrico y darme cuenta de cosas. En un primer momento, yo tenía pensado crear un robot que sigue un modelo alámbrico concreto y dejar al move it el trabajo de las cinemáticas. Nada más lejos de la realidad, porque mi idea se vio frustrada por esta limitación.  
 
