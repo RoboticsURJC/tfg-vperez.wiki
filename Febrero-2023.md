@@ -167,20 +167,29 @@ Para diseñarlo y hacer cambios rápidos, uso el software Fusion 360. NO es soft
 Lo primero que he realizado es diseñar el motor en 3D en base a las medidas que la página me ha proporcionado. Cuando llegue el motor se medirá manualmente por si las moscas. Tras esto, he dispuesto ambos en la posición que quiero que tomen y les he diseñado un soporte para sujetarlos a la base.  
 Los motores son bastante pesados y todo el peso de la estructura recae sobre ellos, por lo que es conveniente hacer un soporte así de robusto. Además considerando que trabajamos con plástico y no metal.  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/30ddf7eb628a59b4d6c945741f8d83d9cd9cb6e4/img/soporte_real_modelo.png)  
-  
-Ahora, es cuando debemos establecer el tamaño de nuestro manipulador. En función de algún segmento o ancho, debemos de establecer la escala. Una buena idea es mirar lo que ya existe y ver que dimensiones aproximadas tiene una cierta parte. Probablemente no te digan con exactitud lo que mide, pero podemos estimarlo. Un tamaño demasiado pequeño haría un manipulador poco útil y uno demasiado grande añadiría una fuerza extra sobre el motor lo que haría que se perdiese fuerza utilizable.
-Aquí se puede ver una imagen de un robot que utiliza motores similares:  
-![](https://i.pinimg.com/736x/2c/16/8b/2c168bf1359588ad3cf25509e920bde5.jpg)  
-Podemos establecer que el paralelepípedo superior tiene un largo de aprox. 16cm (22 cm es el total). A partir de esto, debemos hacer una regla de 3 y extraer todas las medidas.  
-Por ejemplo, a partir del diseño alámbrico, las variables quedarían así:  
-(Siendo largoParalelepipedo2 = 16.25cm y en diseño = 6.5cm  -> Escalar todo 2.5x)
-| Variable      | Modelo alámbrico | Diseño real |
-| ------------- | ------------- | ------------- |
-| LargoParalelepipedo1  | 75mm  |187.5mm |
-| AnchoParalelepipedo1-1  | 26mm  | 65mm |
-| AnchoParalelepipedo1-2  | 30mm  | 75mm |
-| LargoParalelepipedo2  | 65mm  | 162.5mm |
-| AnchoParalelepipedo2  | 25mm  | 62.5mm |
-| LargoCodo | 30mm  | 75mm |
-| AnguloBase | 130º  | 130º|
+
+## Esto está muy bien, pero... ¿Este tipo de robot será posible implementarlo en el framework Move It? 
+Move It tiene un asistente de configuración. Este asistente es una intefaz gráfica que permite paso a paso configurar todos los aspectos del robot (límites, colisiones, colisiones con sí mismo, comportamientos de los joints, etc).  
+Intenté probar a hacer uno muy simple, pero me encontré dos problemas. El primero, al añadir un fichero .urdf, el programa no responde (debe de ser un bug, ya he abierto la issue) y el segundo, que admite ficheros .urdf. Para un robot normal esto no debería ser un problema, ya que URDF tiene un esquema de tipo árbol para definir los joints. Esto significa que un hijo solo puede tener un padre. El problema viene cuando se quiere implementar en URDF un robot de cadena cinemática cerrada como el nuestro (pararelogramos). Por definición debe existir un hijo que dependa de dos links padre. Tras investigar por internet, la gente comentaba que no es una limitación de Move It, sino de URDF. Pero, ¿no nos vamos a rendir todavía no?  
+
+### Tratando de solucionar el problema de cinemática cerrada 
+Se necesitan principalmente dos cosas para implementar el robot en Move It: un URDF visual que contenga colisiones y ciertos movimientos y un URDF que contenga la información necesaria de los joints para que el módulo de IK (inverse kinematics) sea capaz de entregar el valor al que hay que situar cada grado de libertad si se quiere conseguir alcanzar un punto (x,y).  
+Generalmente con un URDF para las dos cosas sirve a la perfección, puesto que al fin al cabo son lo mismo. Pero en robots con paralelogramos, la cosa cambia y mucho, ya que **no están soportados** en move it por la limitación del URDF.  
+
+Entonces, me dispuse a entender las entrañas del funcionamiento de este tipo de robots para obtener un módulo de IK apto. Es entonces cuando empecé a simplificar el modelo alámbrico y darme cuenta de cosas. En un primer momento, yo tenía pensado crear un robot que sigue un modelo alámbrico concreto y dejar al move it el trabajo de las cinemáticas. Nada más lejos de la realidad, porque mi idea se vio frustrada por esta limitación.  
+
+#### Empezando con la cinemática directa.
+Primero, quise hallar la cinemática directa para poder expresar un punto (x,y) en función de ambos grados de libertad (alpha, theta).  
+Para ello, partí del modelo alámbrico simplificado. Simplificado, puesto que eliminé de los cálculos el segundo paralelogramo ya que deducí que su único propósito era mantener el end-effector paralelo al suelo y por tanto de momento podía obviarlo.  
+El dibujo y la cinemática resulta así:  
+
+Aquí, empezó mi primera deducción. El ancho del paralelogramo 1 no afecta en nada en el comportamiento del end-effector.
+
+#### Calculando la cinemática inversa.
+Para realizarla, partí de la cinemática inversa y usé Matlab para expresar las ecuaciones en función de alpha y theta.  Para esto usé la symbolic toolbox. Esto también se puede realizar en python mediante sympy. El resultado que me arrojaba era muy largo puesto que se ve que evitaba el uso de raíces cuadradas en la solución y la "simplificación" no era lo que yo me esperaba. Por esto, lo realicé a mano. No se tarda tanto y queda más simplificado desde el punto de vista humano. 
+Así queda la cinemática inversa:  
+
+#### Entendiendo el paralelogramo como una cadena cinemática abierta
+En este momento, me percaté de que el ángulo de la barra larga es siempre 180 grados menos que theta. Sumado a lo anterior: "ancho del paralelogramo 1 no afecta en nada en el comportamiento del end-effector". Me di cuenta que podía definir el comportamiento como una cadena cinemática abierta tradicional de un robot tipo RR. Esto es una gran ventaja puesto que este tipo de mecánica si la admite URDF y el IK simple que incorpora move it. Todavía queda solucionar el apartado visual, pero esto es un gran avance.
+
 
