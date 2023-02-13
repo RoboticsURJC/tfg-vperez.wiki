@@ -199,9 +199,11 @@ En este momento, me percaté de que el ángulo de la barra larga es siempre 180 
 En cuanto al asistente de configuración, solo queda esperar a que lo solucionen. Intenté reinstalar desde fuentes y desde el binario para Ubuntu 22.04 y ambos fallaban. Está disponible, en principio, para ROS2 Rolling y Galactic, pero Humble es la última versión estable. 
 
 ## Empezando con el URDF
-Para visualizar el URDF según lo voy creando, he usado [esta](https://mymodelrobot.appspot.com/) página.  
+Para visualizar el URDF, según lo voy creando, he usado [esta](https://mymodelrobot.appspot.com/) página.  
 Así queda un modelo sencillo con el tercer DOF en la base.  
-![](https://github.com/RoboticsURJC/tfg-vperez/blob/a25e6b36c4d8401216bcdd69f37e7d3bd686485a/img/RR-gif.gif)
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/a25e6b36c4d8401216bcdd69f37e7d3bd686485a/img/RR-gif.gif)  
+¿Como puedo diseñar un modelo y convertirlo a URDF a partir de un diseño CAD?  
+[Phobos](https://github.com/dfki-ric/phobos)
 
 
 
