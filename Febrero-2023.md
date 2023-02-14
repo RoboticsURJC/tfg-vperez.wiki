@@ -173,11 +173,11 @@ Move It tiene un asistente de configuración. Este asistente es una intefaz grá
 Intenté probar a hacer uno muy simple, pero me encontré dos problemas. El primero, al añadir un fichero .urdf, el programa no responde (debe de ser un bug, ya he abierto la issue) y el segundo, que admite ficheros .urdf. Para un robot normal esto no debería ser un problema, ya que URDF tiene un esquema de tipo árbol para definir los joints. Esto significa que un hijo solo puede tener un padre. El problema viene cuando se quiere implementar en URDF un robot de cadena cinemática cerrada como el nuestro (pararelogramos). Por definición debe existir un hijo que dependa de dos links padre. Tras investigar por internet, la gente comentaba que no es una limitación de Move It, sino de URDF. Pero, ¿no nos vamos a rendir todavía no?  
 
 ### Tratando de solucionar el problema de cinemática cerrada 
-Se necesitan principalmente dos cosas para implementar el robot en Move It: un URDF visual que contenga colisiones y ciertos movimientos y un URDF que contenga la información necesaria de los joints para que el módulo de IK (inverse kinematics) sea capaz de entregar el valor al que hay que situar cada grado de libertad si se quiere conseguir alcanzar un punto (x,y).  
-Generalmente con un URDF para las dos cosas sirve a la perfección, puesto que al fin al cabo son lo mismo. Pero en robots con paralelogramos, la cosa cambia y mucho, ya que **no están soportados** en move it por la limitación del URDF.  
+Para implementar un robot nuevo en Move It, se necesita partir de un URDF que describa el robot. (Apartado visual, cinemática y máscaras de colisiones).
+Pero en robots con paralelogramos, la cosa cambia y mucho, ya que **no están soportados** en move it por la limitación del URDF.  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/2603f77fd3536e24c4b61347cfeb2b581e799515/img/closed-open_kinematics.jpg)
 
-Entonces, me dispuse a entender las entrañas del funcionamiento de este tipo de robots para obtener un módulo de IK apto. Es entonces cuando empecé a simplificar el modelo alámbrico y darme cuenta de cosas. En un primer momento, yo tenía pensado crear un robot que sigue un modelo alámbrico concreto y dejar al move it el trabajo de las cinemáticas. Nada más lejos de la realidad, porque mi idea se vio frustrada por esta limitación.  
+Entonces, me dispuse a entender las entrañas del funcionamiento de este tipo de robots para obtener un módulo de IK apto. Es entonces cuando empecé a simplificar el modelo alámbrico y darme cuenta de cosas. En un primer momento, yo tenía pensado crear un robot que sigue un modelo alámbrico concreto y dejar a Move It el trabajo de las cinemáticas. Nada más lejos de la realidad, porque mi idea se vio frustrada por esta limitación.  
 
 #### Empezando con la cinemática directa.
 Primero, quise hallar la cinemática directa para poder expresar un punto (x,y) en función de ambos grados de libertad (alpha, theta).  
@@ -202,8 +202,12 @@ En cuanto al asistente de configuración, solo queda esperar a que lo solucionen
 Para visualizar el URDF, según lo voy creando, he usado [esta](https://mymodelrobot.appspot.com/) página.  
 Así queda un modelo sencillo con el tercer DOF en la base.  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/a25e6b36c4d8401216bcdd69f37e7d3bd686485a/img/RR-gif.gif)  
-¿Como puedo diseñar un modelo y convertirlo a URDF a partir de un diseño CAD?  
-[Phobos](https://github.com/dfki-ric/phobos)
+
+### ¿Como puedo diseñar un modelo y convertirlo a URDF a partir de un diseño CAD?  
+Crear un robot a base de esferas, cilindros y cubos no es lo mejor cuando se quiere representar con fidelidad un modelo real. Por lo que me planteo la pregunta de si se puede hacer un diseño en FreeCad o similares y convertirlo a URDF.  
+En principio sí. Además hay varias maneras. El formato URDF permite añadir mallas, como por ejemplo STL. Se puede incluir las mallas desde el propio fichero o se puede usar una herramienta que lo convierta directamente. Tras investigar, cada programa de diseño 3D suele tener un plugin creado por la comunidad para exportar a este formato. FreeCAD tiene uno pero está desatendido desde hace mucho tiempo. Es por esto que he elegido usar [Phobos](https://github.com/dfki-ric/phobos). Es más moderno y es para Blender. No hace falta diseñar en Blender, podemos diseñar en FreeCAD e incluirlos en el Blender.  
+ 
+
 
 
 
