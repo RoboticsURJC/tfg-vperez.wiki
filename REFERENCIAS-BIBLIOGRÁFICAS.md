@@ -8,3 +8,10 @@ El uso del espacio tri-dimensional. Se propone hacer con motores paso a paso, lo
 Se encuentra muy bien documentado y con tutoriales. Pero solo aporta el software de alto nivel. Útil para aprender usando robots simulados profesionales.  
 **¿Qué se aporta en mi proyecto respecto al software?**
 Se implementa un nodo ROS que aplica en el apartado "Controllers" de la arquitectura Move It. Se encargará de subscribirse al topic de salida del Move It y convertir toda esa información en código G entendible para nuestro manipulador y trasmitirlo mediante el puerto serie del ordenador.
+
+Robots de este estilo comerciales:
+-  [DexArm](https://rotrics.com/products/dexarm) sobre los 800€ la versión del robot solo.
+Construcción de plástico, 3 DOF + 1DOF en el END-EFFECTOR si pagas más por el accesorio. Pensado para usar múltiples accesorios en la punta "plug and play". No usa rodamientos en los joints pasivos. Usa nema 17 con reductora de correa. Tiene un payload alto: 500g según la web (habría que ver como se comporta con esos 500g).
+
+- [DOBOT Magician](https://www.mybotshop.de/DOBOT-Magician-Basic-Robot-arm) 1.3k - 2k €.
+Construcción metálica. Más calidad. Ejes metálicos de pasador. Tiene un payload alto: 500g según la web (si los debe cumplir). Usa Nema 17 con reductora planetaria.
