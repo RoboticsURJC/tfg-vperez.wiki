@@ -205,7 +205,8 @@ Así queda un modelo sencillo con el tercer DOF en la base.
 
 ### ¿Como puedo diseñar un modelo y convertirlo a URDF a partir de un diseño CAD?  
 Crear un robot a base de esferas, cilindros y cubos no es lo mejor cuando se quiere representar con fidelidad un modelo real. Por lo que me planteo la pregunta de si se puede hacer un diseño en FreeCad o similares y convertirlo a URDF.  
-En principio sí. Además hay varias maneras. El formato URDF permite añadir mallas, como por ejemplo STL. Se puede incluir las mallas desde el propio fichero o se puede usar una herramienta que lo convierta directamente. Tras investigar, cada programa de diseño 3D suele tener un plugin creado por la comunidad para exportar a este formato. FreeCAD tiene uno pero está desatendido desde hace mucho tiempo. Es por esto que he elegido usar [Phobos](https://github.com/dfki-ric/phobos). Es más moderno y es para Blender. No hace falta diseñar en Blender, podemos diseñar en FreeCAD e incluirlos en el Blender.  
+En principio sí. Además hay varias maneras. El formato URDF permite añadir mallas, como por ejemplo STL. Se puede incluir las mallas desde el propio fichero o se puede usar una herramienta que lo convierta directamente. Tras investigar, cada programa de diseño 3D suele tener un plugin creado por la comunidad para exportar a este formato. FreeCAD tiene uno pero está desatendido desde hace mucho tiempo. Es por esto que he elegido usar [Phobos](https://github.com/dfki-ric/phobos). Es más moderno y es para Blender. No hace falta diseñar en Blender, podemos diseñar en FreeCAD e incluirlos en el Blender.  El flujo de trabajo sería: Diseñar pieza en FreeCAD, exportar como .glTF, importar el .glTF en Blender y configurarlo con Phobos. Posteriormente este plugin generaría el URDF.  
+
  
 
 
