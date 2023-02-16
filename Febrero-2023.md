@@ -42,8 +42,25 @@ En esta sección se investigará para evaluar el coste-beneficio de los componen
 ### Motores
 En función de la geometría establecida surgen una serie de compromisos. Resolución, payload (carga útil que puede mover en el end-effector), precio, velocidad, complejidad del mecanismo/montaje.
 
-Como hemos dicho anteriormente, se pretende usar motores paso a paso del tipo Nema 17. Estos motores tienen una resolución de 1.8º, es decir que tienen 200 pasos por vuelta. Esto es si en la configuración del driver se establece como "paso completo". El rotor del motor permanece en un polo Norte o en un polo Sur en cada estado de reposo. Pero el driver utilizado puede funcionar con "microstepping", esto es, utilizar una corriente diferente en las bobinas Norte y Sur, pudiendo establecer el rotor en una posición intermedia entre ambos estados aumentando mucho la resolución y reduciendo el ruido. Pero perdemos un poco de par y si exigimos demasiado al motor podemos perder algún paso (en estos sistemas de bucle abierto es un problema). 
-El manipulador necesita de 2 DOF con el mismo tipo de motor. (Los grados de libertad que no corresponden con la rotación de la base). Estos tienen que mover angularmente el paralelepípedo en una diferencia angular pequeña, por lo que se va a usar una parte pequeña del rango del motor y por tanto vamos a perder resolución. Es por eso que se busca un motor con algún tipo de reductora. El motor dará mas pasos por cada grado girado.  
+Como hemos dicho anteriormente, se pretende usar motores paso a paso del tipo Nema 17. Estos motores tienen una resolución de 1.8º, es decir que tienen 200 pasos por vuelta. Esto es si en la configuración del driver se establece como "paso completo"(El rotor del motor permanece en un polo Norte o en un polo Sur en cada estado de reposo). Pero el driver utilizado puede funcionar con "microstepping", esto es, utilizar una corriente diferente en las bobinas Norte y Sur, pudiendo establecer el rotor en una posición intermedia entre ambos estados aumentando mucho la resolución y reduciendo el ruido. Pero perdemos un poco de par y si exigimos demasiado al motor podemos perder algún paso (en estos sistemas de bucle abierto es un problema). 
+
+El manipulador necesita de 2 DOF con el mismo tipo de motor. (Los grados de libertad que no corresponden con la rotación de la base). Estos tienen que mover angularmente el paralelepípedo en una diferencia angular pequeña, por lo que se va a usar una parte pequeña del rango del motor y por tanto vamos a perder resolución. Es por eso que se busca un motor con algún tipo de reductora.
+
+Pero... ¿Qué tan potentes deben de ser los motores? ¿Cuál es la mejor manera de hacer una reductora?
+Como ya sabemos, dentro de los motores nema 17 existen modelos con mayor y menor torque. Estos, son más largos cuánto mayor torque pueden dar y además consumen más. Una buena de obtener el conjunto "motor + reducción" es conseguir estimar el torque que se va a necesitar para la aplicación.  
+Para ello, vamos a calcular el torque que se necesitará en cada joint para poder mantener el payload en su sitio en la configuración del robot que más torque requiere:  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/4673498701df7cb8b19ea4d99e3b419ff8b11f34/img/DinamicModel.jpeg)
+El robot que vamos a hacer se comporta como un robot RR (Rotación-Rotación).
+L1 y L2 son los largos de cada link. T1 y T2 son los torques en las articulaciones que se estarían aplicando. M1 y M2 son las masas de cada link respectivamente. Payload es la carga útil que se quiere levantar usando el brazo. G es la gravedad de la Tierra, o la de Marte, si se desea usar allí ;).
+
+Ahora,  podemos ir dando valores a las variables y obtener T1 y T2. Para realizar pruebas y automatizar el proceso he generado el siguiente [script](https://github.com/RoboticsURJC/tfg-vperez/blob/0df492e856238fe31698c7653cfd02a9db71d993/src/manipulator_design/MaxTorque.py).  
+Aquí tenemos los resultados de los torques si: L1=L2=15cm, M1=M2=300g, Payload=300g.
+
+Ahora debemos ver que opciones de motor nema 17 existen y como de grande debe ser la reductora para lograr ese torque.  
+
+Los Nema 17 suelen tener entre 0.2 y 0.7 N.m (los típicos 0.5).  Por lo que si suponemos que usamos uno típico, necesitaríamos una reductora de 1:
+
+
 
 Tras investigar en internet y ver la ["competencia"](https://es.aliexpress.com/item/32953685916.html?spm=2114.12010615.8148356.3.9bdc57c8uX9QwN&gatewayAdapt=glo2esp), he descubierto que suelen estar equipados con una reductora de ratio 1:50. Lo que aumenta en 50 la resolución del motor. Esto sería 0.036º grados por paso.¡Sin usar microstepping!
 
