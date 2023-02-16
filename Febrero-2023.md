@@ -46,7 +46,7 @@ Como hemos dicho anteriormente, se pretende usar motores paso a paso del tipo Ne
 
 El manipulador necesita de 2 DOF con el mismo tipo de motor. (Los grados de libertad que no corresponden con la rotación de la base). Estos tienen que mover angularmente el paralelepípedo en una diferencia angular pequeña, por lo que se va a usar una parte pequeña del rango del motor y por tanto vamos a perder resolución. Es por eso que se busca un motor con algún tipo de reductora.
 
-Pero... ¿Qué tan potentes deben de ser los motores? ¿Cuál es la mejor manera de hacer una reductora?
+Pero... ¿Qué tan potentes deben de ser los motores?
 Como ya sabemos, dentro de los motores nema 17 existen modelos con mayor y menor torque. Estos, son más largos cuánto mayor torque pueden dar y además consumen más. Una buena de obtener el conjunto "motor + reducción" es conseguir estimar el torque que se va a necesitar para la aplicación.  
 Para ello, vamos a calcular el torque que se necesitará en cada joint para poder mantener el payload en su sitio en la configuración del robot que más torque requiere:  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/4673498701df7cb8b19ea4d99e3b419ff8b11f34/img/DinamicModel.jpeg)
@@ -58,44 +58,47 @@ Aquí tenemos los resultados de los torques si: L1=L2=15cm, M1=M2=300g, Payload=
 
 Ahora debemos ver que opciones de motor nema 17 existen y como de grande debe ser la reductora para lograr ese torque.  
 
-Los Nema 17 suelen tener entre 0.2 y 0.7 N.m (los típicos 0.5).  Por lo que si suponemos que usamos uno típico, necesitaríamos una reductora de 1:
+Los Nema 17 suelen tener entre 0.2 y 0.7 N.m (los típicos 0.5).  Por lo que si suponemos que usamos uno típico, necesitaríamos mínimo, una reductora de 1:3.4 .  
 
+¿Cuál es la mejor manera de hacer una reductora?
+Consideramos como mejor, aquella que cumpla lo que queremos por un precio que nos permitimos.  
+Compromisos:
+- Poco "backlash".
+- Poco compleja.
+- Solución robusta. Ya que el peso del brazo caerá sobre los dos grados de libertad.
+- Precio menor a 30€ por DOF.
+- Resolución de al menos 0.5º por paso completo.
 
-
-Tras investigar en internet y ver la ["competencia"](https://es.aliexpress.com/item/32953685916.html?spm=2114.12010615.8148356.3.9bdc57c8uX9QwN&gatewayAdapt=glo2esp), he descubierto que suelen estar equipados con una reductora de ratio 1:50. Lo que aumenta en 50 la resolución del motor. Esto sería 0.036º grados por paso.¡Sin usar microstepping!
-
-Existen dos formas coherentes de realizar una reducción de este tipo de motores para este tipo de aplicación:
-- Usar una serie de poleas GT2 hasta lograr la resolución deseada. O usar una bastante grande.
-- Comprar el motor con una reductora planetaria incorporada.
-Nótese que se ha descartado el uso de engranajes como forma de reducción debido a que es inevitable el "backlash" (holgura) en este tipo de sistemas DIY. Una holgura en un sistema que necesita de mucha resolución, es inadmisible. Para esta aplicación se evitará al máximo este problema.
-
-Vamos a evaluar la primera opción: 
-- Partimos que la polea que se acopla al motor es del tipo GT2 (como las impresoras 3D) de 20T. Siendo esta la nomenclatura utilizada para referirse al número de dientes de la polea. Por lo que para conseguir una reducción de 1:50 necesitaríamos una polea de 50 veces la primera o concatenar una serie de ellas. En el primer caso serían 1000 dientes! Podemos usar [esta página](https://avtehnik.github.io/gt2-gear-genaretor/) para hacernos a la idea de como de grande sería una polea respecto a la que ya conocemos de 20T. Como vemos es absurdamente grande. Si por ejemplo concatenamos 20 -> 60-20 -> 60-20 -> 60. Estaríamos consiguiendo una reducción de 3 * 3 * 3 = 1:27 y aún así necesitaríamos de otra más para llegar al ratio deseado.  
-Aquí se puede ver la comparación de tamaños de una a otra. Se necesitarían 4 de las grandes.  
-
-![](https://github.com/RoboticsURJC/tfg-vperez/blob/a73e4e78150461c4951505edceecafa35e0c3b9e/img/GT2%2020%20to%2060.png)
-
-Se podría usar este método: zero backlash y cumple la especificación. El costo económico sería de unos 11 € el motor + 4 correas de unos 280mm (4 x 1€) + imprimir 3 poleas conjuntas de 60 y 20 dientes (3 x 0.7€) en PLA + al menos 6 rodamientos, 2 por polea (6 € en total) = aprox 23€ por actuador.
-
-**Pros:** precio, zero backlash.
-**Contras:** aumentar la complejidad y tamaño del robot innecesariamente.
-
-Vamos a evaluar la segunda opción:
-La segunda opción es la comercial. Comprar ya el conjunto hecho. Aquí no hay mucha ciencia que aplicar. El vendedor te dice el ratio y tu eliges. Como curiosidad no suele haber mucha diferencia entre distintos ratios dentro de un modelo, por lo que suele costar prácticamente lo mismo un ratio 1:3 que un ratio 1:120. En nuestro caso vamos a seguir apostando por el ratio 1:50. El precio aproximado, si se busca bien, es de aprox. 26 € (envío + motor + reductor).
-
-**Pros** no es excesivamente caro, muy compacto, fácil de acoplar y montar para alguien que está aprendiendo, full-metal.
-**Contras** usar engranajes planetarios y si la calidad es mala puede tener un ligero backlash.
-
-En mi opinión, la segunda opción es mucho mejor a la larga y la diferencia en precio es ínfima. Para mí es un claro vencedor pese a lo que parecía en un principio.
-Se puede buscar este tipo de motores en páginas chinas, estilo Aliexpress y encontrarse rondando los 30€. En Amazon y similares te venden el mismo producto más caro (unos 45€) pero con un servicio al cliente y tiempo de entrega muy bueno. En mi opinión, si hay tiempo, Aliexpress.  
-
+**Opción 1:**   
+Hacer uso de una reductora comercial. Utilizan engranajes planetarios en serie para conseguir el ratio deseado.
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/b97474c522ea3bc7d8306e0939de73dc9c39c3d0/img/Motor%20precio.png)  
 
-De este tipo se necesitarían al menos 2 idénticos. Para el grado de libertad de la rotación se podría usar una reducción diferente.
+Pros:  
+- Cero complejidad.  
+- Tiene un eje de 8MM (bastante ancho) con rodamientos, que supone un buen soporte para el link.  
+- Tiene la reducción que queramos en un tamaño muy compacto.  
+Contras:  
+- Tiene "backlash". Dependerá del número de etapas y el ratio. Cuanto mayor es, más engranajes en serie lleva y más holgura tendrá. El fabricante te suele especificar este valor. En torno a 2º de juego en un motor económico de ratio 1:5 (26€). Menos de 1º en motores de 40€.  
+- Suelen ser caros si se busca un poco de precisión.    
+Precio estimado por DOF:  
+26-40€  
+ 
+**Opción 2:**  
+Usar poleas GT2. Se imprimen poleas GT2 que formarán parte del chásis del robot y se unen entre sí con correas (las típicas de una impresora 3D).  
 
-Además se le debe de añadir el precio de los cables que conectan los 3 motores con el shield. En nuestro caso, usamos motores bipolares por lo que utilizan 4 cables. Pero el conector del motor es de 6. 2 de ellos no se utilizan. En el shield elegido (más adelante se hablará de él) tiene un conector de 4 cables. El tipo de conector que encaja en el motor es: XH2.54 de 6 pines macho. El tipo de conector que encaja en la placa es: XH2.54 de 4 pines macho. Aún así dependiendo de la placa puede usar un conector hembra Du-Pont. Eso depende del shield.  
-Los cables requeridos no tienen que ser muy largos, con 50cm puede valer. El precio de los 3 cables rondará los 4€.
+Pros:  
+- Zero backlash  
+- Permite usar cualquier motor nema 17 que entregue el torque necesario.
+- Es económico ya que la polea se imprime en 3D y solo habría que comprar la polea que se acopla al motor (debe ser de metal) y la correa. (Unos 3€ en total.)
+Contras:  
+- Usar más de un conjunto de poleas es aparatoso e ineficiente.
+- Aumenta la complejidad del conjunto.
+- El motor tendrá que funcionar a velocidades más lentas -> Más consumo -> Más calor en el motor.
+Precio estimado por DOF:  
+(Motor: 17€ + Correa: 1.5€ + Polea motor: 1.5€ + Rodamientos: 4€) = 24€  
 
+
+Algunos motores incluyen los cables necesarios que van desde el driver, hasta el motor. Si no, se deberían comprar. Valen en torno a 4€. Pero para este tipo de robot se necesitan los más cortos posibles ( menor de 25cm), que son baratos.  
 ### Electrónica 
 
 #### Lógica
@@ -125,14 +128,20 @@ En sí se diferencian por la corriente que soportan y por las tecnologías que l
 En este proyecto se busca optimizar el robot para que sea funcional y barato. Por ello he comprado ambos drivers, A4988 y el más completo, TMC2209. 3€ vs 10€. Se probarán ambos para comparar en la práctica si merece la pena pagar 7 euros más. Todo suma y si queremos que sea asequible para todo el mundo debemos recortar al máximo.
 
 #### Alimentación
-Como hemos dicho anteriormente, es necesario alimentar al manipulador con al menos 12-24v y 6A. Para esto, debemos conseguir una fuente de alimentación que pueda dar esa potencia. Aquí hay tantas opciones como marcas. Una mala fuente puede echar a perder toda la electrónica y añadir ruido eléctrico al sistema haciendo que los motores hagan más ruido molesto de lo normal.  
-Los motores elegidos, dicen consumir 1.3A (Suelen rondar los 1.7A) por lo que es poco. Juega a nuestra favor a la hora de elegir la fuente. En este caso, 
-el mínimo sería de 3.9A. Pero lo correcto sería elegir una de 5A para dejar margen y evitar forzar una fuente de alimentación china.
 
-Si suponemos que alimentamos el conjunto a 24v, necesitamos una fuente de 24v 120w de salida. Aún así no todos los motores se moverán a la par y el consumo real será menor. Pero estas fuentes, si son chinas no dan realmente lo que anuncian. Un poco más de potencia no hace mal. El motor tomará solo la que necesita y la fuente no estará al 100% continuamente. 
-También será objeto de este proyecto, evaluar el consumo real en el prototipo para encontrar el harware idóneo para esta aplicación. En este caso se ha comprado una fuente de 150w (muy sobrado de potencia) ya que el precio era céntimos mayor a una de 120w y la puedo utilizar para otros proyectos que voy realizando. El costo ha sido de 15€ envío incluido.
+Como hemos dicho anteriormente, es necesario alimentar al manipulador con al menos 12-24v. Aquí hay tantas opciones como marcas. Una mala fuente puede echar a perder toda la electrónica y añadir ruido eléctrico al sistema haciendo que los motores hagan más ruido molesto de lo normal.  
 
-Podemos encontrar una así por 15€ en páginas chinas. Si se puede invertir más en una de calidad, es recomendable hacerlo. Para motores alimentados a 12v se pueden usar viejas fuentes de PC que entregan 6A.
+La alimentación de estos motores es un tema peliagudo, por eso voy a tratar de explicar de la mejor manera que pueda los conceptos básicos de su alimentación.  
+
+Estos motores, funcionan con imanes y bobinas. Polarizando estas de una forma concreta, se consigue el movimiento.  
+El fabricante los denota con una intensidad (1.3, 1.5, 1.7, 2 A). Esta es la intensidad máxima que puede circular por la bobina sin que esta se dañe.  Además, el fabricante nos da la resistencia de la misma por lo que podemos calcular el voltaje necesario y la potencia consumida en el motor.  
+La bobina suele ser de 1.5 ohm, entonces por la ley de ohm, tendrá una tensión nominal de 3v para un motor de 2A.  
+¿Esto quiere decir que deba ser alimentado a 3v?  
+NO!. Esto está calculado para una bobina estacionaria y el motor parado en una posición, continuamente excitando dicha bobina. En una aplicación normal el motor se mueve y por tanto la intensidad cambiará. El voltaje dependerá de la velocidad del motor. Al ir más rápido necesitará mayor voltaje para conseguir dicha intensidad rápido y no perder torque en el motor. El truco aquí se encuentra en el driver. Estos drivers están pensados para limitar la **potencia** que se le entrega al motor para evitar que se queme. Por lo que se pueden alimentar a voltajes entre 12 y 24v, que si están bien configurados le entrega al motor solamente la potencia configurada. Si no tuviese esta limitación el driver, a 12v circularía una corriente enorme por la bobina que la dañaría al instante.  
+Además, como dato a tener en cuenta, se suele tomar como corriente del motor para hacer los cálculos, el 80% de la máxima. Esto se hace para mantener el motor lejos del máximo y hacer que se sobrecaliente menos. (Sobre todo en aplicaciones como estas, que requiere tener el motor bloqueado cuando no se mueve el brazo para evitar que se caiga).
+
+Entonces, ¿Qué fuente hace falta?  
+Pues dependerá de la potencia eléctrica de los 3 DOF, de la consumida en la placa y la disipada por ineficiencias en el driver. Además de un margen del 30% de seguridad.
 
 ### Resto de componentes 
 El resto de componentes son rodamientos, tornillos, tuercas, plástico de impresión 3D, alguna correa dentada, etc. Según se diseñe y se avance con el proyecto se irán demandando más componentes.  
