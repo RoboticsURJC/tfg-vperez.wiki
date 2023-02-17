@@ -97,6 +97,10 @@ Contras:
 Precio estimado por DOF:  
 (Motor: 17€ + Correa: 1.5€ + Polea motor: 1.5€ + Rodamientos: 4€) = 24€  
 
+Decisión:
+Se ha decidido la segunda opción. Esto se ha hecho así por el tema del backlash. En este tipo de robots que tienen que moverse en un rango de grados muy pequeño, una holgura de tantos grados supone una incertidumbre muy grande en la posición del end-effector, reduciendo mucho su exactitud.  
+Además no es tan fácil para cualquiera acceder a estos motores, ya que son más difíciles de encontrar. 
+Para conseguir las características dinámicas anteriores, se pretende usar motores nema 17 de 0.64 N.m y una reducción de poleas GT2 de 20T-80T (1:4).
 
 Algunos motores incluyen los cables necesarios que van desde el driver, hasta el motor. Si no, se deberían comprar. Valen en torno a 4€. Pero para este tipo de robot se necesitan los más cortos posibles ( menor de 25cm), que son baratos.  
 ### Electrónica 
@@ -141,7 +145,13 @@ NO!. Esto está calculado para una bobina estacionaria y el motor parado en una 
 Además, como dato a tener en cuenta, se suele tomar como corriente del motor para hacer los cálculos, el 80% de la máxima. Esto se hace para mantener el motor lejos del máximo y hacer que se sobrecaliente menos. (Sobre todo en aplicaciones como estas, que requiere tener el motor bloqueado cuando no se mueve el brazo para evitar que se caiga).
 
 Entonces, ¿Qué fuente hace falta?  
-Pues dependerá de la potencia eléctrica de los 3 DOF, de la consumida en la placa y la disipada por ineficiencias en el driver. Además de un margen del 30% de seguridad.
+Pues dependerá de la potencia consumida por los 3 DOF, de la consumida en la placa y la disipada por ineficiencias en el driver. Además de un margen del 30% de seguridad. 
+Un motor nema 17 de 2A, limitado a 1.6A y con una resistencia de fase de 2 ohm consume 5.12W (I*I*R) estando parado. Es complejo cuanto consumirá estando en movimiento. Esto se calculará en la práctica para conocer el consumo real. 
+Mi impresora 3D usa una fuente de 24v 350W. Alimenta 4 motores Nema 17 medianos, una cama caliente y el hot-end. Según internet: "Las camas calientes 20x20 suelen tener un consumo de unos 90-100W aproximadamente". En el caso del hot-end: "su potencia suele ser de entre 30W y 50W, siendo los de 40W lo más comunes". Además, "Por ejemplo, normalmente puede esperar que la cama alcance hasta 260 vatios mientras se calienta".
+
+Es decir cuando la impresora se esta calentando: 310W de consumo. Mientras que funciona, el consumo de los elementos calientes bajan hasta los 140W. 
+Por lo que aproximadamente utilizaría 170W para los motores, dejando 40W de margen a la fuente.
+En el caso de este proyecto se hará uso de una fuente de 24v 150W que tengo por casa. Ya comprobaremos si es suficiente o no. Veremos si está dando siempre su máximo (nada recomendable) o va sobrada para esta aplicación. Como referencia, realicé una CNC que usa este tipo de motores y se usó una fuente 120w de PC con buenos resultados. 
 
 ### Resto de componentes 
 El resto de componentes son rodamientos, tornillos, tuercas, plástico de impresión 3D, alguna correa dentada, etc. Según se diseñe y se avance con el proyecto se irán demandando más componentes.  
@@ -189,6 +199,9 @@ El funcionamiento es más que correcto. Este modelo a escala me va a venir muy b
 
 ## Comenzando con el diseño CAD real
 Tras probar el funcionamiento y encontrar las fortalezas/debilidades, me dispongo a tratar de diseñar, poco a poco, el modelo real en base a lo anterior.  
+Para hacer el diseño más realista a la vista, me voy a basar en modelos 3D de los motores y otros componentes, publicados en internet. Como por ejemplo, este [motor](https://grabcad.com/library/nema17-x-60-1) que va a llevar el robot.
+
+
 Para diseñarlo y hacer cambios rápidos, uso el software Fusion 360. NO es software libre pero existe una versión gratuita que me permite realizar todo esto sin limitaciones, además de verse visualmente mucho mejor. Aún así, el diseño final será realizado en FreeCAD puesto que el propósito es crear un proyecto con alma libre.  
 Lo primero que he realizado es diseñar el motor en 3D en base a las medidas que la página me ha proporcionado. Cuando llegue el motor se medirá manualmente por si las moscas. Tras esto, he dispuesto ambos en la posición que quiero que tomen y les he diseñado un soporte para sujetarlos a la base.  
 Los motores son bastante pesados y todo el peso de la estructura recae sobre ellos, por lo que es conveniente hacer un soporte así de robusto. Además considerando que trabajamos con plástico y no metal.  
