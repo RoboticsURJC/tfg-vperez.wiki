@@ -197,16 +197,6 @@ Ahora solo quedaba probar el movimiento usando los dos grados de libertad de est
 
 El funcionamiento es más que correcto. Este modelo a escala me va a venir muy bien a la hora de diseñar el real. Por ejemplo, tuve que añadir dos arandelas finas en el eje del codo, ya que los salientes de los ejes de las articulaciones rozaban entre sí y bloqueaban el movimiento. En el modelo real ya se que debería diseñarlo con un espaciador. Además puedo ver que cuanto más finos son los segmentos del brazo más puedo cerrarlo sin que colisione con sí mismo. En el diseño real intentaré hacerlos finos pero sin sacrificar rigidez. Aún así se perderá un poco de recorrido. Por lo demás, creo que está bastante bien. Siento que tengo que tener cuidado con las holguras de los ejes puesto que si tiene mucha, podría suponer un traqueteo en el brazo.  
 
-## Comenzando con el diseño CAD real
-Tras probar el funcionamiento y encontrar las fortalezas/debilidades, me dispongo a tratar de diseñar, poco a poco, el modelo real en base a lo anterior.  
-Para hacer el diseño más realista a la vista, me voy a basar en modelos 3D de los motores y otros componentes, publicados en internet. Como por ejemplo, este [motor](https://grabcad.com/library/nema17-x-60-1) que va a llevar el robot.
-
-
-Para diseñarlo y hacer cambios rápidos, uso el software Fusion 360. NO es software libre pero existe una versión gratuita que me permite realizar todo esto sin limitaciones, además de verse visualmente mucho mejor. Aún así, el diseño final será realizado en FreeCAD puesto que el propósito es crear un proyecto con alma libre.  
-Lo primero que he realizado es diseñar el motor en 3D en base a las medidas que la página me ha proporcionado. Cuando llegue el motor se medirá manualmente por si las moscas. Tras esto, he dispuesto ambos en la posición que quiero que tomen y les he diseñado un soporte para sujetarlos a la base.  
-Los motores son bastante pesados y todo el peso de la estructura recae sobre ellos, por lo que es conveniente hacer un soporte así de robusto. Además considerando que trabajamos con plástico y no metal.  
-![](https://github.com/RoboticsURJC/tfg-vperez/blob/30ddf7eb628a59b4d6c945741f8d83d9cd9cb6e4/img/soporte_real_modelo.png)  
-
 ## Esto está muy bien, pero... ¿Este tipo de robot será posible implementarlo en el framework Move It? 
 Move It tiene un asistente de configuración. Este asistente es una intefaz gráfica que permite paso a paso configurar todos los aspectos del robot (límites, colisiones, colisiones con sí mismo, comportamientos de los joints, etc).  
 Intenté probar a hacer uno muy simple, pero me encontré dos problemas. El primero, al añadir un fichero .urdf, el programa no responde (debe de ser un bug, ya he abierto la issue) y el segundo, que admite ficheros .urdf. Para un robot normal esto no debería ser un problema, ya que URDF tiene un esquema de tipo árbol para definir los joints. Esto significa que un hijo solo puede tener un padre. El problema viene cuando se quiere implementar en URDF un robot de cadena cinemática cerrada como el nuestro (pararelogramos). Por definición debe existir un hijo que dependa de dos links padre. Tras investigar por internet, la gente comentaba que no es una limitación de Move It, sino de URDF. Pero, ¿no nos vamos a rendir todavía no?  
