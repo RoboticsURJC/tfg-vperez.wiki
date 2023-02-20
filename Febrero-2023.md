@@ -256,6 +256,12 @@ En cuanto al punto de "Las correas se compran en función del perímetro", he re
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/75c43f1e34130852fd4b314033c3afdba43792e3/img/largocorrea.png)  
 A mano, he dibujado el contorno de la correa. Esto me hace una idea del largo adecuado. Por ejemplo, he considerado que el largo correcto sería 250mm. No es muy común encontrar correas de esta medida. Suelen ser o de 200mm o de 280mm. Buscando por Aliexpress se encuentran facilmente correas de 252mm, que nos vienen perfecto. En este proyecto se están usando correas de 6mm de ancho. También existen de 10mm, cuidado.  
 
+Ahora, hay que idear una manera de unir ambas piezas(las piezas a las que atornillamos los motores). Para esto, he usado una plancha gruesa y pretendo unirlo todo mediante tornillos largos pasantes o varillas roscadas.  Además esta base se utiliza para unir el motor que girará la base respecto al suelo.  Esta parte es crítica puesto que tiene que hacer una unión del conjunto bastante firme. Se plantea usar nervios o piezas extra en caso de que la unión sea demasiado débil.  
+Así quedaría una primera ejecución de la idea. Se cambiarán cosas según vayan surgiendo los problemas.  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/71dda769787f0240b6ab688e648be48ef7318925/img/xyz_explanations_.jpg)  
+
+
+
 
 
 
