@@ -236,7 +236,16 @@ Así queda un modelo sencillo con el tercer DOF en la base.
 Crear un robot a base de esferas, cilindros y cubos no es lo mejor cuando se quiere representar con fidelidad un modelo real. Por lo que me planteo la pregunta de si se puede hacer un diseño en FreeCad o similares y convertirlo a URDF.  
 En principio sí. Además hay varias maneras. El formato URDF permite añadir mallas, como por ejemplo STL. Se puede incluir las mallas desde el propio fichero o se puede usar una herramienta que lo convierta directamente. Tras investigar, cada programa de diseño 3D suele tener un plugin creado por la comunidad para exportar a este formato. FreeCAD tiene uno pero está desatendido desde hace mucho tiempo. Es por esto que he elegido usar [Phobos](https://github.com/dfki-ric/phobos). Es más moderno y es para Blender. No hace falta diseñar en Blender, podemos diseñar en FreeCAD e incluirlos en el Blender.  El flujo de trabajo sería: Diseñar pieza en FreeCAD, exportar como .glTF, importar el .glTF en Blender y configurarlo con Phobos. Posteriormente este plugin generaría el URDF.  
 
- 
+### Comenzando el diseño del robot real
+Una vez tenemos la base de lo que queremos, debemos de construir a partir de ahí. El diseño real debe de ser simple y eficaz. Al menos el primer robot que hagamos. Con la práctica y la experiencia se harán más compactos, eficientes y duraderos.  
+Para empezar a diseñar, vamos a necesitar de un boceto o guía de la que partir. Algo de lo que tirar. Una buena idea es, una vez nos vayan llegando los componentes, situarlos en la mesa y tratarlos de colocar de tal manera que todo cuadre en la realidad. Esto nos ayuda a tener una idea espacial de los componentes.  Por ejemplo, para hacer el diseño de la base rotatoria del robot, coloqué de la siguiente manera los motores. En mi opinión era una manera de colocar el peso lo más abajo posible y usar el mínimo de piezas. No es la manera más compacta del mundo, pero es funcional.  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/99db48e6884fbfec2d985e29c23fe87bfc8e19ba/img/bocetoRealBase.jpg)  
+
+Además se deben tener las siguientes consideraciones a la hora de usar una reducción con correas:  
+- La correa tiene que estar muy tensa. Es importante que esté muy tensa para evitar que se deslice y pierda la tracción. Hay que tener en cuenta que los dientes son pequeños.  Esto implica que tiene que existir un mecanismo que permita tensarla.
+- Las correas se compran en función del perímetro. Debemos diseñarlo de tal manera que exista una correa con una medida típica que nos valga.  
+- Si la reducción es muy grande, la correa traccionará sobre menor superficie en la polea pequeña lo que hará que se pueda deslizar. Por esto, se tiene que considerar el uso de algún rodamiento que ajuste la trayectoria de la tangente para proporcionar más agarre a la polea pequeña.
+- Al requerir de tensión, la polea pasiva debe de tener un eje con rodamiento, en caso contrario el rozamiento será muy grande y evitará el movimiento correcto del sistema.
 
 
 
