@@ -245,7 +245,15 @@ Además se deben tener las siguientes consideraciones a la hora de usar una redu
 - La correa tiene que estar muy tensa. Es importante que esté muy tensa para evitar que se deslice y pierda la tracción. Hay que tener en cuenta que los dientes son pequeños.  Esto implica que tiene que existir un mecanismo que permita tensarla.
 - Las correas se compran en función del perímetro. Debemos diseñarlo de tal manera que exista una correa con una medida típica que nos valga.  
 - Si la reducción es muy grande, la correa traccionará sobre menor superficie en la polea pequeña lo que hará que se pueda deslizar. Por esto, se tiene que considerar el uso de algún rodamiento que ajuste la trayectoria de la tangente para proporcionar más agarre a la polea pequeña.
-- Al requerir de tensión, la polea pasiva debe de tener un eje con rodamiento, en caso contrario el rozamiento será muy grande y evitará el movimiento correcto del sistema.
+- Al requerir de tensión, la polea pasiva debe de tener un eje con rodamiento, en caso contrario el rozamiento será muy grande y evitará el movimiento correcto del sistema.  
+
+Aquí se muestra la solución que he ideado para solucionar algunos de los problemas mencionados (posteriormente se pondrán rodamientos en la polea grande):  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/99db48e6884fbfec2d985e29c23fe87bfc8e19ba/img/correaTensionExplicacion.jpg)  
+
+Propongo el uso de unos carriles de unos 10mm que permita desplazar la posición del motor en función de la tensión que se le quiera dar a la correa.  
+Propongo el uso de dos rodamientos de brida contrapuestos para desviar la correa y otorgar mayor superficie de agarre a la polea pequeña. Este tipo de rodamientos son usados en impresoras 3D en el extremo de la correa que no tiene el motor.  
+
+
 
 
 
