@@ -252,7 +252,9 @@ Aquí se muestra la solución que he ideado para solucionar algunos de los probl
 
 Propongo el uso de unos carriles de unos 10mm que permita desplazar la posición del motor en función de la tensión que se le quiera dar a la correa.  
 Propongo el uso de dos rodamientos de brida contrapuestos para desviar la correa y otorgar mayor superficie de agarre a la polea pequeña. Este tipo de rodamientos son usados en impresoras 3D en el extremo de la correa que no tiene el motor.  
-
+En cuanto al punto de "Las correas se compran en función del perímetro", he realizado la siguiente medición:  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/75c43f1e34130852fd4b314033c3afdba43792e3/img/largocorrea.png)  
+A mano, he dibujado el contorno de la correa. Esto me hace una idea del largo adecuado. Por ejemplo, he considerado que el largo correcto sería 250mm. No es muy común encontrar correas de esta medida. Suelen ser o de 200mm o de 280mm. Buscando por Aliexpress se encuentran facilmente correas de 252mm, que nos vienen perfecto. En este proyecto se están usando correas de 6mm de ancho. También existen de 10mm, cuidado.  
 
 
 
