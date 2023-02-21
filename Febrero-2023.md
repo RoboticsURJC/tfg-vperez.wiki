@@ -260,6 +260,22 @@ Ahora, hay que idear una manera de unir ambas piezas(las piezas a las que atorni
 Así quedaría una primera ejecución de la idea. Se cambiarán cosas según vayan surgiendo los problemas.  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/71dda769787f0240b6ab688e648be48ef7318925/img/xyz_explanations_.jpg)  
 
+Ahora, me he puesto a pensar como sería la base que conectaría esto con el suelo. Funcionalmente consta de una polea unida a la parte del robot que irá anclado al suelo. Pero me surgió la pregunta de ¿Dónde colocar la placa base?. 
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/fb29b451fe50a8f08a62f21d2f2d5d3e97358eda/img/dilema_Placa_abajo.png)  
+ 
+Llegué a la conclusión de que la placa base puede ir en los siguientes sitios:  
+- Montado en la parte que rota del robot (Junto con el resto de componentes).  
+No creo que sea lo mejor puesto que aumenta el peso en la parte alta y hace que el cable de conexión al PC esté moviéndose constantemente según gira el robot. Puede dañar el conector o desenchufarse solo.
+- Montado en la parte fija del robot (La unión brazo-suelo).  
+Iría debajo de la correa en un soporte para ella. El cable de datos no se giraría, pero los de los motores sí. No creo que sea un problema ya que son lo suficientemente largos para realizar una vuelta y este tipo de cables son más finos por lo que no habría problema a la hora de redirigirlos por donde queramos para evitar que se pillen con el mecanismo.  
+- Montado en una carcasa separado del resto del brazo (Junto a la fuente de alimentación por ejemplo).  
+Es la opción más sencilla, pero quizás no la más ideal. Lo ideal es que el brazo tenga toda la electrónica a excepción de la alimentación (Es una petaca muy grande). Además que la alimentación puede venir de batería o de la luz, y puede necesitar o no de una fuente de alimentación. En cambio la placa siempre es necesaria.  
+
+Es por esto que he elegido la opción del medio. Creo que aunque le sume altura al robot, interesa tener todo junto en una misma unidad. He realizado un diseño sencillo en el que se puede ver como quedaría la placa en la situación propuesta:  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/fb29b451fe50a8f08a62f21d2f2d5d3e97358eda/img/Placa_abajo_concept.png)  
+
+ 
+
 
 
 
