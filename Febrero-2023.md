@@ -279,9 +279,32 @@ En este [3D preview](https://3dviewer.net/#model=https://github.com/RoboticsURJC
 ### Solucionando el problema con el asistente de Move It  
 Hace una semana, describí el problema con el asistente. Básicamente el programa no pasaba de la primera fase (carga del URDF). Abrí una [issue](https://github.com/ros-planning/moveit2/issues/1944) y como veía que no me respondían, escribí a **henningkayser@picknik.ai**. Este es un colaborador importante del proyecto Move it. Encontré su correo en su perfil de Github. Desconozco si lo vio ya que no me respondió, pero al día de escribirle, empezaron a responderme personas a la issue. Al final, un chico ha dado con el problema y me ha comentado que están trabajando en él. Pero para hacerlo funcionar me ha indicado que el URDF tiene que estar dentro de un paquete de ROS2. Hecho esto, ya he conseguido que no me falle el asistente (al menos en la primera fase). Como están trabajando en ello, al final de este proyecto probablemente tengamos el problema parcheado.  
 
-### Empezando con el controlador del manipulador
+### Empezando con el controlador del manipulador  
+Se ha decidido usar [grbl](https://github.com/gnea/grbl) para el control del hardware. La razón es sencilla, grbl es un firmware pensado para dispositivos estilo Arduino, ESP y similares para el control de máquinas CNC con motores paso a paso. Es una solución existente potente y confiable. Además al estar disponible para múltiples placas permite realizar el robot con variedad de placas distintas y abstrae completamente del hardware a las capas superiores (SW que corre en el PC). De tal manera que si algún día se decide cambiar la placa, si esta es compatible con grbl, no habrá que realizar ningún cambio en el sistema. El firmware grbl trabaja bajo el estándar G-CODE. Se trata de el lenguaje más usado en control numérico. Se compone de una serie de instrucciones G que se envían/leen en el firmware del controlador y contienen la información necesaria para definir los movimientos de la máquina.  
+Por ejemplo, aquí se muestran los distintos códigos G que soporta grbl 1.1 (la versión actual):  
+```
+List of Supported G-Codes in Grbl v1.1:
+  - Non-Modal Commands: G4, G10L2, G10L20, G28, G30, G28.1, G30.1, G53, G92, G92.1
+  - Motion Modes: G0, G1, G2, G3, G38.2, G38.3, G38.4, G38.5, G80
+  - Feed Rate Modes: G93, G94
+  - Unit Modes: G20, G21
+  - Distance Modes: G90, G91
+  - Arc IJK Distance Modes: G91.1
+  - Plane Select Modes: G17, G18, G19
+  - Tool Length Offset Modes: G43.1, G49
+  - Cutter Compensation Modes: G40
+  - Coordinate System Modes: G54, G55, G56, G57, G58, G59
+  - Control Modes: G61
+  - Program Flow: M0, M1, M2, M30*
+  - Coolant Control: M7*, M8, M9
+  - Spindle Control: M3, M4, M5
+  - Valid Non-Command Words: F, I, J, K, L, N, P, R, S, T, X, Y, Z
+```
+Para nuestro proyecto solo usaremos algunos.  
+La cuestión aquí es que grbl y similares, están pensados para control de máquinas CNC lineales. Por tanto está enfocado en actuadores lineales y no angulares por lo que hay que realizar una serie de configuraciones para que se comporte como queremos y poder aprovechar el potencial de este firmware para nuestro robot.  
 
-
+En grbl existe una configuración de la máquina en la que se guardan todos los avances, límites, velocidades, aceleraciones... Esta configuración se guarda en la memoria EEPROM (aunque se apague la máquina, la configuración permanece).  
+Para configurar grbl he usado [Universal Gcode Sender](https://github.com/winder/Universal-G-Code-Sender) . Existen muchos programas para mandar G-CODES a grbl, pero este es fácil de usar y muy completo.  
 
 
 
