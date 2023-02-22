@@ -279,6 +279,7 @@ En este [3D preview](https://3dviewer.net/#model=https://github.com/RoboticsURJC
 ### Solucionando el problema con el asistente de Move It  
 Hace una semana, describí el problema con el asistente. Básicamente el programa no pasaba de la primera fase (carga del URDF). Abrí una [issue](https://github.com/ros-planning/moveit2/issues/1944) y como veía que no me respondían, escribí a **henningkayser@picknik.ai**. Este es un colaborador importante del proyecto Move it. Encontré su correo en su perfil de Github. Desconozco si lo vio ya que no me respondió, pero al día de escribirle, empezaron a responderme personas a la issue. Al final, un chico ha dado con el problema y me ha comentado que están trabajando en él. Pero para hacerlo funcionar me ha indicado que el URDF tiene que estar dentro de un paquete de ROS2. Hecho esto, ya he conseguido que no me falle el asistente (al menos en la primera fase). Como están trabajando en ello, al final de este proyecto probablemente tengamos el problema parcheado.  
 
+### Empezando con el controlador del manipulador
 
 
 
