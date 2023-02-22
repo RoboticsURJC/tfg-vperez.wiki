@@ -306,6 +306,25 @@ La cuestión aquí es que grbl y similares, están pensados para control de máq
 En grbl existe una configuración de la máquina en la que se guardan todos los avances, límites, velocidades, aceleraciones... Esta configuración se guarda en la memoria EEPROM (aunque se apague la máquina, la configuración permanece).  
 Para configurar grbl he usado [Universal Gcode Sender](https://github.com/winder/Universal-G-Code-Sender) . Existen muchos programas para mandar G-CODES a grbl, pero este es fácil de usar y muy completo.  
 
+Para ver la configuración actual:  
+- Seleccionar el puerto y velocidad (115200 baudios) y dar al botón de conectar. Esto establece la conexión PC-PLACA.  
+- Escribir en la caja de texto de abajo, que se llama command, el texto ```$$``` y le damos a enter.  
+
+Debería salir algo así:
+
+
+
+
+Estos son los parámetros de la configuración. Para modificarlos, escribimos ```$número=valor```. Donde número es el número de la variable a modificar y valor el número (generalmente entero) que queremos que se establezca. Si lo hemos introducido bien, la placa nos debe de escribir un "ok".  
+
+De momento queremos poder usar el motor paso a paso angularmente, por tanto nos debemos de centrar en las variables ````numeros```.  
+- ($num) Pasos por milímetro: Cuántos pasos debe girar el motor para avanzar un mm (en nuestro caso será una medida angular).
+- ($num) Feed Rate: Velocidad máxima en unidad/min.
+- ($num) Aceleración: Aceleración máxima.
+Para ciertas opciones relativas al movimiento, se hace distinción entre los distintos ejes X,Y,Z. En nuestro caso Motor1, Motor2, Motor3. De momento para hacer las pruebas usaremos solo el motor conectado a la clavija X.  
+
+
+
 
 
 
