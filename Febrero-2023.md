@@ -260,7 +260,7 @@ Ahora, hay que idear una manera de unir ambas piezas(las piezas a las que atorni
 Así quedaría una primera ejecución de la idea. Se cambiarán cosas según vayan surgiendo los problemas.  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/71dda769787f0240b6ab688e648be48ef7318925/img/xyz_explanations_.jpg)  
 
-Ahora, me he puesto a pensar como sería la base que conectaría esto con el suelo. Funcionalmente consta de una polea unida a la parte del robot que irá anclado al suelo. Pero me surgió la pregunta de ¿Dónde colocar la placa base?. 
+Ahora, me he puesto a pensar como sería la base que conectaría esto con el suelo. Funcionalmente consta de una polea unida a la parte del robot que irá anclado al suelo. Pero me surgió la pregunta de dónde colocar la placa base. 
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/fb29b451fe50a8f08a62f21d2f2d5d3e97358eda/img/dilema_Placa_abajo.png)  
  
 Llegué a la conclusión de que la placa base puede ir en los siguientes sitios:  
@@ -274,7 +274,10 @@ Es la opción más sencilla, pero quizás no la más ideal. Lo ideal es que el b
 Es por esto que he elegido la opción del medio. Creo que aunque le sume altura al robot, interesa tener todo junto en una misma unidad. He realizado un diseño sencillo en el que se puede ver como quedaría la placa en la situación propuesta:  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/fb29b451fe50a8f08a62f21d2f2d5d3e97358eda/img/Placa_abajo_concept.png)  
 
+En este [3D preview](https://3dviewer.net/#model=https://github.com/RoboticsURJC/tfg-vperez/blob/main/src/manipulator_design/preview_22_2_23.stl) podemos ver el avance del diseño hasta ahora.
  
+### Solucionando el problema con el asistente de Move It  
+Hace una semana, describí el problema con el asistente. Básicamente el programa no pasaba de la primera fase (carga del URDF). Abrí una [issue](https://github.com/ros-planning/moveit2/issues/1944) y como veía que no me respondían, escribí a **henningkayser@picknik.ai**. Este es un colaborador importante del proyecto Move it. Encontré su correo en su perfil de Github. Desconozco si lo vio ya que no me respondió, pero al día de escribirle, empezaron a responderme personas a la issue. Al final, un chico ha dado con el problema y me ha comentado que están trabajando en él. Pero para hacerlo funcionar me ha indicado que el URDF tiene que estar dentro de un paquete de ROS2. Hecho esto, ya he conseguido que no me falle el asistente (al menos en la primera fase). Como están trabajando en ello, al final de este proyecto probablemente tengamos el problema parcheado.  
 
 
 
