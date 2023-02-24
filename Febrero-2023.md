@@ -311,17 +311,48 @@ Para ver la configuración actual:
 - Escribir en la caja de texto de abajo, que se llama command, el texto ```$$``` y le damos a enter.  
 
 Debería salir algo así:
+  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/7993b96b56442f920aa751fa84e930b711952d76/img/grbl_$$.png)
 
-
-
-
+  
 Estos son los parámetros de la configuración. Para modificarlos, escribimos ```$número=valor```. Donde número es el número de la variable a modificar y valor el número (generalmente entero) que queremos que se establezca. Si lo hemos introducido bien, la placa nos debe de escribir un "ok".  
 
-De momento queremos poder usar el motor paso a paso angularmente, por tanto nos debemos de centrar en las variables ````numeros```.  
-- ($num) Pasos por milímetro: Cuántos pasos debe girar el motor para avanzar un mm (en nuestro caso será una medida angular).
-- ($num) Feed Rate: Velocidad máxima en unidad/min.
-- ($num) Aceleración: Aceleración máxima.
+De momento queremos poder usar el motor paso a paso angularmente, por tanto nos debemos de centrar en las variables:  
+ 
+- ($100, $101, $102) Pasos por milímetro: Cuántos pasos debe girar el motor para avanzar un mm (en nuestro caso será una medida angular).
+- ($110, $111, $112) Feed Rate: Velocidad máxima en unidad/min.
+- ($120, $121, $122) Aceleración: Aceleración máxima.
 Para ciertas opciones relativas al movimiento, se hace distinción entre los distintos ejes X,Y,Z. En nuestro caso Motor1, Motor2, Motor3. De momento para hacer las pruebas usaremos solo el motor conectado a la clavija X.  
+
+### Conversión y configuración de unidades
+
+
+
+### Entendiendo el protocolo con el PC
+Me he basado en el hilo [Details about communication with Grbl 1.1](https://github.com/gnea/grbl/issues/822). 
+Y en esta página que habla de la [interfaz](https://github.com/gnea/grbl/blob/master/doc/markdown/interface.md) de comunicación.  
+
+Grbl establece una conexión serial full-duplex (se pueden enviar datos en ambas direcciones simultáneamente) con el PC. La comunicación se hace línea a línea, siendo el '\n' el delimitador. Existen estos tipos de comandos: bloques G-CODE, comandos del sistema y comandos de control "real-time" (pueden ser mandados en cualquier momento).  Los "real-time" suelen ser respondidos cada 25ms. Aún así recomiendan pedir la posición solo 5 veces por segundo.  
+Si el comando es correcto, grbl te responde con un "ok".  
+
+Con UniversalGcodeSender no tenemos la salida de todo lo que nos envía la placa. Como vamos a realizar ingeniería inversa e investigación, necesitamos de un programa tipo monitor serial, para tener una comunicación serial pura. Me he descargado esta [aplicación](https://apps.microsoft.com/store/detail/serial-debug-assistant/9NBLGGH43HDM?hl=es-es&gl=es) . Considero que tiene toda la configuración necesaria y es sencilla de usar.  
+Como antes, para hablar con la placa debemos de tener esta configuración (el puerto usado dependerá de cual se le asigne a la placa):  
+  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/a9dc5d59a8104b78ace600877884e53c831248c8/img/SerialDebugAssistant_setup.png)  
+
+Ahora, vamos a conectarnos a la placa MKS-DLC32 que es la usada en este proyecto:  
+  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/0daefd67d8c70db630b5c90bf064e041304d121b/img/SerialDebugAssistant_start_information.png)  
+  
+Podemos ver los límites, pines usados y demás configuraciones. Cabe destacar que al ser el modelo basado en el ESP-32, viene con WIFI y este está activado. Puede ser curioso hacer pruebas con esto. Si veo las redes WIFI, ahí aparece MKS-DLC.  
+
+Lo que nos interesa de momento es poder enviarle que se mueva un motor las vueltas que queramos y obtener un feedback de por dónde va el motor en este momento. Lo primero se realiza mediante comandos de G-CODE y lo segundo mediante el comando "real-time" ```?````.  
+Este es el formato de salida del comando para obtener el estado de la máquina:  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/9647534084f5d00d9162385e2bf7428c57703e79/img/SerialDebugAssistant_get_state_usage.png)  
+
+
+
+  
 
 
 
