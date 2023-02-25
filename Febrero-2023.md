@@ -384,10 +384,10 @@ Analizamos con el script anterior el estado de la máquina. Vemos que está en 0
 
 ### Problema: Coordenadas absolutas, relativas y "work-objects".  
 
-```MPos``` son las machine positions. Estas son las que obtenemos de "feedback" y las que nos interesan. Inician a 0 cuando la placa se enciende.
+```MPos``` son las machine positions. Estas son las que obtenemos de "feedback" y las que nos interesan. Inician a 0 cuando la placa se enciende.  
 ```WPos``` son las work positions.
 
-Por defecto, solo se envían por serial las primeras. No envían ambas porque se puede inferir una de ellas mediante el WCO. Se puede elegir una u otra cambiando la máscara de ```$10````.
+Por defecto, solo se envían por serial las primeras. No envían ambas porque se puede inferir una de ellas mediante el WCO. Se puede elegir una u otra cambiando la máscara de ```$10```.
 Según la wiki de Grbl para desarrolladores:  
 ```
   If WPos: is given, use MPos = WPos + WCO.
