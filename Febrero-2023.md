@@ -407,7 +407,9 @@ Vamos a ponerlo a prueba:
 
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/57ba1ae74158adda749407132eefe4cb55293850/img/motorTest_2.gif)  
 
-Funciona, pero... Como vemos en algunos ángulos tiene errores de precisión. Esto es debido a la resolución que se está usando y en las conversiones de vueltas a radianes o a grados. De momento no es un gran problema. Más adelante veremos como solucionarlo.  Además un cierto delay en el feedback. Esto desconozco si es culpa mía o de los 5Hz de refresco.
+Funciona, pero... Como vemos en algunos ángulos tiene errores de precisión. Esto es debido a la resolución que se está usando y en las conversiones de vueltas a radianes o a grados. De momento no es un gran problema. Más adelante veremos como solucionarlo.  Además un cierto delay en el feedback. Esto desconozco si es culpa mía o de los 5Hz de refresco. 
+
+Edit: El problema del delay puede ser debido a que cada 200ms se llama a la función de obtener el feedback y solo la procesa en caso de recibir la trama de status. Normalmente la placa envía "ok" y a veces los lee y como ve que no es la trama que busca lo rechaza y no es hasta dentro de 200 ms que lo vuelve a intentar. Hay que cambiar esto para que si no es lo que busca, siga buscando y solo haya 200ms entre tramas status.
 
 ### Creando una clase 
 Para tener el código más ordenado y reutilizable, voy a crear una clase para abstraer de la comunicación y facilitar el uso de la misma.  
