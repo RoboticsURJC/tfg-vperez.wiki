@@ -420,8 +420,10 @@ Probando la API para grbl que he creado:
 
 // TODO foto api y código
 
+  
 
-// video
+![https://youtu.be/4sKaabq0Vrw](https://github.com/RoboticsURJC/tfg-vperez/blob/26a896f8bf972a8d19c72297b3b382fb46add121/img/portada_videoApi1.png)
+  
 
 Como vemos, el "delay" ha desaparecido. Ahora solo se ve el "delay" en el motor pero es cosa de la trasmisión de video wifi que he usado para la grabación. En vivo están bastante bien sincronizados. El tiempo máximo es de 200ms ya que la frecuencia de actualización son 5Hz.  
 Si nos fijamos bien en el vídeo, después de la primera ejecución, el sistema de coordenadas vuelve a cero por lo que perdemos las coordenadas absolutas. No se a que se puede deber. Ha pasado eso porque la placa se ha reiniciado sola. Puede ser porque la conexión no es muy estable al usar Windows + Máquina virtual. O quizás la fuente que estoy usando (un adaptador de 15v 1.66A de un aparato que tenia por casa) no es capaz de dar estabilidad. O quizás al ser un programa que abre y cierra el puerto constantemente, la placa se reinicia (con el Arduino Uno esto es normal, con un ESP no se). Se harán más pruebas al respecto.  
