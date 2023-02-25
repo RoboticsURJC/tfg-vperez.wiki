@@ -400,7 +400,20 @@ No es eso.
 ¿Si le pongo X=1 me llevará al WCO + 1? Pues sí. Bazinga!
 ¿Interesaría usar WPos en vez de MPos? De momento creo que no. Si más adelante se necesita, se podrá cambiar.  
 De momento, configurando WCO a cero puede valer. Para hacer esto, añado la instrucción ```G10L2X0Y0Z0```.  
-Para configurar la MPos a cero: ```G92```
+Para configurar la MPos a cero en internet dicen de mandar: ```G92``` pero en grbl no me ha funcionado. De hecho devuelve un error.  
+¿A qué se puede deber?  
+Indagando en el internet buscando código de error, me encuentro que necesita XYZ valores.```G92X0Y0Z0``` probemos esto. No da error pero no pone la posición a cero. El cero solo se puede establecer al parecer reiniciando la placa o haciendo un homing. Tiene sentido por seguridad de la CNC pero en nuestro caso es un problema.  
+Vamos a ponerlo a prueba:  
+
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/57ba1ae74158adda749407132eefe4cb55293850/img/motorTest_2.gif)  
+
+Funciona, pero... Como vemos en algunos ángulos tiene errores de precisión. Esto es debido a la resolución que se está usando y en las conversiones de vueltas a radianes o a grados. De momento no es un gran problema. Más adelante veremos como solucionarlo.  Además un cierto delay en el feedback. Esto desconozco si es culpa mía o de los 5Hz de refresco.
+
+### Creando una clase 
+Para tener el código más ordenado y reutilizable, voy a crear una clase para abstraer de la comunicación y facilitar el uso de la misma.  
+
+
+
 
 
 
