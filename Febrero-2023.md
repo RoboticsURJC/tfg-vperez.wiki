@@ -384,7 +384,7 @@ Analizamos con el script anterior el estado de la máquina. Vemos que está en 0
 
 ### Problema: Coordenadas absolutas, relativas y "work-objects".  
 
-```MPos``` son las machine positions. Estas son las que obtenemos de "feedback" y las que nos interesan. Inician a 0 cuando la placa se enciende.  
+```MPos``` son las machine positions. Estas son las que obtenemos de "feedback". Inician a 0 cuando la placa se enciende.  
 ```WPos``` son las work positions.
 
 Por defecto, solo se envían por serial las primeras. No envían ambas porque se puede inferir una de ellas mediante el WCO. Se puede elegir una u otra cambiando la máscara de ```$10```.
@@ -394,6 +394,15 @@ Según la wiki de Grbl para desarrolladores:
   If MPos: is given, use WPos = MPos - WCO.
 ```
 ```WCO``` es el offset del sistema de coordenadas de trabajo. No suele cambiar, por lo que se envía de vez en cuando.
+
+Yo utilizo G21(unidad mm) y G90(posicionamiento absoluto). ¿Quizás deba usar G01 (interpolación lineal, para moverme a ese punto en absolutas)? 
+No es eso.  
+¿Si le pongo X=1 me llevará al WCO + 1? Pues sí. Bazinga!
+¿Interesaría usar WPos en vez de MPos? De momento creo que no. Si más adelante se necesita, se podrá cambiar.  
+De momento, configurando WCO a cero puede valer. Para hacer esto, añado la instrucción ```G10L2X0Y0Z0```.  
+Para configurar la MPos a cero: ```G92```
+
+
 
   
 
