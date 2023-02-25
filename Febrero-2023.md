@@ -350,7 +350,25 @@ Lo que nos interesa de momento es poder enviarle que se mueva un motor las vuelt
 Este es el formato de salida del comando para obtener el estado de la máquina:  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/9647534084f5d00d9162385e2bf7428c57703e79/img/SerialDebugAssistant_get_state_usage.png)  
 
+### Programando un script que se comunique con grbl
+Primero de todo, realicé un programa sencillo en python que, haciendo uso de la librería "Serial", mandase el carácter '?' para obtener los datos de posición. El script en cuestión se puede descargar desde .....TODO.
+El objetivo es aprender a mandar bytes por serial y a procesar la salida del comando '?' para extraer sus campos. Con la experimentación, descubrí que el mensaje no siempre era igual. A veces podía ser de la siguientes formas:  
+```
+<Idle|MPos:83.276,-57.876,0.000|FS:0,20|Pn:Z|WCO:0.000,-65.000,0.000>okok
+<Run|MPos:83.272,-57.872,0.000|FS:100,0|Pn:Z|Ov:100,100,100>ok
+<Run|MPos:83.260,-57.864,0.000|FS:100,0|Pn:Z>ok
+```
+Siempre contiene los 3 primeros campos y en ocasiones contiene:  
+* Pn: Estado del pin. Indica que pin ha sido "triggeado".  
+   * X o Y o Z    Finales de carrera de cada eje
+   * P    Cuando se usa un accesorio para calibrar la CNC
+   * D o H o R o S    Los pines de puerta, pausa, reinicio suave y inicio de ciclo, respectivamente
+   * Se pueden activar varios a la vez. Por ejemplo, Pn:XPH  (Final de carrera X, punta de prueba y pausa)
+- WCO: Work coordinates object
+- Ov: "Override Values" (TODO)
 
+
+### Programando un script para mover el motor
 
   
 
