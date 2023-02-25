@@ -365,10 +365,28 @@ Siempre contiene los 3 primeros campos y en ocasiones contiene:
    * D o H o R o S    Los pines de puerta, pausa, reinicio suave y inicio de ciclo, respectivamente
    * Se pueden activar varios a la vez. Por ejemplo, Pn:XPH  (Final de carrera X, punta de prueba y pausa)
 - WCO: Work coordinates object
-- Ov: "Override Values" (TODO)
+- Ov: "Override Values" (TODO)  
+  
+Para ejecutar el script, he necesitado hacer ```sudo chmod 777 /dev/ttyS0``` para poder abrir el puerto. Por defecto usa este puerto, en caso de que el sistema le asigne otro, tienes que cambiar el puerto en el código y dar permisos al puerto correspondiente. (En mi caso siempre está usando este).
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/c14f614ce9b92e84f71adad334caadadaa8bac21/img/testReceiveState.png)  
+
+### Programando un script para mover el motor  
+Ahora, vamos a hacer uso de código G para mover el motor tantos grados como queramos. Además vamos a ir obteniendo la posición del motor a 5Hz para ver el proceso.  
+El script hace uso de la instrucción ```"G21G91X" + str(angle/360.0) + "F8"```. Siendo G21 indicar que la unidad es mm (en nuestro caso otra pero calculada en función de esto), G91 para movimientos relativos, X es el eje a mover, cuánto moverlo en vueltas y el feed-rate (8 vueltas por min). 
+
+Como vemos parece que funciona bien:  
+  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/29623765017c6f1cbb0ced46da3dd972a29c9990/img/motorTest_1.gif)  
+  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/29053957d8f7a69c7009ab20334897b838dec00f/img/motorTest_relativeproblem.png)  
+  
+Analizamos con el script anterior el estado de la máquina. Vemos que está en 0.5 vueltas = 180º. Todo bien. Pero si ahora ejecutamos el script de movimiento, y le indicamos un ángulo, al ser relativo se le sumará al actual y no se quedará en la posición que queremos. En nuestro robot necesitaremos hacer uso de giros absolutos. Podríamos pensar que poner en vez de G91, G90 (coordenadas absolutas), arreglaría el problema. Pero no es así. Al realizar esto, el motor permanece girando sin cesar y la posición incrementa e incrementa... 
+
+### Problema: Coordenadas absolutas, relativas y "work-objects".  
 
 
-### Programando un script para mover el motor
+
+
 
   
 
