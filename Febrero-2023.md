@@ -437,7 +437,7 @@ getStatus(): Retorna el estado actual de la máquina. Puede ser Idle, Run, Undef
 
 Probando la API para grbl que he creado:  
   
-[![Watch the video](https://github.com/RoboticsURJC/tfg-vperez/blob/cf5197e63286bf02b4297ffa6f48d9031c3a9e41/img/portada_videoApiConfig.png)](https://youtu.be/4sKaabq0Vrw)  
+[![Watch the video](https://github.com/RoboticsURJC/tfg-vperez/blob/cf5197e63286bf02b4297ffa6f48d9031c3a9e41/img/portada_videoApi1.png)](https://youtu.be/4sKaabq0Vrw)  
   
 Como vemos, el "delay" ha desaparecido. Ahora solo se ve el "delay" en el motor pero es cosa de la trasmisión de video wifi que he usado para la grabación. En vivo están bastante bien sincronizados. El tiempo máximo es de 200ms ya que la frecuencia de actualización son 5Hz.  
 Si nos fijamos bien en el vídeo, después de la primera ejecución, el sistema de coordenadas vuelve a cero por lo que perdemos las coordenadas absolutas. No se a que se puede deber. Ha pasado eso porque la placa se ha reiniciado sola. Puede ser porque la conexión no es muy estable al usar Windows + Máquina virtual. O quizás la fuente que estoy usando (un adaptador de 15v 1.66A de un aparato que tenia por casa) no es capaz de dar estabilidad. O quizás al ser un programa que abre y cierra el puerto constantemente, la placa se reinicia (con el Arduino Uno esto es normal, con un ESP no se). Se harán más pruebas al respecto.  
