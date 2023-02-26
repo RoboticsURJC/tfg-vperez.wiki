@@ -447,8 +447,10 @@ Ahora, interesaría añadir un fichero de configuración con las configuraciones
 Podría llamarse ```grblConfig.txt```. Y tener el formato típico de las opciones grbl, para poder leer línea a línea e ir cargando las opciones en el puerto serie. Después habría que comprobar si están bien escritas a partir de la salida que de el firmware: ok o error.  En caso de error, indicar el error. Acto seguido cerrar el puerto serie y retornar False para indicar que ha fallado.  
 
 Para hacer pruebas, me he bajado la configuración actual en ```grblBackupConfig.txt```.  Y he modificado el grblConfig.txt para hacer pruebas. Aquí están los resultados:  
-  
  
+[![Watch the video](https://github.com/RoboticsURJC/tfg-vperez/blob/d2c7785c48a74294e99662d04f52197d93ccc67a/img/portada_videoApiConfig.png)]( https://youtu.be/bSUkzmF54-Y)  
+
+
 
 
 
