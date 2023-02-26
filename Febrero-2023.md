@@ -411,29 +411,43 @@ Funciona, pero... Como vemos en algunos ángulos tiene errores de precisión. Es
 
 Edit: El problema del delay puede ser debido a que cada 200ms se llama a la función de obtener el feedback y solo la procesa en caso de recibir la trama de status. Normalmente la placa envía "ok" y a veces los lee y como ve que no es la trama que busca lo rechaza y no es hasta dentro de 200 ms que lo vuelve a intentar. Hay que cambiar esto para que si no es lo que busca, siga buscando y solo haya 200ms entre tramas status.
 
-### Creando una clase 
+### Creando la clase Grbl
 Para tener el código más ordenado y reutilizable, voy a crear una clase para abstraer de la comunicación y facilitar el uso de la misma.  
+Esta clase se debe encargar de comunicarse con grbl y no debe de entender de ángulos ni de joints.  
+Proporciona trasparencia de las comunicaciones a la capa superior.  
 
-// TODO explicacion
+El código de esta api se puede descargar aquí: [link](https://github.com/RoboticsURJC/tfg-vperez/blob/26a896f8bf972a8d19c72297b3b382fb46add121/src/grblTests/grblAPI.py) 
 
 Por el momento así queda la API de la clase Grbl:
 
 ```
-Constructor: Acepta un parámetro opcional que indica el nombre del puerto serial. Por defecto es '/dev/ttyS0'  
+Constructor: Acepta un parámetro opcional que indica el nombre del puerto serial. Por defecto es '/dev/ttyS0'   
+  
 start(): Se conecta con el puerto elegido e inicia el thread que se encarga de obtener el feedback. Retorna True si todo es correcto o False si algo falla.  
-stop(): Finaliza el thread de feedback y cierra el puerto serie. No retorna nada.  
-getXYZ(): Retorna una tupla (x, y, z) con las posiciones de cada eje.  
+  
+stop(): Finaliza el thread de feedback y cierra el puerto serie. No retorna nada.    
+  
+getXYZ(): Retorna una tupla (x, y, z) con las posiciones de cada eje.    
+  
 goToXYZ(x, y, z, feedrate): Manda la orden correspondiente para moverse linealmente a ese punto a la velocidad indicada. Es asíncrono.  
-getStatus(): Retorna el estado actual de la máquina. Puede ser Idle, Run, Undefined etc. (Status de Grbl).  
+  
+getStatus(): Retorna el estado actual de la máquina. Puede ser Idle, Run, Undefined etc. (Status de Grbl).    
+  
 ```
 
-  
 Probando la API para grbl que he creado:  
   
 [![Watch the video](https://github.com/RoboticsURJC/tfg-vperez/blob/26a896f8bf972a8d19c72297b3b382fb46add121/img/portada_videoApi1.png)](https://youtu.be/4sKaabq0Vrw)  
   
 Como vemos, el "delay" ha desaparecido. Ahora solo se ve el "delay" en el motor pero es cosa de la trasmisión de video wifi que he usado para la grabación. En vivo están bastante bien sincronizados. El tiempo máximo es de 200ms ya que la frecuencia de actualización son 5Hz.  
 Si nos fijamos bien en el vídeo, después de la primera ejecución, el sistema de coordenadas vuelve a cero por lo que perdemos las coordenadas absolutas. No se a que se puede deber. Ha pasado eso porque la placa se ha reiniciado sola. Puede ser porque la conexión no es muy estable al usar Windows + Máquina virtual. O quizás la fuente que estoy usando (un adaptador de 15v 1.66A de un aparato que tenia por casa) no es capaz de dar estabilidad. O quizás al ser un programa que abre y cierra el puerto constantemente, la placa se reinicia (con el Arduino Uno esto es normal, con un ESP no se). Se harán más pruebas al respecto.  
+
+Ahora, interesaría añadir un fichero de configuración con las configuraciones Grbl. Puede ser cómodo tener una función que carga en la placa la configuración específica de manera automática, en vez de necesitar de un monitor serial y enviar la configuración a mano.  
+
+Podría llamarse ```grblConfig.h```. Y tener el formato típico de las opciones grbl, para poder leer línea a línea e ir cargando las opciones en el puerto serie. Después habría que comprobar si están bien escritas a partir de la salida que de el firmware: ok o error.  En caso de error, indicar el error y la línea. Acto seguido cerrar el puerto serie y retornar False para indicar que ha fallado.  
+
+
+
 
 
 
