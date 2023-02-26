@@ -416,10 +416,20 @@ Para tener el código más ordenado y reutilizable, voy a crear una clase para a
 
 // TODO explicacion
 
+Por el momento así queda la API de la clase Grbl:
+
+```
+Constructor: Acepta un parámetro opcional que indica el nombre del puerto serial. Por defecto es '/dev/ttyS0'  
+start(): Se conecta con el puerto elegido e inicia el thread que se encarga de obtener el feedback. Retorna True si todo es correcto o False si algo falla.  
+stop(): Finaliza el thread de feedback y cierra el puerto serie. No retorna nada.  
+getXYZ(): Retorna una tupla (x, y, z) con las posiciones de cada eje.  
+goToXYZ(x, y, z, feedrate): Manda la orden correspondiente para moverse linealmente a ese punto a la velocidad indicada. Es asíncrono.  
+getStatus(): Retorna el estado actual de la máquina. Puede ser Idle, Run, Undefined etc. (Status de Grbl).  
+```
+
+  
 Probando la API para grbl que he creado:  
-
-// TODO foto api y código
-
+  
 [![Watch the video](https://github.com/RoboticsURJC/tfg-vperez/blob/26a896f8bf972a8d19c72297b3b382fb46add121/img/portada_videoApi1.png)](https://youtu.be/4sKaabq0Vrw)  
   
 Como vemos, el "delay" ha desaparecido. Ahora solo se ve el "delay" en el motor pero es cosa de la trasmisión de video wifi que he usado para la grabación. En vivo están bastante bien sincronizados. El tiempo máximo es de 200ms ya que la frecuencia de actualización son 5Hz.  
