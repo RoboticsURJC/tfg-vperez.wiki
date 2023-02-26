@@ -444,7 +444,11 @@ Si nos fijamos bien en el vídeo, después de la primera ejecución, el sistema 
 
 Ahora, interesaría añadir un fichero de configuración con las configuraciones Grbl. Puede ser cómodo tener una función que carga en la placa la configuración específica de manera automática, en vez de necesitar de un monitor serial y enviar la configuración a mano.  
 
-Podría llamarse ```grblConfig.txt```. Y tener el formato típico de las opciones grbl, para poder leer línea a línea e ir cargando las opciones en el puerto serie. Después habría que comprobar si están bien escritas a partir de la salida que de el firmware: ok o error.  En caso de error, indicar el error y la línea. Acto seguido cerrar el puerto serie y retornar False para indicar que ha fallado.  
+Podría llamarse ```grblConfig.txt```. Y tener el formato típico de las opciones grbl, para poder leer línea a línea e ir cargando las opciones en el puerto serie. Después habría que comprobar si están bien escritas a partir de la salida que de el firmware: ok o error.  En caso de error, indicar el error. Acto seguido cerrar el puerto serie y retornar False para indicar que ha fallado.  
+
+Para hacer pruebas, me he bajado la configuración actual en ```grblBackupConfig.txt```.  Y he modificado el grblConfig.txt para hacer pruebas. Aquí están los resultados:  
+  
+ 
 
 
 
