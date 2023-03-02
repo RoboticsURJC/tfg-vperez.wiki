@@ -1,0 +1,15 @@
+### Siguiendo con el modelo 3D
+Ahora, estoy trabajando en el diseño del mecanismo de los brazos y me he encontrado con el siguiente problema:   
+
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/c9722619a9d5b4bdf94b471569f957d416c771b2/img/problemas_link1.png)
+  
+
+
+Como vemos, si queremos realizar el robot lo más compacto posible, tendremos problemas a la hora de situar las piezas. Para una posición dada puede no colisionar, pero al rotar o trasladarse, puede acabar chocando con algún tornillo o pieza. Esto es un problema recurrente al diseñar cosas en 3D. De hecho muchas se corrigen en el diseño CAD, pero otras solo te acabas dando cuenta a la hora de montarlo todo. Es importante utilizar las herramientas de rotar en el programa CAD para comprobar cada colisión y tener buena visión espacial. De todas formas, siempre hay que re-imprimir algo debido a esto.  
+Por ejemplo, ahora tenemos un problema con el link 1 y el primer paralelogramo. Como vemos cuando el ángulo es muy cerrado o muy abierto, ambas piezas chocan debido a que son anchas. El grosor no podemos cambiarlo ya que perdería resistencia mecánica, por lo que tenemos que usar el ingenio.  
+Para ello, dibujé en la pizarra a mano alzada el sistema que quiero diseñar y las trayectorias que trazará cada pieza. En este caso la pieza "conflictiva" era la que conecta el eje de giro con el primer paralelogramo (la corta y la fina de color gris). Como mucho y en un mundo ideal, puede rotar máximo 180º. Hasta la singularidad del robot RR. Pero en nuestro caso será menor, en torno a 135º o así. Me he basado en brazos industriales que utilizan este mecanismo y he llegado a la conclusión que siempre tienen esa forma de arco debido a que permiten acercar más los links paralelos sin colisionar. Si está bien diseñado, ambas piezas encajan como un puzzle, logrando un ángulo de giro grande.  
+  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/2a5dd3555885af00669f7b9cd44ab297e78a65f2/img/pizarra_brazo1.JPEG)  
+
+Aquí se puede ver en 3D el modelo con el primer brazo del robot: [link](https://3dviewer.net/#model=https://github.com/RoboticsURJC/tfg-vperez/blob/249c96ef90331e04b60edd4722a40138788c61d0/src/manipulator_design/preview_2_3_23.stl)  
+
