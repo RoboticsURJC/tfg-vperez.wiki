@@ -28,6 +28,12 @@ Para el segmento pasivo que va fijo a la base del robot tengo que idear su posic
   
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/f98e3898987e5e39f180541f5c045077c6de1184/img/problema_link_fijo.png)  
   
+Así quedaría parcialmente solucionado:  
+  
+
+  
+Digo parcialmente porque estéticamente no es lo mejor, pero estructuralmente y funcionalmente es ideal. Cuando hacemos un robot tenemos que buscar lo funcional antes que lo estético, aunque a ningún creador le gusta hacer cosas feas.  
+Una vez realizado esto, quiero poner el foco de atención en el end-effector. De momento es una pieza pasiva sin más, pero la realidad es que es una de las más importantes del brazo. Aunque se puede cambiar fácilmente, se busca realizar una pieza con la capacidad de poder colocar distintos accesorios y estos se puedan intercambiar sin quitar muchos tornillos. Algo que sea cómodo y práctico. Para ello, hay que pensar las posibles funcionalidades
 
   
 
