@@ -24,6 +24,12 @@ En el mecanismo del segundo link he tenido que realizar el "pliegue" en el segme
   
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/f98e3898987e5e39f180541f5c045077c6de1184/img/link2_curvatura.png)  
   
+Para el segmento pasivo que va fijo a la base del robot tengo que idear su posición final. El problema es que queda demasiada distancia entre el codo y el segmento y no puedo introducirlo por la parte interior de la base ya que interfiere con la correa del motor. Tampoco puedo curvar la pieza ya que las piezas están diseñadas para ser impresas en plano para lograr su mayor resistencia y sin el uso de soportes. Además con esa filosofía se podrían fresar en máquinas CNC de 3 ejes y poder hacer el brazo en aluminio o similares sin necesitar maquinaria cara.   
+  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/f98e3898987e5e39f180541f5c045077c6de1184/img/problema_link_fijo.png)  
+  
+
+  
 
 
 
