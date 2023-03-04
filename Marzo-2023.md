@@ -19,7 +19,12 @@ Ahora, basándonos en el modelo alámbrico, podemos realizar modificaciones y se
 Por ejemplo, cambiar el largo del codo afecta en la accesibilidad a lugares cercanos. Hay que buscar el equilibrio. Más adelante habrá que crear un espacio de trabajo en el cual pueda operar el manipulador sin colisionar con si mismo.  
   
 [![Watch the video](https://github.com/RoboticsURJC/tfg-vperez/blob/5e90bc21e748a46e93417aad83821ff7def1cdfc/img/portada_video_codo.png)]( https://youtu.be/1JByvCxky5U)   
+
+En el mecanismo del segundo link he tenido que realizar el "pliegue" en el segmento que se encarga de mantener el end-effector paralelo al suelo. He considerado que puedo conseguir un poco más de rango de movimiento ya que el tornillo que va a ir en el rodamiento colisionaría con ese segmento en un ángulo mayor. De esta manera conseguimos un poco más de espacio de trabajo sin modificar las constantes del diseño alámbrico.  
   
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/f98e3898987e5e39f180541f5c045077c6de1184/img/link2_curvatura.png)  
+  
+
 
 
 
