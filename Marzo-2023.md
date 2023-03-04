@@ -14,6 +14,13 @@ Para ello, dibujé en la pizarra a mano alzada el sistema que quiero diseñar y 
 Aquí se puede ver en 3D el modelo con la solución que he ideado para el primer brazo del robot: [link](https://3dviewer.net/#model=https://github.com/RoboticsURJC/tfg-vperez/blob/f0a2f7ce904251649193ccf547e575ba244a1a37/src/manipulator_design/preview_2_3_23.stl)  
   
 #### Añadiendo el segundo paralelogramo y el codo
-El manipulador consta de 2 paralelogramos. Ya hemos diseñado el primero sin tener en cuenta el segundo. Por lo que puede dar complicaciones a la hora de situar el segundo. Como el segundo es fijo, espero que sea poco problemático.
+El manipulador consta de 2 paralelogramos. Ya hemos diseñado el primero sin tener en cuenta el segundo. Por lo que puede dar complicaciones a la hora de situar el segundo. Como el segundo es fijo, espero que sea poco problemático.  
+Ahora, basándonos en el modelo alámbrico, podemos realizar modificaciones y seguir diseñando links en base a esas medidas.  
+Por ejemplo, cambiar el largo del codo afecta en la accesibilidad a lugares cercanos. Hay que buscar el equilibrio. Más adelante habrá que crear un espacio de trabajo en el cual pueda operar el manipulador sin colisionar con si mismo.  
+  
+[![Watch the video](https://github.com/RoboticsURJC/tfg-vperez/blob/5e90bc21e748a46e93417aad83821ff7def1cdfc/img/portada_video_codo.png)]( https://youtu.be/1JByvCxky5U)   
+  
+
+
 
 
