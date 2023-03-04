@@ -11,5 +11,9 @@ Para ello, dibujé en la pizarra a mano alzada el sistema que quiero diseñar y 
   
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/2a5dd3555885af00669f7b9cd44ab297e78a65f2/img/pizarra_brazo1.JPEG)  
 
-Aquí se puede ver en 3D el modelo con el primer brazo del robot: [link](https://3dviewer.net/#model=https://github.com/RoboticsURJC/tfg-vperez/blob/f0a2f7ce904251649193ccf547e575ba244a1a37/src/manipulator_design/preview_2_3_23.stl)  
+Aquí se puede ver en 3D el modelo con la solución que he ideado para el primer brazo del robot: [link](https://3dviewer.net/#model=https://github.com/RoboticsURJC/tfg-vperez/blob/f0a2f7ce904251649193ccf547e575ba244a1a37/src/manipulator_design/preview_2_3_23.stl)  
+  
+#### Añadiendo el segundo paralelogramo y el codo
+El manipulador consta de 2 paralelogramos. Ya hemos diseñado el primero sin tener en cuenta el segundo. Por lo que puede dar complicaciones a la hora de situar el segundo. Como el segundo es fijo, espero que sea poco problemático.
+
 
