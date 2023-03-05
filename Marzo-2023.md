@@ -33,7 +33,16 @@ Así quedaría parcialmente solucionado:
 
   
 Digo parcialmente porque estéticamente no es lo mejor, pero estructuralmente y funcionalmente es ideal. Cuando hacemos un robot tenemos que buscar lo funcional antes que lo estético, aunque a ningún creador le gusta hacer cosas feas.  
-Una vez realizado esto, quiero poner el foco de atención en el end-effector. De momento es una pieza pasiva sin más, pero la realidad es que es una de las más importantes del brazo. Aunque se puede cambiar fácilmente, se busca realizar una pieza con la capacidad de poder colocar distintos accesorios y estos se puedan intercambiar sin quitar muchos tornillos. Algo que sea cómodo y práctico. Para ello, hay que pensar las posibles funcionalidades
+  
+Una vez realizado esto, quiero poner el foco de atención en el end-effector. De momento es una pieza pasiva sin más, pero la realidad es que es una de las más importantes del brazo. Aunque se puede cambiar fácilmente, se busca realizar una pieza con la capacidad de poder colocar distintos accesorios y estos se puedan intercambiar sin quitar muchos tornillos. Algo que sea cómodo y práctico. Para ello, hay que pensar las posibles funcionalidades.  
+He diseñado esto:  
+  
+// TODO Foto
+  
+Utiliza una ranura en la que encaja el accesorio y un tornillo para fijarla en su sitio. Es fácil de imprimir y es bastante sólida. Solo hay que soltar un único tornillo. Además no hace mucho más grande la pieza lo que resulta un sistema compacto. En mi opinión es muy fiable.  
+  
+
+
 
   
 
