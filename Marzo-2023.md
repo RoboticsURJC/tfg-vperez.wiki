@@ -41,7 +41,8 @@ He diseñado esto:
   
 Utiliza una ranura en la que encaja el accesorio y un tornillo para fijarla en su sitio. Es fácil de imprimir y es bastante sólida. Solo hay que soltar un único tornillo. Además no hace mucho más grande la pieza lo que resulta un sistema compacto. En mi opinión es muy fiable.  
   
-
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/9df539208e2ba912b53588ef9cc955246df45961/img/gif_preview_end_effector.gif)
+  
 
 
   
