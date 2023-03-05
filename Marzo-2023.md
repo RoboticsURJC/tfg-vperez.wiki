@@ -62,7 +62,9 @@ Ahora, quiero organizar la forma de hacer llegar los cables desde la base hasta 
 Hay dos lugares por los que puedo bajar los cables, por el paralelogramo 1 o por el 2. El 1 es el que tiene el grado de libertad y el 2 es el que es pasivo. Me decanto más por el fijo puesto a que tiene menos movimiento y esto hará que los cables no se tensen ni se doblen en exceso.  
 Pretendo hacer un sistema muy sencillo mediante bridas que mantenga los cables en su sitio.  
 Se me ha ocurrido lo siguiente:  
-
+  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/b0677facfbb7b7e81c6d51c23647cdacaee3d50f/img/dise%C3%B1o_de_cables_link1link2.png)  
+  
 
   
 
