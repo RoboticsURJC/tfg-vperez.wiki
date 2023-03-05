@@ -44,7 +44,17 @@ He diseñado esto:
   
 Utiliza una ranura en la que encaja el accesorio y un tornillo para fijarla en su sitio. Es fácil de imprimir y es bastante sólida. Solo hay que soltar un único tornillo. Además no hace mucho más grande la pieza lo que resulta un sistema compacto. En mi opinión es muy fiable.  
   
-![](https://github.com/RoboticsURJC/tfg-vperez/blob/9df539208e2ba912b53588ef9cc955246df45961/img/gif_preview_end_effector.gif)
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/9df539208e2ba912b53588ef9cc955246df45961/img/gif_preview_end_effector.gif)  
+  
+El electroimán que quiero usar es el "P20-15". Es muy común. Su nombre indica que mide 20mm de diámetro y 15 de alto. Voy a usar la versión que tiene protección contra humedad (La bobina esta sumergida en resina) porque quiero poder usarlo en otros proyectos que tienen agua de por medio. El imán es muy pequeño pero promete hacer una fuerza de sujeción de 3kg, pero se quedará en 1kg o menos... Sigue siendo mucho más que nuestro payload máximo así que es perfecto.  Su precio ronda los 3€ la versión buena con la resina. No recomiendo usar la otra porque apenas ahorras 1€ y puede entrar polvo o similares con el tiempo.  
+Para que se aprecie el tamaño respecto al end-effector:   
+  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/6439611314f05972c6687c5d8da46c0752bc8c2d/img/electroiman_como_lo_situo.png)
+    
+Ahora le hacemos el adaptador a nuestro sistema. Es sencillo, además el propio electroimán tiene un tornillo y una rosca en su interior que podemos aprovechar para conectar a nuestro robot.  
+
+
+
   
 
 
