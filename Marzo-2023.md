@@ -52,8 +52,12 @@ Para que se aprecie el tamaño respecto al end-effector:
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/6439611314f05972c6687c5d8da46c0752bc8c2d/img/electroiman_como_lo_situo.png)
     
 Ahora le hacemos el adaptador a nuestro sistema. Es sencillo, además el propio electroimán tiene un tornillo y una rosca en su interior que podemos aprovechar para conectar a nuestro robot.  
+  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/c07cf0a68b3f974f57f20388326ffc6f87bd762b/img/gif_electroiman.gif)  
+  
+He adaptado el electroimán así. Es de la forma más simple. Al principio cubrí todo el lateral del imán pero después lo eliminé porque las bobinas suelen generar calor y si lo cubría no iba a disipar correctamente. Según la hoja de especificaciones consume 2.5W. Casi toda esa potencia se va a disipar en forma de calor por lo que conviene dejarlo aireado.  
 
-
+ 
 
   
 
