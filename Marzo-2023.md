@@ -57,7 +57,12 @@ Ahora le hacemos el adaptador a nuestro sistema. Es sencillo, además el propio 
   
 He adaptado el electroimán así. Es de la forma más simple. Al principio cubrí todo el lateral del imán pero después lo eliminé porque las bobinas suelen generar calor y si lo cubría no iba a disipar correctamente. Según la hoja de especificaciones consume 2.5W. Casi toda esa potencia se va a disipar en forma de calor por lo que conviene dejarlo aireado.  
 
- 
+Ahora, quiero organizar la forma de hacer llegar los cables desde la base hasta el end-effector. En un futuro se puede querer añadir mecanismos que necesiten de muchos cables, cámaras o similares. Si no se organiza bien esto pueden acabar enredándose o siendo un obstáculo para el movimiento de los joints.  
+
+Hay dos lugares por los que puedo bajar los cables, por el paralelogramo 1 o por el 2. El 1 es el que tiene el grado de libertad y el 2 es el que es pasivo. Me decanto más por el fijo puesto a que tiene menos movimiento y esto hará que los cables no se tensen ni se doblen en exceso.  
+Pretendo hacer un sistema muy sencillo mediante bridas que mantenga los cables en su sitio.  
+Se me ha ocurrido lo siguiente:  
+
 
   
 
