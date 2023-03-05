@@ -34,7 +34,10 @@ Así quedaría parcialmente solucionado:
   
 Digo parcialmente porque estéticamente no es lo mejor, pero estructuralmente y funcionalmente es ideal. Cuando hacemos un robot tenemos que buscar lo funcional antes que lo estético, aunque a ningún creador le gusta hacer cosas feas.  
   
-Una vez realizado esto, quiero poner el foco de atención en el end-effector. De momento es una pieza pasiva sin más, pero la realidad es que es una de las más importantes del brazo. Aunque se puede cambiar fácilmente, se busca realizar una pieza con la capacidad de poder colocar distintos accesorios y estos se puedan intercambiar sin quitar muchos tornillos. Algo que sea cómodo y práctico. Para ello, hay que pensar las posibles funcionalidades.  
+Una vez realizado esto, quiero poner el foco de atención en el end-effector. De momento es una pieza pasiva sin más, pero la realidad es que es una de las más importantes del brazo. Aunque se puede cambiar fácilmente, se busca realizar una pieza con la capacidad de poder colocar distintos accesorios y estos se puedan intercambiar sin quitar muchos tornillos. Algo que sea cómodo y práctico.  
+Para ello, hay que pensar las posibles funcionalidades. Por ejemplo, quiero poder acoplar una pinza o un electroimán. Y debe ser resistente como para poder añadir un sistema con un eje de rotación en caso de querer añadir un cuarto eje (necesita de más hardware).  
+Creo que un electroimán puede ser bastante práctico y se puede hacer demostraciones ordenando piezas metálicas como tornillos, tuercas etc. Fáciles de manipular con un electroimán y muy difícil con una pinza.  
+
 He diseñado esto:  
   
 // TODO Foto
