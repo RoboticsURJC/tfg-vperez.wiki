@@ -40,8 +40,6 @@ Creo que un electroimán puede ser bastante práctico y se puede hacer demostrac
 
 He diseñado esto:  
   
-// TODO Foto
-  
 Utiliza una ranura en la que encaja el accesorio y un tornillo para fijarla en su sitio. Es fácil de imprimir y es bastante sólida. Solo hay que soltar un único tornillo. Además no hace mucho más grande la pieza lo que resulta un sistema compacto. En mi opinión es muy fiable.  
   
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/9df539208e2ba912b53588ef9cc955246df45961/img/gif_preview_end_effector.gif)  
@@ -65,8 +63,19 @@ Se me ha ocurrido lo siguiente:
   
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/b0677facfbb7b7e81c6d51c23647cdacaee3d50f/img/dise%C3%B1o_de_cables_link1link2.png)  
   
-
+#### Remodelando la base
   
+La anterior base mostrada, es cuadrada y en mi opinión es demasiado pequeña para soportar el brazo. Además no es muy estética por lo que he decidido darle unos retoques. El concepto es el mismo pero ahora es circular. Esto hace que tenga más superficie de apoyo y más sitio para situar los tornillos que unirán el brazo con el suelo.  
+  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/989da5c70c4c9b0fcf11856e4f6ea48b5bc87af2/img/baseRedonda.png)
+  
+La base está constituida por 4 partes. La polea dentada que conecta con el motor, la plataforma superior, los espaciadores y la plataforma inferior. Todo hace uso de tornillos y tuercas embutidas para unir el conjunto como un sándwich.  
+Los agujeros grandes que se encuentran encima de los tornillos inferiores son para poder introducir bien el tornillo y el destornillador a la hora de atornillar la base de robot al suelo. Permiten que se pueda desplazar el robot de sitio sin desmontar ninguna parte del robot.  
+Más adelante se añadirá un pequeño ventilador para refrigerar los drivers azules.  
+
+#### End-stops
+Los end-stops son los finales de carrera que se utilizan para conocer el 0,0 de la máquina al encenderla. Es la manera de inicializar la posición. En este tipo de robots sin actuadores con feedback es imprescindible. Deben de situarse en alguna parte del robot que permitan girar un actuador hasta chocar con él. Preferiblemente, se deben colocar en el final de un recorrido pero no tiene porqué. Lo ideal para no tener que configurar cosas extras es ponerlo en el tope del movimiento de cada eje.  
+
 
 
   
