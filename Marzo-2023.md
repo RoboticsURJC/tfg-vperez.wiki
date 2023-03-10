@@ -79,6 +79,12 @@ Así los he situado:
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/de108115b0e7f0833a054168c189e2faa92e60ae/img/endstopsGif.gif)   
 En principio deberían valer para determinar el final de cada articulación. Como vemos en el paralelogramo 1 he colocado una pieza deslizante. Esta permite ajustar ligeramente el tope. En los otros 2 DOF no lo he puesto ya que son posiciones más fáciles de alcanzar por el brazo y en principio no necesito ajustar nada.  
 
+####¿Cómo puedo ventilar la placa?
+Los drivers de los motores se calientan mucho. Si se quiere utilizar el robot durante un largo rato sin ningún problema y queremos que los drivers duren mucho, necesitamos instalar un pequño ventilador que mueva el aire del disipador para poder enfriarlos un poco. He pensado usar un pequeño ventilador 3010. Es un ventilador 30x30 y 10mm de profundidad.   
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/dbb950980d0bb0605090d9258b206a09ebcbff50/img/dilema_ventilador.png)  
+  
+Quiero ponerlo tal que así por lo que tengo que diseñar el acople del ventilador. Necesita al menos tener 2 tornillos fijados para que no vibre.  
+
 
 
   
