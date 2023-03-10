@@ -89,10 +89,13 @@ Al final me he decidido por usar un ventilador 4010. Lo mismo pero de 40mm. Teng
 Así quedaría el acople. Voy a usar tuercas embutidas de manera vertical. Es otra manera de introducirlas en las piezas. El único inconveniente que le veo es que parte del ventilador se obstruye por la pieza. En el ventilador pequeño sería aún más grave. Aún así por el resto del hueco saldrá suficiente aire.  
   
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/928e4ba056206d07b5b46c403510ecb90f8352e0/img/gif_ventilador.gif)
-  
 
 
 
+
+
+
+[![Watch the video](https://github.com/RoboticsURJC/tfg-vperez/blob/178e8c3ad4040ef8b76caf0f8d953b1bbea109f0/img/portada_video_electroiman.png)]( https://youtu.be/B82eMaUxq8o)   
 
 https://blog.protoneer.co.nz/grbls-pwm-functionality-how-to-control-a-laser-or-variable-speed-spindle/
 
