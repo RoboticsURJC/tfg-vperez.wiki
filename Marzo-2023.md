@@ -75,6 +75,9 @@ Más adelante se añadirá un pequeño ventilador para refrigerar los drivers az
 Así queda el modelo hasta la fecha: [link](https://3dviewer.net/#model=https://github.com/RoboticsURJC/tfg-vperez/blob/61e8b218f9a001c1de3878d4cc17ace54d9de8d1/src/manipulator_design/preview_9_3_23.stl)  
 #### End-stops
 Los end-stops son los finales de carrera que se utilizan para conocer el 0,0 de la máquina al encenderla. Es la manera de inicializar la posición. En este tipo de robots sin actuadores con feedback es imprescindible. Deben de situarse en alguna parte del robot que permitan girar un actuador hasta chocar con él. Preferiblemente, se deben colocar en el final de un recorrido pero no tiene porqué. Lo ideal para no tener que configurar cosas extras es ponerlo en el tope del movimiento de cada eje.  
+Así los he situado:  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/de108115b0e7f0833a054168c189e2faa92e60ae/img/endstopsGif.gif)   
+En principio deberían valer para determinar el final de cada articulación. Como vemos en el paralelogramo 1 he colocado una pieza deslizante. Esta permite ajustar ligeramente el tope. En los otros 2 DOF no lo he puesto ya que son posiciones más fáciles de alcanzar por el brazo y en principio no necesito ajustar nada.  
 
 
 
