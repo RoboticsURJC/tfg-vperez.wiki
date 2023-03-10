@@ -85,9 +85,12 @@ Los drivers de los motores se calientan mucho. Si se quiere utilizar el robot du
   
 Quiero ponerlo tal que así por lo que tengo que diseñar el acople del ventilador. Necesita al menos tener 2 tornillos fijados para que no vibre.  
 
-
-
+Al final me he decidido por usar un ventilador 4010. Lo mismo pero de 40mm. Tengo ambos ventiladores por casa y el pequeño suena demasiado para el aire que mueve(demasiado poco) por lo que voy a usar el otro más grande que hace menos ruido y mueve bastante aire. Con uno en principio debería mantener los drivers a una temperatura óptima.  
+Así quedaría el acople. Voy a usar tuercas embutidas de manera vertical. Es otra manera de introducirlas en las piezas. El único inconveniente que le veo es que parte del ventilador se obstruye por la pieza. En el ventilador pequeño sería aún más grave. Aún así por el resto del hueco saldrá suficiente aire.  
   
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/928e4ba056206d07b5b46c403510ecb90f8352e0/img/gif_ventilador.gif)
+  
+
 
 
 
