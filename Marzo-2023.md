@@ -94,5 +94,5 @@ Así quedaría el acople. Voy a usar tuercas embutidas de manera vertical. Es ot
 
 
 
-
+https://blog.protoneer.co.nz/grbls-pwm-functionality-how-to-control-a-laser-or-variable-speed-spindle/
 
