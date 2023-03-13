@@ -79,7 +79,7 @@ Así los he situado:
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/de108115b0e7f0833a054168c189e2faa92e60ae/img/endstopsGif.gif)   
 En principio deberían valer para determinar el final de cada articulación. Como vemos en el paralelogramo 1 he colocado una pieza deslizante. Esta permite ajustar ligeramente el tope. En los otros 2 DOF no lo he puesto ya que son posiciones más fáciles de alcanzar por el brazo y en principio no necesito ajustar nada.  
 
-###¿Cómo puedo ventilar la placa?
+### ¿Cómo puedo ventilar la placa?  
 Los drivers de los motores se calientan mucho. Si se quiere utilizar el robot durante un largo rato sin ningún problema y queremos que los drivers duren mucho, necesitamos instalar un pequño ventilador que mueva el aire del disipador para poder enfriarlos un poco. He pensado usar un pequeño ventilador 3010. Es un ventilador 30x30 y 10mm de profundidad.   
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/dbb950980d0bb0605090d9258b206a09ebcbff50/img/dilema_ventilador.png)  
   
@@ -89,13 +89,19 @@ Al final me he decidido por usar un ventilador 4010. Lo mismo pero de 40mm. Teng
 Así quedaría el acople. Voy a usar tuercas embutidas de manera vertical. Es otra manera de introducirlas en las piezas. El único inconveniente que le veo es que parte del ventilador se obstruye por la pieza. En el ventilador pequeño sería aún más grave. Aún así por el resto del hueco saldrá suficiente aire.  
   
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/928e4ba056206d07b5b46c403510ecb90f8352e0/img/gif_ventilador.gif)
+  
+### Jugando con el electroimán 
+Como ya me ha llegado el electroimán, me he puesto a hacer pruebas con él. Primero lo conecté a una fuente de 12v y luego a una de 15v. Por último lo he conectado a una fuente de 24v (su voltaje nominal). Es pequeño, pero puede dar la talla. Usando los 24v se consigue que tenga una buena fuerza, la suficiente como para agarrar un metal y no soltarse aunque lo muevas de lado a lado. A voltajes más bajos si se suelta. Cuanto más grande es el metal y más contenido de hierro tenga más fuerza hará. Además he descubierto que este tipo de imanes no magnetizan el núcleo como tal sino que crean un campo magnético que lo atraviesa por lo que se consigue muchísimo más agarre cuando el metal toca tanto el núcleo como el exterior ya que se canaliza el campo magnético a través de él y el efecto es mucho más intenso. En cambio si solo toca el núcleo la fuerza de atracción es pequeña y si toca el exterior, es nula. Este efecto tiene toda la lógica sobre el papel pero nunca hubiese sabido de él sin haberlo probado. Los 3Kg de atracción si lo lograría con un trozo de hierro grueso que cubra todo el electroimán. Solo tocando el núcleo podemos conseguir apenas 400g, que es más que suficiente para una pieza de metal tan pequeña que solo toque el núcleo. Las grandes tocaran ambas partes metálicas. Por los 3 euros que cuesta es una forma muy económica de hacer una "pinza".  
+  
+### Añadiendo el electroimán al resto de la electrónica
+Para poder controlar el imán a través de GRBL, hago uso de lo que sería la salida de potencia del "spindle". Esto es el motor/láser que se le puede conectar a la placa y utiliza PWM para regular su velocidad/potencia. El voltaje es el mismo que la alimentación de entrada. Esto lo podemos ver en la datasheet de la placa o midiendo con el multímetro. En este caso nos viene bien ya que podemos regular la intensidad del imán para poder elegir coger objetos de diferentes pesos. La potencia de salida es de máximo 20W, un poco corto para un motor de fresadora pero más que de sobra para cualquier accesorio que le pongamos.  
+Para controlar la velocidad del motor, en nuestro caso el PWM de esa salida, necesitamos enviar el comando "S" seguido del número que indicaría la "velocidad". Es un número de 0 a 1000, siendo 0 el mínimo. Para que comience a hacer efecto necesitamos enviar el comando "M3" para habilitar esa salida y "M5" para deshabilitarla. Es muy sencillo de usar y funcionó a la primera.
+  
+Aquí dejo un vídeo de un programa simple que hace uso de la grbl Api que he creado.  
 
+[![Watch the video](https://github.com/RoboticsURJC/tfg-vperez/blob/178e8c3ad4040ef8b76caf0f8d953b1bbea109f0/img/portada_video_electroiman.png)]( https://youtu.be/B82eMaUxq8o)  
 
-
-
-
-
-[![Watch the video](https://github.com/RoboticsURJC/tfg-vperez/blob/178e8c3ad4040ef8b76caf0f8d953b1bbea109f0/img/portada_video_electroiman.png)]( https://youtu.be/B82eMaUxq8o)   
+  
 
 https://blog.protoneer.co.nz/grbls-pwm-functionality-how-to-control-a-laser-or-variable-speed-spindle/
 
