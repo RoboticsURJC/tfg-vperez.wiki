@@ -13,7 +13,7 @@ Para ello, dibujé en la pizarra a mano alzada el sistema que quiero diseñar y 
 
 Aquí se puede ver en 3D el modelo con la solución que he ideado para el primer brazo del robot: [link](https://3dviewer.net/#model=https://github.com/RoboticsURJC/tfg-vperez/blob/f0a2f7ce904251649193ccf547e575ba244a1a37/src/manipulator_design/preview_2_3_23.stl)  
   
-#### Añadiendo el segundo paralelogramo y el codo
+### Añadiendo el segundo paralelogramo y el codo
 El manipulador consta de 2 paralelogramos. Ya hemos diseñado el primero sin tener en cuenta el segundo. Por lo que puede dar complicaciones a la hora de situar el segundo. Como el segundo es fijo, espero que sea poco problemático.  
 Ahora, basándonos en el modelo alámbrico, podemos realizar modificaciones y seguir diseñando links en base a esas medidas.  
 Por ejemplo, cambiar el largo del codo afecta en la accesibilidad a lugares cercanos. Hay que buscar el equilibrio. Más adelante habrá que crear un espacio de trabajo en el cual pueda operar el manipulador sin colisionar con si mismo.  
@@ -63,7 +63,7 @@ Se me ha ocurrido lo siguiente:
   
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/b0677facfbb7b7e81c6d51c23647cdacaee3d50f/img/dise%C3%B1o_de_cables_link1link2.png)  
   
-#### Remodelando la base
+### Remodelando la base
   
 La anterior base mostrada, es cuadrada y en mi opinión es demasiado pequeña para soportar el brazo. Además no es muy estética por lo que he decidido darle unos retoques. El concepto es el mismo pero ahora es circular. Esto hace que tenga más superficie de apoyo y más sitio para situar los tornillos que unirán el brazo con el suelo.  
   
@@ -79,7 +79,7 @@ Así los he situado:
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/de108115b0e7f0833a054168c189e2faa92e60ae/img/endstopsGif.gif)   
 En principio deberían valer para determinar el final de cada articulación. Como vemos en el paralelogramo 1 he colocado una pieza deslizante. Esta permite ajustar ligeramente el tope. En los otros 2 DOF no lo he puesto ya que son posiciones más fáciles de alcanzar por el brazo y en principio no necesito ajustar nada.  
 
-####¿Cómo puedo ventilar la placa?
+###¿Cómo puedo ventilar la placa?
 Los drivers de los motores se calientan mucho. Si se quiere utilizar el robot durante un largo rato sin ningún problema y queremos que los drivers duren mucho, necesitamos instalar un pequño ventilador que mueva el aire del disipador para poder enfriarlos un poco. He pensado usar un pequeño ventilador 3010. Es un ventilador 30x30 y 10mm de profundidad.   
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/dbb950980d0bb0605090d9258b206a09ebcbff50/img/dilema_ventilador.png)  
   
