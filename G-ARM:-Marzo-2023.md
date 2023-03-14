@@ -101,7 +101,33 @@ Aquí dejo un vídeo de un programa simple que hace uso de la grbl Api que he cr
 
 [![Watch the video](https://github.com/RoboticsURJC/tfg-vperez/blob/178e8c3ad4040ef8b76caf0f8d953b1bbea109f0/img/portada_video_electroiman.png)]( https://youtu.be/B82eMaUxq8o)  
 
+### Empezando a imprimir el robot
+Una vez está el primer prototipo, podemos ir imprimiendo piezas y ver como va quedando. No tiene porque salir bien a la primera. Esto sirve para ver los errores que se han podido cometer. En caso de que salga a la primera chapó.  
+Primero recomiendo hacer una prueba de tolerancias. El diseño está pensado para que ciertas piezas encajen a presión. Las impresoras 3D debido a que funden material y están a una cierta temperatura tienden a expandirse las capas más de lo que debería y un agujero de 13mm puede medir 12.9 o 13.1 y ser fatal para nuestro robot ya que si es demasiado pequeño tendremos que hacer mucha fuerza y la pieza puede partirse, y si es muy grande tener holgura.  
+Es por esto que he creado esta prueba muy simple de tolerancias para los rodamientos F696 que tienen 13mm exactos de diámetro y deben de encajar en las poleas y links del robot. 
+
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/ef8f8ba62d339bb3f4482703899f8db7d1bc291a/img/pruebaTolerancias.JPEG)
   
+El rodamiento debe encajar a presión en esta pieza de test. Debe encajar haciendo fuerza y no salirse al darle la vuelta. Para sacarla golpeamos desde el otro orificio o usamos un destornillador plano para sacarlo.  
+Si no entra o se queda flojo debemos jugar con el parámetro:
+![image](https://user-images.githubusercontent.com/56694109/225116643-a1855cac-9c24-4d03-879d-6ee0c8f86e95.png)
+Esto es en Ultimaker Cura pero está disponible en muchos laminadores. Cada color que se utilice de PLA, tendrá una expansión ligeramente distinta, incluso entre plásticos de la misma marca.  
+
+### Las poleas
+Lo primero que he impreso son las poleas. Son 3 poleas, 2 iguales y la de la base que es más grande. He usado relleno del 20%. Se puede usar más o menos pero cuanto menos uses, más frágil y cuanto más uses más gastas y más "warping" (curvatura de la pieza por temperatura) puedes tener.  En este valor parecen quedar rígidas y robustas. Cabe destacar que es recomendable usar una altura de capa muy fina, en mi caso 0.12mm para que los dientecitos salgan perfectos.  
+  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/64e3eeb74d6e7182318389a8c11214b14e8698d5/img/poleasImpresas.JPEG)  
+  
+También hay que asegurarse que los dientes han quedado bien. Para esto situamos la correa en el borde de la polea y comprobamos que asiente perfectamente y que no tenga huecos entre la correa y la pieza.  
+  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/64e3eeb74d6e7182318389a8c11214b14e8698d5/img/pruebaPoleaDientes.JPEG)  
+
+Como vemos han quedado espectacular por lo que recomiendo encarecidamente la página que usé para obtener el dibujo vectorial que extruí para crear la polea: [link](https://avtehnik.github.io/gt2-gear-genaretor/)   
+
+  
+
+
+
 
 https://blog.protoneer.co.nz/grbls-pwm-functionality-how-to-control-a-laser-or-variable-speed-spindle/
 
