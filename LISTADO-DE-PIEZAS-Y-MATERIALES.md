@@ -15,3 +15,5 @@ Total PLA: 94g
 | Rodamientos 5mm | F695-2RS    | 20?           | ?€            |?
 | Placa base    | MKS DLC-32    | 1             | 16€           |[aliexpress](https://es.aliexpress.com/item/1005003505794089.html?spm=a2g0o.order_list.order_list_main.122.3be0194dOuHQT4&gatewayAdapt=glo2esp)
 | Drivers       | TMC2209       | 3             | 10€           |[aliexpress](https://es.aliexpress.com/item/1005003288007057.html?spm=a2g0o.order_list.order_list_main.128.3be0194dOuHQT4&gatewayAdapt=glo2esp)
+
+Total: 150€
