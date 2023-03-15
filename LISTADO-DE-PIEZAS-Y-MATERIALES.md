@@ -13,4 +13,5 @@ Total PLA: 94g
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Nema 17 60mm  | 17HS24-2104   | 3             | 56€           |[amazon](https://www.amazon.es/dp/B07SPZRGQ1?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 | Rodamientos 5mm | F695-2RS    | 20?           | ?€            |?
-| Placa base    | MKS DLC-32    |
+| Placa base    | MKS DLC-32    | 1             | 16€           |[aliexpress](https://es.aliexpress.com/item/1005003505794089.html?spm=a2g0o.order_list.order_list_main.122.3be0194dOuHQT4&gatewayAdapt=glo2esp)
+| Drivers       | TMC2209       | 3             | 10€           |[aliexpress](https://es.aliexpress.com/item/1005003288007057.html?spm=a2g0o.order_list.order_list_main.128.3be0194dOuHQT4&gatewayAdapt=glo2esp)
