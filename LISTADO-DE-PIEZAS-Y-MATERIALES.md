@@ -7,6 +7,8 @@
 | End-effector        | 15%     | 1             | 23g           | ? 
   
 Total PLA: 94g
+
+## Compras
 ### Electrónica
 | Componente    | Modelo        | Cantidad      | Precio final  | Link          |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -24,4 +26,4 @@ Recomiendo comprarlo en ferreterías grandes ya que por internet suele ser mucho
 | M3       |         |           |               |
 
 
-Total: 150€
+Total de las compras: 150€
