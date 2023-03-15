@@ -27,6 +27,10 @@ Recomiendo comprarlo en ferreterías grandes ya que por internet suele ser mucho
 | Métrica  | Largo   | Cantidad  | Precio final  |
 | -------- | --------| --------- | ------------- |
 | M3       |         |           |               |
+| M4       |  25mm   |    1      |               |
+| M5       |         |           |               |
+| Varilla M4 |         |           |               |
+| Varilla M5 |         |           |               |
 
 
 Total de las compras: 150€
