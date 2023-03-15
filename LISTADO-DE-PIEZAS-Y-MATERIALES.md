@@ -7,13 +7,16 @@
 | End-effector        | 15%     | 1             | 23g           | ? 
   
 Total PLA: 94g
-### Materiales
-
+### Electrónica
 | Componente    | Modelo        | Cantidad      | Precio final  | Link          |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Nema 17 60mm  | 17HS24-2104   | 3             | 56€           |[amazon](https://www.amazon.es/dp/B07SPZRGQ1?psc=1&ref=ppx_yo2ov_dt_b_product_details)
-| Rodamientos 5mm | F695-2RS    | 20?           | ?€            |?
 | Placa base    | MKS DLC-32    | 1             | 16€           |[aliexpress](https://es.aliexpress.com/item/1005003505794089.html?spm=a2g0o.order_list.order_list_main.122.3be0194dOuHQT4&gatewayAdapt=glo2esp)
 | Drivers       | TMC2209       | 3             | 10€           |[aliexpress](https://es.aliexpress.com/item/1005003288007057.html?spm=a2g0o.order_list.order_list_main.128.3be0194dOuHQT4&gatewayAdapt=glo2esp)
+| Alimentación  | Fuente 150w 24v | 1             | 15€           |[aliexpress](https://es.aliexpress.com/item/1005004106231276.html?spm=a2g0o.order_list.order_list_main.93.3be0194dOuHQT4&gatewayAdapt=glo2esp)
+| Rodamientos 5mm | F695-2RS    | 20?           | ?€            |?
+### Tornillería
+| Métrica  | Largo   | Cantidad  | Precio final  |
+
 
 Total: 150€
