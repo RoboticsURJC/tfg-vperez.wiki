@@ -19,7 +19,6 @@ Total PLA: 94g
 | Electroimán   | D20H15mm 3KG DC 24V | 1       | 3€            |[aliexpress](https://es.aliexpress.com/item/1005004019122985.html?spm=a2g0o.order_list.order_list_main.40.3be0194dOuHQT4&gatewayAdapt=glo2esp)
 | Ventilador    | 4010 24v      | 1             | 2€            |[aliexpress](https://es.aliexpress.com/item/1005004787972101.html?spm=a2g0o.order_list.order_list_main.34.3be0194dOuHQT4&gatewayAdapt=glo2esp)
 | Final de carrera| Genérico    | 3             | 3€            |[aliexpress](https://es.aliexpress.com/item/33023678899.html?spm=a2g0o.order_list.order_list_main.22.3be0194dGMcUi3&gatewayAdapt=glo2esp)
-
 | Rodamientos 5mm | F695-2RS    | 20?           | ?€            |?
 
 ### Tornillería
