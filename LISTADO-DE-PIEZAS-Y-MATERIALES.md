@@ -15,8 +15,13 @@ Total PLA: 94g
 | Drivers       | TMC2209       | 3             | 10€           |[aliexpress](https://es.aliexpress.com/item/1005003288007057.html?spm=a2g0o.order_list.order_list_main.128.3be0194dOuHQT4&gatewayAdapt=glo2esp)
 | Alimentación  | Fuente 150w 24v | 1             | 15€           |[aliexpress](https://es.aliexpress.com/item/1005004106231276.html?spm=a2g0o.order_list.order_list_main.93.3be0194dOuHQT4&gatewayAdapt=glo2esp)
 | Rodamientos 5mm | F695-2RS    | 20?           | ?€            |?
+
 ### Tornillería
+Recomiendo comprarlo en ferreterías grandes ya que por internet suele ser mucho más caro.  
+
 | Métrica  | Largo   | Cantidad  | Precio final  |
+| -------- | --------| --------- | ------------- |
+| M3       |         |           |               |
 
 
 Total: 150€
