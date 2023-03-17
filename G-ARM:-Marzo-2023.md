@@ -126,7 +126,8 @@ Como vemos han quedado espectacular por lo que recomiendo encarecidamente la pá
 
 ### Otras piezas
 He impreso esta pieza y me he dado cuenta de que he medido mal el tamaño de la tuerca, dándole 1mm de más. Como no quería tirar plástico, he realizado un adaptador para ver si podía salvarla y parece que ha quedado bien. En el diseño he puesto el tamaño correcto para que la siguiente vez que se imprima salga bien.  
-// FOTO
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/048ae7ab6d0eb7a1a3e07cd3350e62c6fcf0b652/img/prefixM5.JPEG)   
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/048ae7ab6d0eb7a1a3e07cd3350e62c6fcf0b652/img/fixM5.JPEG)  
   
 He impreso el espaciador de esta polea y ha quedado bastante bien. Esta pieza es muy simple no tiene mucho que contar, pero es clave para evitar que se salga la correa de la polea.  
 
