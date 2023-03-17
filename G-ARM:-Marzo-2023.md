@@ -124,10 +124,10 @@ También hay que asegurarse que los dientes han quedado bien. Para esto situamos
 
 Como vemos han quedado espectacular por lo que recomiendo encarecidamente la página que usé para obtener el dibujo vectorial que extruí para crear la polea: [link](https://avtehnik.github.io/gt2-gear-genaretor/)   
 
+### Otras piezas
+He impreso esta pieza y me he dado cuenta de que he medido mal el tamaño de la tuerca, dándole 1mm de más. Como no quería tirar plástico, he realizado un adaptador para ver si podía salvarla y parece que ha quedado bien. En el diseño he puesto el tamaño correcto para que la siguiente vez que se imprima salga bien.  
+// FOTO
   
+He impreso el espaciador de esta polea y ha quedado bastante bien. Esta pieza es muy simple no tiene mucho que contar, pero es clave para evitar que se salga la correa de la polea.  
 
-
-
-
-https://blog.protoneer.co.nz/grbls-pwm-functionality-how-to-control-a-laser-or-variable-speed-spindle/
-
+### Problema diferencia de alturas en Z
