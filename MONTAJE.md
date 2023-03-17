@@ -2,6 +2,6 @@
 
 #### Paso 1
 
-#### Paso 1
+#### Paso 2
 
-#### Paso 1
+#### Paso 3
