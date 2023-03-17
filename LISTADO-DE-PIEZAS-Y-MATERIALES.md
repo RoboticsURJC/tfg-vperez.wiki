@@ -21,6 +21,9 @@ Total PLA: 94g
 | Electroimán   | D20H15mm 3KG DC 24V | 1       | 3€            |[aliexpress](https://es.aliexpress.com/item/1005004019122985.html?spm=a2g0o.order_list.order_list_main.40.3be0194dOuHQT4&gatewayAdapt=glo2esp)
 | Ventilador    | 4010 24v      | 1             | 2€            |[aliexpress](https://es.aliexpress.com/item/1005004787972101.html?spm=a2g0o.order_list.order_list_main.34.3be0194dOuHQT4&gatewayAdapt=glo2esp)
 | Final de carrera| Genérico    | 3             | 3€            |[aliexpress](https://es.aliexpress.com/item/33023678899.html?spm=a2g0o.order_list.order_list_main.22.3be0194dGMcUi3&gatewayAdapt=glo2esp)
+| Correa 252mm | GT2-6mm        | 2           | 3.5€            |[aliexpress](https://es.aliexpress.com/item/1005003420095545.html?spm=a2g0o.order_list.order_list_main.52.a594194dRd3wBa&gatewayAdapt=glo2esp)
+| Correa 280mm | GT2-6mm        | 1           | 1.8€            |[aliexpress](https://es.aliexpress.com/item/1005003420095545.html?spm=a2g0o.order_list.order_list_main.52.a594194dRd3wBa&gatewayAdapt=glo2esp)
+| Polea GT2 | GT2-6mm 20 dientes | 3          | 1.5€            |[aliexpress](https://es.aliexpress.com/item/32629617890.html?spm=a2g0o.productlist.main.65.ade82c6fquQpqd&algo_pvid=f704af91-6fc6-4144-b8d0-0676ba00cc52&algo_exp_id=f704af91-6fc6-4144-b8d0-0676ba00cc52-32&pdp_ext_f=%7B%22sku_id%22%3A%2212000030529208411%22%7D&pdp_npi=3%40dis%21EUR%212.18%212.09%21%21%21%21%21%402145274c16790673039793079d06ee%2112000030529208411%21sea%21ES%212335626223&curPageLogUid=KPPEi1YePQkl)
 | Rodamientos 5mm | F695-2RS    | 20?           | ?€            |?
 
 ### Tornillería
