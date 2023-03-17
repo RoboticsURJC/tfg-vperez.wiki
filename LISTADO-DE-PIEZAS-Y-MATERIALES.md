@@ -6,7 +6,7 @@
 | Tope de la base     | 100%    | 1             | 3g            | ? 
 | End-effector        | 15%     | 1             | 23g           | ? 
 | Biela Joint 2       | 20%     | 1             | 18g           | ? 
-| Espaciador Biela J2 | 15%     | 1             | 13g           | ? 
+| Espaciador Biela Joint 2 | 15%     | 1             | 13g           | ? 
 
 Total PLA: 94g
 
