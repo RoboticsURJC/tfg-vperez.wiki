@@ -162,5 +162,19 @@ Para hacer la prueba he realizado el siguiente fichero **_base.urdf.xacro_** :
 
 </robot>
 ``` 
-Al cargar el fichero en el asistente de configuración de move it, sale así de pequeño. Pero podemos hacernos a la idea de que funciona.   
+Al cargar el fichero en el asistente de configuración de moveIt, sale así de pequeño. Pero podemos hacernos a la idea de que funciona.   
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/90bb096ec2cc4b10cf7253250cd7fa44254cedfa/img/SetupAssistantPrimerXacro.png)  
+
+Quiero verlo en RViz para poder hacer zoom y verlo por todos lados. Para ello, he creado un launcher basado en el que utilizan en este [tutorial](https://docs.ros.org/en/humble/Tutorials/Intermediate/URDF/Building-a-Visual-Robot-Model-with-URDF-from-Scratch.html).  
+Así se puede ver en RViz:  
+
+
+El launcher p
+Consideraciones: 
+He necesitado instalar los siguientes paquetes con: 
+```
+sudo apt install ros-humble-joint-state-publisher
+sudo apt install ros-humble-joint-state-publisher-gui
+```
+
+
