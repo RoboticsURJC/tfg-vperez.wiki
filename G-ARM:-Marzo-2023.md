@@ -162,3 +162,5 @@ Para hacer la prueba he realizado el siguiente fichero **_base.urdf.xacro_** :
 
 </robot>
 ``` 
+Al cargar el fichero en el asistente de configuración de move it, sale así de pequeño. Pero podemos hacernos a la idea de que funciona.   
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/90bb096ec2cc4b10cf7253250cd7fa44254cedfa/img/SetupAssistantPrimerXacro.png)  
