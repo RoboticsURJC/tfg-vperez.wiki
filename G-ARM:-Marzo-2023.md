@@ -171,7 +171,7 @@ Así se puede ver en RViz:
   
 Se está publicando el estado del robot y su descripción en los correspondientes topics.
 
-Consideraciones: 
+Consideraciones:    
 He necesitado instalar los siguientes paquetes con: 
 ```
 sudo apt install ros-humble-joint-state-publisher
