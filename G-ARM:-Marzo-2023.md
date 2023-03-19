@@ -132,3 +132,21 @@ He impreso esta pieza y me he dado cuenta de que he medido mal el tamaño de la 
 He impreso el espaciador de esta polea y ha quedado bastante bien. Esta pieza es muy simple no tiene mucho que contar, pero es clave para evitar que se salga la correa de la polea.  
 
 ### Problema diferencia de alturas en Z
+// TODO
+### Comenzando con la descripción del robot para el uso en moveIt, ROS y simuladores  
+La descripción de los robots se suelen hacer en ficheros URDF o SDF. Tienen sus limitaciones con las cadenas cinemáticas cerradas pero nos vemos obligados a usarlos de momento en el ecosistema ROS. 
+
+Un archivo xacro es una extensión de archivo utilizado en ROS, que permite generar archivos URDF de forma más eficiente y modular. Permite crear componentes reutilizables, es más legible que usar URDF puro y es más fácil de hacer cambios en él ya que está más ordenado y parametrizado.  
+La sintaxis es parecida, por lo que no supone un gran problema para personas que ya saben usar URDF.  
+La descripción de un link consta de los siguientes elementos (foto de internet):
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/09946c27b5a843130269398e6430cac5136f097c/img/linkParts.png)  
+
+En cuanto al apartado visual, podemos hacer uso de figuras geométricas simples (cubo, esfera, cilindro) pero si el robot es complejo y queremos que el apartado visual esté logrado, tenemos que hacer uso de mallas. Al diseñar el robot en nuestro programa de diseño favorito, podremos exportarlo en Collada (.dae) o en (.stl) para tener una malla compatible con URDF. Recomiendo usar (.dae) porque incluye texturas/colores, en cambio (.stl) no. Si usamos (.stl) tendremos que darle color en el urdf a cada pieza lo que resulta engorroso.  
+
+Primero, vamos a probar a exportar la base del robot. Luego exportaremos primer y segundo link. En vez de pieza a pieza es ir exportando los conjuntos de piezas que se muevan en el mismo bloque.  
+
+Para hacer la prueba he realizado el siguiente fichero **_base.urdf.xacro_** :
+```
+
+``` 
+
