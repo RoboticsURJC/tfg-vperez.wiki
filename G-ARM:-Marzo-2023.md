@@ -178,4 +178,7 @@ sudo apt install ros-humble-joint-state-publisher
 sudo apt install ros-humble-joint-state-publisher-gui
 ```
 
+### Nomenclatura Denavit–Hartenberg
+Para definir los sistemas de referencia de cada articulación en brazos robóticos industriales, se usa esta nomenclatura.  Consiste en un algoritmo con pasos que hay que seguir para describir correctamente un manipulador.  
+
 
