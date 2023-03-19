@@ -167,9 +167,10 @@ Al cargar el fichero en el asistente de configuración de moveIt, sale así de p
 
 Quiero verlo en RViz para poder hacer zoom y verlo por todos lados. Para ello, he creado un launcher basado en el que utilizan en este [tutorial](https://docs.ros.org/en/humble/Tutorials/Intermediate/URDF/Building-a-Visual-Robot-Model-with-URDF-from-Scratch.html).  
 Así se puede ver en RViz:  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/0c05611326708f171de7656418c1b2731f1a4e1a/img/rvizBasePrimerIntento.gif)  
+  
+Se está publicando el estado del robot y su descripción en los correspondientes topics.
 
-
-El launcher p
 Consideraciones: 
 He necesitado instalar los siguientes paquetes con: 
 ```
