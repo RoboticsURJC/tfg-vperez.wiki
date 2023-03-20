@@ -31,13 +31,16 @@ Total PLA: 94g
 ### Tornillería
 Recomiendo comprarlo en ferreterías grandes ya que por internet suele ser mucho más caro.  
 
-| Métrica  | Largo   | Cantidad  | Precio final  |
+| Tornillo| Largo   | Cantidad  | Precio final  |
 | -------- | --------| --------- | ------------- |
-| Tornillo M3       |    25mm     |  6          |               |
-| Tornillo M4       |  25mm   |    1      |               |
-| Tornillo M5       |         |           |               |
-| Varilla M4 |         |           |               |
-| Varilla M5 |         |           |               |
+| M3       |    25mm     |  6          |               |
+| M4       |  25mm   |    1      |               |
+| M5       |         |           |               |
+
+| Varilla roscada | Cantidad  | Precio final  |
+| -------- | --------| --------- |
+| M4 |         |           |               |
+| M5 |         |           |               |
 
 | Tuerca| Cantidad  | Precio final  |
 | -------- | --------| --------- |
