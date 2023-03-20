@@ -2,7 +2,9 @@
 Para facilitar el montaje, se le ha asignado a cada pieza imprimible en 3D un número de parte. La relacción archivo-número de parte se puede encontrar [aquí](https://github.com/RoboticsURJC/tfg-vperez/wiki/LISTADO-DE-PIEZAS-Y-MATERIALES).  
 
 #### Paso 1
-Introducimos las 6 tuercas M3 auto-block en la pieza **#1**
+Introducimos las 6 tuercas M3 auto-block en la pieza **#1**  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/3d9c736c36328d65f51239cf13b168e2d333fea0/img/MontajePaso1.gif)  
+  
 
 
 #### Paso 2
