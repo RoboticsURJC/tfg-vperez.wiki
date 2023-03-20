@@ -40,6 +40,7 @@ Recomiendo comprarlo en ferreterías grandes ya que por internet suele ser mucho
 | Varilla M5 |         |           |               |
 
 | Tuerca| Cantidad  | Precio final  |
+| -------- | --------| --------- |
 | M3 Auto-block      |  6       |           |            
            
 
