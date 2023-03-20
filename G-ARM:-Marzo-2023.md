@@ -180,5 +180,9 @@ sudo apt install ros-humble-joint-state-publisher-gui
 
 ### Nomenclatura Denavit–Hartenberg
 Para definir los sistemas de referencia de cada articulación en brazos robóticos industriales, se usa esta nomenclatura.  Consiste en un algoritmo con pasos que hay que seguir para describir correctamente un manipulador.  
+Me he basado en esta [web](https://www.ciencia-explicada.com/2013/02/parametrizacion-denavit-hartenberg-para.html) para seguir los pasos.  
+
+#### Paso 1
+
 
 
