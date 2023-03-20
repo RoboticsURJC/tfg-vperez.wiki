@@ -1,5 +1,5 @@
 ### Impresiones en 3D
-| Pieza         | Relleno       | Cantidad      | Filamento PLA | Link          |
+| Pieza         | Relleno       | Cantidad      | Filamento PLA por pieza| Link          |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Polea de la base    | 20%     | 1             | 28g           | ?
 | Polea del cuerpo    | 20%     | 2             | 20g           | ?
@@ -7,6 +7,8 @@
 | End-effector        | 15%     | 1             | 23g           | ? 
 | Biela Joint 2       | 20%     | 1             | 18g           | ? 
 | Espaciador Biela Joint 2 | 15%     | 1             | 13g           | ? 
+| Espaciador de rodamientos Biela Joint 2 | 100%     | 1             | 2g           | ? 
+| Espaciador de rodamientos End Effector | 100%     | 2            | 2g           | ? 
 
 Total PLA: 94g
 
@@ -31,11 +33,15 @@ Recomiendo comprarlo en ferreterías grandes ya que por internet suele ser mucho
 
 | Métrica  | Largo   | Cantidad  | Precio final  |
 | -------- | --------| --------- | ------------- |
-| M3       |         |           |               |
-| M4       |  25mm   |    1      |               |
-| M5       |         |           |               |
+| Tornillo M3       |    25mm     |  6          |               |
+| Tornillo M4       |  25mm   |    1      |               |
+| Tornillo M5       |         |           |               |
 | Varilla M4 |         |           |               |
 | Varilla M5 |         |           |               |
+
+| Tuerca| Cantidad  | Precio final  |
+| M3 Auto-block      |  6       |           |            
+           
 
 
 Total de las compras: 150€
