@@ -1,6 +1,6 @@
 ### Impresiones en 3D
 | Pieza         | Número de parte| Relleno       | Cantidad      | Filamento PLA por pieza| Link          |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Polea de la base    | #1 | 20%     | 1             | 28g           | ?
 | Polea del cuerpo    | #2 | 20%     | 2             | 20g           | ?
 | Tope de la base     | #3 | 100%    | 1             | 3g            | ? 
