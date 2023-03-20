@@ -26,7 +26,7 @@ Total PLA: 94g
 | Correa 252mm | GT2-6mm        | 2           | 3.5€            |[aliexpress](https://es.aliexpress.com/item/1005003420095545.html?spm=a2g0o.order_list.order_list_main.52.a594194dRd3wBa&gatewayAdapt=glo2esp)
 | Correa 280mm | GT2-6mm        | 1           | 1.8€            |[aliexpress](https://es.aliexpress.com/item/1005003420095545.html?spm=a2g0o.order_list.order_list_main.52.a594194dRd3wBa&gatewayAdapt=glo2esp)
 | Polea GT2 | Correa 6mm 20T Diámetro interior 5mm | 3          | 1.5€            |[aliexpress](https://es.aliexpress.com/item/32629617890.html?spm=a2g0o.productlist.main.65.ade82c6fquQpqd&algo_pvid=f704af91-6fc6-4144-b8d0-0676ba00cc52&algo_exp_id=f704af91-6fc6-4144-b8d0-0676ba00cc52-32&pdp_ext_f=%7B%22sku_id%22%3A%2212000030529208411%22%7D&pdp_npi=3%40dis%21EUR%212.18%212.09%21%21%21%21%21%402145274c16790673039793079d06ee%2112000030529208411%21sea%21ES%212335626223&curPageLogUid=KPPEi1YePQkl)
-| Rodamientos 5mm | F695-2RS    | 22           | 15€            |?
+| Rodamientos 5mm | F695-2RS    | 22           | 15€            |[aliexpress](https://es.aliexpress.com/item/32850989216.html?spm=a2g0o.order_list.order_list_main.5.d6a6194d5jrIgh&gatewayAdapt=glo2esp)
 
 ### Tornillería
 Recomiendo comprarlo en ferreterías grandes ya que por internet suele ser mucho más caro.  
