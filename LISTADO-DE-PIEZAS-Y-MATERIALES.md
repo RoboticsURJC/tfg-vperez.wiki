@@ -1,14 +1,14 @@
 ### Impresiones en 3D
-| Pieza         | Relleno       | Cantidad      | Filamento PLA por pieza| Link          |
+| Pieza         | Número de parte| Relleno       | Cantidad      | Filamento PLA por pieza| Link          |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Polea de la base    | 20%     | 1             | 28g           | ?
-| Polea del cuerpo    | 20%     | 2             | 20g           | ?
-| Tope de la base     | 100%    | 1             | 3g            | ? 
-| End-effector        | 15%     | 1             | 23g           | ? 
-| Biela Joint 2       | 20%     | 1             | 18g           | ? 
-| Espaciador Biela Joint 2 | 15%     | 1             | 13g           | ? 
-| Espaciador de rodamientos Biela Joint 2 | 100%     | 1             | 2g           | ? 
-| Espaciador de rodamientos End Effector | 100%     | 2            | 2g           | ? 
+| Polea de la base    | #1 | 20%     | 1             | 28g           | ?
+| Polea del cuerpo    | #2 | 20%     | 2             | 20g           | ?
+| Tope de la base     | #3 | 100%    | 1             | 3g            | ? 
+| End-effector        | #4 | 15%     | 1             | 23g           | ? 
+| Biela Joint 2       | #5 | 20%     | 1             | 18g           | ? 
+| Espaciador Biela Joint 2 | #6 | 15%     | 1             | 13g           | ? 
+| Espaciador de rodamientos Biela Joint 2 | #7 | 100%     | 1             | 2g           | ? 
+| Espaciador de rodamientos End Effector | #8 | 100%     | 2            | 2g           | ? 
 
 Total PLA: 94g
 
