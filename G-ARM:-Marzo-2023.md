@@ -218,7 +218,7 @@ Para esto necesitamos el tener la profundidad, hasta ahora teniamos dibujado los
 
 | Link  | Theta | d | a | Alpha |
 |-------|-------|---|---|-------|
-| 1 | $\theta$ | | | |
+| 1 | $\theta$1 | | | |
 | 2 | | | | |
 | 3 | | | | |
 | 4 | | | | |
