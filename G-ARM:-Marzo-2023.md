@@ -213,7 +213,7 @@ Para esto necesitamos el tener la profundidad, hasta ahora teniamos dibujado los
 
 - **Ángulos Theta:** Cada θi es el ángulo desde Xi−1 hasta Xi girando alrededor de Zi.  
 - **Distancias d:** Cada  di es la distancia desde el sistema XYZ i-1 hasta la intersección de las normales común de  Zi−1 hacia Zi, a lo largo de  Zi−1.  
-- ** Distancias a:** Cada  ai es la longitud de dicha normal común.  
+- **Distancias a:** Cada  ai es la longitud de dicha normal común.  
 - **Ángulos Alfa:** Ángulo que hay que rotar Zi−1 para llegar a Zi, rotando alrededor de Xi.  
 
 | Link  | Theta | d | a | Alpha |
