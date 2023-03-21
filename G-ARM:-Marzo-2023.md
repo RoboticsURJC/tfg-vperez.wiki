@@ -182,7 +182,16 @@ sudo apt install ros-humble-joint-state-publisher-gui
 Para definir los sistemas de referencia de cada articulación en brazos robóticos industriales, se usa esta nomenclatura.  Consiste en un algoritmo con pasos que hay que seguir para describir correctamente un manipulador.  
 Me he basado en esta [web](https://www.ciencia-explicada.com/2013/02/parametrizacion-denavit-hartenberg-para.html) para seguir los pasos.  
 
-#### Paso 1
+#### Paso 1: Numerar los eslabones  
+"se llamará «0» a la «tierra», o base fija donde se ancla el robot. «1» el primer eslabón móvil, etc."  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/76c91765b37748e84ccae0c10f56fb5233ac80c6/img/DH_Links.png)   
+  
+#### Paso 2 y 3 y 4: Numerar las articulaciones y localizar el eje de cada articulación
+"La «1» será el primer grado de libertad, y «n» el último."  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/76c91765b37748e84ccae0c10f56fb5233ac80c6/img/DH_Joints.png)  
+  
+#### Paso 5: Sistema de coordenadas cero.  
+"Se sitúa el punto origen en cualquier punto a lo largo de Z0. La orientación de X0 e Y0 puede ser arbitraria, siempre que se respete evidentemente que XYZ sea un sistema dextrógiro"  
 
 
 
