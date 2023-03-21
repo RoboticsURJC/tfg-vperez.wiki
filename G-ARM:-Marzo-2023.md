@@ -183,7 +183,7 @@ Para definir los sistemas de referencia de cada articulación en brazos robótic
 Me he basado en esta [web](https://www.ciencia-explicada.com/2013/02/parametrizacion-denavit-hartenberg-para.html) para seguir los pasos.  
 
 #### Paso 1: Numerar los eslabones  
-"se llamará «0» a la «tierra», o base fija donde se ancla el robot. «1» el primer eslabón móvil, etc."  
+"Se llamará «0» a la «tierra», o base fija donde se ancla el robot. «1» el primer eslabón móvil, etc."  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/76c91765b37748e84ccae0c10f56fb5233ac80c6/img/DH_Links.png)   
   
 #### Paso 2 y 3 y 4: Numerar las articulaciones y localizar el eje de cada articulación
@@ -192,6 +192,11 @@ Me he basado en esta [web](https://www.ciencia-explicada.com/2013/02/parametriza
   
 #### Paso 5: Sistema de coordenadas cero.  
 "Se sitúa el punto origen en cualquier punto a lo largo de Z0. La orientación de X0 e Y0 puede ser arbitraria, siempre que se respete evidentemente que XYZ sea un sistema dextrógiro"  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/66fbdf4507bf07e650ed32673ef3c702129f8fca/img/DH_Zero.png)  
+
+#### Paso 6: Resto de sistemas.
+"Para el resto de sistemas i=1,…,N-1, colocar el punto origen en la intersección de Zi con la normal común a Zi y Zi+1. En caso de cortarse los dos ejes Z, colocarlo en ese punto de corte. En caso de ser paralelos, colocarlo en algún punto de la articulación i+1."  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/66fbdf4507bf07e650ed32673ef3c702129f8fca/img/DH_Sistemas.png)
 
 
 
