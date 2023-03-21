@@ -218,10 +218,8 @@ Para esto necesitamos el tener la profundidad, hasta ahora teniamos dibujado los
 
 | Link  | Theta | d | a | Alpha |
 |-------|-------|---|---|-------|
-| 1 | $\theta_1$  | | | |
-| 2 | | | | |
-| 3 | | | | |
+| 1 | $\theta_1$ | 130mm | 35mm | +90º|
+| 2 | $\theta_2$ | | | |
+| 3 | $\theta_3$| | | |
 | 4 | | | | |
-| 5 | | | | |
-| 6 | | | | |
 
