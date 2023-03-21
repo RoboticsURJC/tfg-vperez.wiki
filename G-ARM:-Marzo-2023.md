@@ -203,5 +203,20 @@ Me he basado en esta [web](https://www.ciencia-explicada.com/2013/02/parametriza
 
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/66fbdf4507bf07e650ed32673ef3c702129f8fca/img/DH_Sistemas.png)
 
+#### Paso 9: Sistema del extremo del robot
+"El n-ésimo sistema XYZ se coloca en el extremo del robot (herramienta), con su eje Z paralelo a Zn−1 y X e Y en cualquier dirección válida"  
+En nuestro caso hacemos que el cuarto sistema de referencia sea el mismo que el sistema del extremo del robot.  
 
+#### Paso 10: Realizar la tabla DH  
+
+Para esto necesitamos el tener la profundidad, hasta ahora teniamos dibujado los sistemas en 2D para visualizarlo más fácil. Usamos el programa CAD para sacar las distancias "d" y "a".  
+
+| Link  | Theta | d | a | Alpha |
+|-------|-------|---|---|-------|
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+| 4 | | | | |
+| 5 | | | | |
+| 6 | | | | |
 
