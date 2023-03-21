@@ -194,8 +194,13 @@ Me he basado en esta [web](https://www.ciencia-explicada.com/2013/02/parametriza
 "Se sitúa el punto origen en cualquier punto a lo largo de Z0. La orientación de X0 e Y0 puede ser arbitraria, siempre que se respete evidentemente que XYZ sea un sistema dextrógiro"  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/66fbdf4507bf07e650ed32673ef3c702129f8fca/img/DH_Zero.png)  
 
-#### Paso 6: Resto de sistemas.
+#### Paso 6, 7 y 8: Resto de sistemas.
 "Para el resto de sistemas i=1,…,N-1, colocar el punto origen en la intersección de Zi con la normal común a Zi y Zi+1. En caso de cortarse los dos ejes Z, colocarlo en ese punto de corte. En caso de ser paralelos, colocarlo en algún punto de la articulación i+1."  
+
+"Cada Xi va en la dirección de la normal común a Zi−1 y Zi, en la dirección de Zi−1 hacia Zi."  
+
+"Una vez situados los ejes Z y X, los Y tienen su direcciones determinadas por la restricción de formar un XYZ dextrógiro."   
+
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/66fbdf4507bf07e650ed32673ef3c702129f8fca/img/DH_Sistemas.png)
 
 
