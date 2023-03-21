@@ -209,7 +209,7 @@ En nuestro caso hacemos que el cuarto sistema de referencia sea el mismo que el 
 
 #### Paso 10: Realizar la tabla DH  
 
-Para esto necesitamos el tener la profundidad, hasta ahora teniamos dibujado los sistemas en 2D para visualizarlo más fácil. Usamos el programa CAD para sacar las distancias "d" y "a".  Se suele situar el centro de cada sistema en el centro de la pieza 3D.
+Para esto necesitamos el tener la profundidad, hasta ahora teniamos dibujado los sistemas en 2D para visualizarlo más fácil. Usamos el programa CAD para sacar las distancias "d" y "a".  Se suele situar el centro de cada sistema en el centro de la pieza 3D. Pero si el sistema anterior es paralelo en z al nuevo, es irrelevante para el cálculo. 
 
 - **Ángulos Theta:** Cada θi es el ángulo desde Xi−1 hasta Xi girando alrededor de Zi.  
 - **Distancias d:** Cada  di es la distancia desde el sistema XYZ i-1 hasta la intersección de las normales común de  Zi−1 hacia Zi, a lo largo de  Zi−1.  
@@ -219,7 +219,8 @@ Para esto necesitamos el tener la profundidad, hasta ahora teniamos dibujado los
 | Link  | Theta | d | a | Alpha |
 |-------|-------|---|---|-------|
 | 1 | $\theta_1$ | 130mm | 35mm | +90º|
-| 2 | $\theta_2$ | | | |
-| 3 | $\theta_3$| | | |
-| 4 | | | | |
+| 2 | $\theta_2$ | 0mm | 170mm | 0º|
+| 3 | $\theta_3$| 0mm | 170mm | 0º|
+| 4 | $\theta_3$| 0mm| 0mm| 0ª|
 
+// TODO Comprobar que sea efectivamente así.
