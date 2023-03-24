@@ -226,6 +226,12 @@ Para esto necesitamos el tener la profundidad, hasta ahora teniamos dibujado los
 // TODO Comprobar que sea efectivamente así.
 
 ### Consideraciones con el URDF
-Es importante que el cero del archivo se sitúe donde se quiere que este el origen de ese link para que RVIZ coloque la TF ahí. Esto nos quitará muchos dolores de cabeza más adelante (estoy rehaciendo el URDF por esto). Esto es ir retirando los conjuntos de piezas de cada conjunto del robot e ir trasladándolos al (0,0) y exportarlo a (.dae).  
+Es importante que el cero del archivo se sitúe donde se quiere que este el origen de ese link para que RVIZ coloque la TF ahí. Esto nos quitará muchos dolores de cabeza más adelante (estoy rehaciendo el URDF por esto). Esto es ir retirando los conjuntos de piezas de cada conjunto del robot e ir trasladándolos al (0,0) y exportarlo a (.dae).   
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/a52d7f7a3f00054851a68b636a1c3c7e46d8c73d/img/gif_ZeroPieza.gif)  
+Los ficheros (.dae) rápido acaban pesando más de 100mb y esto hace que no se puedan subir al repositorio y que el robot entero pese 1GB!. Hay que optimizar esto.    
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/a52d7f7a3f00054851a68b636a1c3c7e46d8c73d/img/TeseladoX10.png)  
+  
+Aumentar este número hace disminuir el número de triángulos del modelo pero reduce el peso del fichero. Por ejemplo, cambiando la teselación de 1 a 10, reducimos en 10 el tamaño del archivo pero el modelo es prácticamente idéntico. Si bajamos más iremos perdiendo el detalle de las curvas.
+Antes: 114MB -> Después: 12MB 
 
 
