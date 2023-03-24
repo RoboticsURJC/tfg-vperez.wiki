@@ -232,6 +232,6 @@ Los ficheros (.dae) rápido acaban pesando más de 100mb y esto hace que no se p
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/a52d7f7a3f00054851a68b636a1c3c7e46d8c73d/img/TeseladoX10.png)  
   
 Aumentar este número hace disminuir el número de triángulos del modelo pero reduce el peso del fichero. Por ejemplo, cambiando la teselación de 1 a 10, reducimos en 10 el tamaño del archivo pero el modelo es prácticamente idéntico. Si bajamos más iremos perdiendo el detalle de las curvas.
-Antes: 114MB -> Después: 12MB 
+Antes: 114MB -> Después: 12MB. El rviz ha pasado de 4fps a 15fps. Solo tengo dos piezas. No veo diferencia entre el modelo detallado y el optimizado. Por lo que aún se puede reducir más. Si lo veo conveniente más adelante lo reduciré.  
 
 
