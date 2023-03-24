@@ -34,6 +34,7 @@ Recomiendo comprarlo en ferreterías grandes ya que por internet suele ser mucho
 | Tornillo | Largo   | Cantidad  | Precio final  |
 | -------- | --------| --------- | ------------- |
 | M3       |    25mm     |  6          |               |
+| M3       |    16mm     |  4          |               |
 | M4       |  25mm   |    1      |               |
 | M5       |         |           |               |
 
@@ -44,7 +45,9 @@ Recomiendo comprarlo en ferreterías grandes ya que por internet suele ser mucho
 
 | Tuerca| Cantidad  | Precio final  |
 | -------- | --------| --------- |
-| M3 Auto-block      |  6       |           |            
+| M3 Auto-block      |  6       |           |           
+| M3                 |  4       |           |    
+| M5                 |  4       |           |          
            
 
 
