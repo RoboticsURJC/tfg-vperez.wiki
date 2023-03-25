@@ -11,6 +11,7 @@
 | Espaciador de rodamientos End Effector | #8 | 100%     | 2            | 2g           | ? 
 | Base suelo | #9 | 15%     | 1            | 85g           | ? 
 | Base arriba | #10 | 15%     | 1            | 93g           | ? 
+| Link 2 | #11 | 15%     | 1            | 46g           | ? 
 Total PLA: 94g
 
 ## Compras
