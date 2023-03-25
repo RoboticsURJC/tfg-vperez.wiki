@@ -9,7 +9,8 @@
 | Espaciador Biela Joint 2 | #6 | 15%     | 1             | 13g           | ? 
 | Espaciador de rodamientos Biela Joint 2 | #7 | 100%     | 1             | 2g           | ? 
 | Espaciador de rodamientos End Effector | #8 | 100%     | 2            | 2g           | ? 
-
+| Base suelo | #9 | 15%     | 1            | 85g           | ? 
+| Base arriba | #10 | 15%     | 1            | 93g           | ? 
 Total PLA: 94g
 
 ## Compras
