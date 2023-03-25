@@ -36,7 +36,7 @@ Recomiendo comprarlo en ferreterías grandes ya que por internet suele ser mucho
 | -------- | --------| --------- | ------------- |
 | M3       |    25mm     |  6          |               |
 | M3       |    16mm     |  4          |               |
-| M4       |  25mm   |    1      |               |
+| M4       |  25mm   |    7     |               |
 | M5       |         |           |               |
 
 | Varilla roscada | Largo   |Cantidad  | Precio final  |
@@ -46,8 +46,8 @@ Recomiendo comprarlo en ferreterías grandes ya que por internet suele ser mucho
 
 | Tuerca| Cantidad  | Precio final  |
 | -------- | --------| --------- |
-| M3 Auto-block      |  6       |           |           
-| M3                 |  4       |           |    
+| M3 Auto-block      |  13       |           |           
+| M3                 |  6       |           |    
 | M5                 |  4       |           |          
            
 
