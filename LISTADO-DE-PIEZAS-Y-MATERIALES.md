@@ -13,7 +13,8 @@
 | Base arriba | #10 | 15%     | 1            | 93g           | ? 
 | Link 2 | #11 | 15%     | 1            | 46g           | ? 
 | Link 1 | #12 | 15%     | 1            | 71g           | ? 
-| Link 2-Parallel | #12 | 15%     | 1            | 29g           | ? 
+| Link 2-Parallel | #13 | 15%     | 1            | 29g           | ? 
+| Link aux | #14 | 15%     | 1            | 71g           | ? 
 Total PLA: 94g
 
 ## Compras
