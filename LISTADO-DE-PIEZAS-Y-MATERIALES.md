@@ -1,4 +1,6 @@
 ### Impresiones en 3D
+Todo con pared de 3 líneas y sin soportes. Altura de capa inicial: 0.3mm, altura de capa normal: 0.12mm
+
 | Pieza         | Número de parte| Relleno       | Cantidad      | Filamento PLA por pieza| Link          |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Polea de la base    | #1 | 20%     | 1             | 28g           | ?
