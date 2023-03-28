@@ -19,6 +19,7 @@ Todo con pared de 3 líneas y sin soportes. Altura de capa inicial: 0.3mm, altur
 | Link aux | #14 | 15%     | 1            | 33g           | ? 
 | Motor plate right | #15 | 15%     | 1            | 40g           | ? 
 | Motor plate left| #16 | 15%     | 1            | 51g           | ? 
+| Elbow | #17 | 15%     | 1            | 24g           | ? 
 Total PLA: 94g
 
 ## Compras
