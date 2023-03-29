@@ -258,3 +258,7 @@ Acompaña al motor en su movimiento, espacia lo suficiente como para usar tornil
 #### Pesando el link 2  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/2b6908526cd97e237d97099f37371571864f08e4/img/PesoLink2.JPEG)  
 No está mal. Con los tornillos que lo unen al link 1, está en 183g. (El objetivo era mantenerlo por debajo de 300g). Pero todavía queda la "tool" que le conectemos.
+
+#### Probando la nueva pieza en L que fija el motor
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/97d9d443452f6bb1eb26ad8d5b33ee0fb57d0572/img/MecanismoTension.gif)  
+
