@@ -248,7 +248,7 @@ He montado esta parte para comprobar si los rodamientos funcionan bien así. Y e
 
 #### Probando la correa de 252mm
 Quiero probar si el cálculo que hice mediante el uso del contorno de la curva de bezier que dibujé sirve para estimar el tamaño de la correa que debemos usar.  
-
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/4007276cba368b34b16e8f7ddc74c3ac07f2dcbc/img/MostrandoCorreaYMotor252mm.gif)  
 Como vemos queda en el centro (en el sitio donde hice el dibujo) por lo que es exacto al 100%. Se puede usar correas un poco más cortas o un poco más largas. Se mueve bien y con agarre gracias al rodamiento que redirige la correa.  
 
   
