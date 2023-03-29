@@ -20,6 +20,8 @@ Todo con pared de 3 líneas y sin soportes. Altura de capa inicial: 0.3mm, altur
 | Motor plate right | #15 | 15%     | 1            | 40g           | ? 
 | Motor plate left| #16 | 15%     | 1            | 51g           | ? 
 | Elbow | #17 | 15%     | 1            | 24g           | ? 
+| Plate spacer| #18 | 15%     | 1            | 5g           | ? 
+| 9mm spacer| #19 | 15%     | 2           | 5g           | ? 
 Total PLA: 94g
 
 ## Compras
