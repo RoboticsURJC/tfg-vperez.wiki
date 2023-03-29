@@ -251,6 +251,9 @@ Quiero probar si el cálculo que hice mediante el uso del contorno de la curva d
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/4007276cba368b34b16e8f7ddc74c3ac07f2dcbc/img/MostrandoCorreaYMotor252mm.gif)  
 Como vemos queda en el centro (en el sitio donde hice el dibujo) por lo que es exacto al 100%. Se puede usar correas un poco más cortas o un poco más largas. Se mueve bien y con agarre gracias al rodamiento que redirige la correa.  
 El único problema aquí es que un tornillo de 16mm es demasiado largo y toca el fondo del agujero roscado del motor antes de apretar del todo. Una idea es poner varias arandelas y otra forma es haciendo un espaciador en condiciones.
+Así quedaría:  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/b8db3992f95ce8c81026f4b49cc8e89762116b06/img/SolucionMotorTornilloCorto.png)  
+Acompaña al motor en su movimiento, espacia lo suficiente como para usar tornillos más comunes y hace de arandela para repartir la presión del tornillo apretado sobre más superficie y no hundir el PLA.
 
 #### Pesando el link 2  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/2b6908526cd97e237d97099f37371571864f08e4/img/PesoLink2.JPEG)  
