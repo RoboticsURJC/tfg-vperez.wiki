@@ -236,7 +236,10 @@ Antes: 114MB -> Después: 12MB. El rviz ha pasado de 4fps a 15fps. Solo tengo do
 #### Probando a atornillar la placa a la base
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/182a919a79ec6fe6756bf1b6b4d3fcd5b30ede8c/img/MostrandoPlacaEnBase.gif)  
 Queda bastante firme. Los agujeros concuerdan bien. He podido hacer que queden tan bien centrados debido a que las medidas de la pcb están publicadas en el repositorio de la placa.  
-Así queda montada la biela del tercer joint.
+#### Así queda montada la biela del tercer joint
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/182a919a79ec6fe6756bf1b6b4d3fcd5b30ede8c/img/MostrandoLink2BielaEnBase.gif)
+#### La base (parte de arriba)
+El ventilador encaja a la perfección y queda mucho más robusto de lo esperado. Hay que tener un poco de maña para alinear bien las tuercas del ventilador pero acaba encajando bien. El tope queda robusto. Quizás con 3 o 4 tornillos se hubiese podido fijar la polea al círculo rojo, pero con 6 quedará aún más sólido.  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/670f6606156842b9a3b006f0beb2a6cd82079cd2/img/MostrandoBase.gif)
 
 
