@@ -251,4 +251,6 @@ Quiero probar si el cálculo que hice mediante el uso del contorno de la curva d
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/4007276cba368b34b16e8f7ddc74c3ac07f2dcbc/img/MostrandoCorreaYMotor252mm.gif)  
 Como vemos queda en el centro (en el sitio donde hice el dibujo) por lo que es exacto al 100%. Se puede usar correas un poco más cortas o un poco más largas. Se mueve bien y con agarre gracias al rodamiento que redirige la correa.  
 
-#### Pesando el link 2
+#### Pesando el link 2  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/2b6908526cd97e237d97099f37371571864f08e4/img/PesoLink2.JPEG)  
+No está mal. Con los tornillos que lo unen al link 1, está en 183g. (El objetivo era mantenerlo por debajo de 300g). Pero todavía queda la "tool" que le conectemos.
