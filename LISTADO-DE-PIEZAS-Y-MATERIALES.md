@@ -26,6 +26,7 @@ Todo con pared de 3 líneas y sin soportes. Altura de capa inicial: 0.3mm, altur
 | 16mm spacer| #21 | 15%     | 1         | 1g           | ? 
 | 23mm spacer| #22 | 15%     | 1        | 1g           | ? 
 | Motor L Spacer| #23 | 15%     | 2        | 3g           | ? 
+| Motor Spacer Bearing| #24 | 100%     | 2        | <1g           | ? 
 Total PLA: 94g
 
 ## Compras
