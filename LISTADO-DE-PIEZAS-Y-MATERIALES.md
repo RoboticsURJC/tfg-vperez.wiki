@@ -52,7 +52,8 @@ Recomiendo comprarlo en ferreterías grandes ya que por internet suele ser mucho
 | M3       |    25mm     |  6          |               |
 | M3       |    16mm     |  4          |               |
 | M4       |  25mm   |    7     |               |
-| M5       |         |           |               |
+| M5       |   60mm      |  3         |               |
+| M5       |   30mm      |  1       |               |
 
 | Varilla roscada | Largo   |Cantidad  | Precio final  |
 | -------- | --------| --------- | --------- |
