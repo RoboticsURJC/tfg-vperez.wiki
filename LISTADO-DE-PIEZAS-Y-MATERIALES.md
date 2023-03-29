@@ -22,6 +22,7 @@ Todo con pared de 3 líneas y sin soportes. Altura de capa inicial: 0.3mm, altur
 | Elbow | #17 | 15%     | 1            | 24g           | ? 
 | Plate spacer| #18 | 15%     | 1            | 5g           | ? 
 | 9mm spacer| #19 | 15%     | 2           | 5g           | ? 
+| 3mm spacer| #20 | 15%     | 4          | 1g           | ? 
 Total PLA: 94g
 
 ## Compras
