@@ -242,4 +242,13 @@ Queda bastante firme. Los agujeros concuerdan bien. He podido hacer que queden t
 El ventilador encaja a la perfección y queda mucho más robusto de lo esperado. Hay que tener un poco de maña para alinear bien las tuercas del ventilador pero acaba encajando bien. El tope queda robusto. Quizás con 3 o 4 tornillos se hubiese podido fijar la polea al círculo rojo, pero con 6 quedará aún más sólido.  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/670f6606156842b9a3b006f0beb2a6cd82079cd2/img/MostrandoBase.gif)
 
+#### End-Effector
+He montado esta parte para comprobar si los rodamientos funcionan bien así. Y efectivamente van muy bien, el espaciador que hay en su interior ayuda a q no se fuerce el rodamiento lateralmente. He usado arandelas para separar las piezas móviles y he apretado bien los tornillos con tuercas auto blocantes. Hay que asegurarse que se aprietan bien sin llegar a bloquear el eje.  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/7f3e4b3f9dc7dbc1ba6d20582c6cd5ffdf5146f9/img/MostrandoArticulacionEndEffector.gif)  
 
+#### Probando la correa de 252mm
+Quiero probar si el cálculo que hice mediante el uso del contorno de la curva de bezier que dibujé sirve para estimar el tamaño de la correa que debemos usar.  
+
+Como vemos queda en el centro (en el sitio donde hice el dibujo) por lo que es exacto al 100%. Se puede usar correas un poco más cortas o un poco más largas. Se mueve bien y con agarre gracias al rodamiento que redirige la correa.  
+
+  
