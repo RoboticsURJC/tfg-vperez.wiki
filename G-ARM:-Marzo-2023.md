@@ -201,11 +201,10 @@ Me he basado en esta [web](https://www.ciencia-explicada.com/2013/02/parametriza
 
 "Una vez situados los ejes Z y X, los Y tienen su direcciones determinadas por la restricción de formar un XYZ dextrógiro."   
 
-![](https://github.com/RoboticsURJC/tfg-vperez/blob/66fbdf4507bf07e650ed32673ef3c702129f8fca/img/DH_Sistemas.png)
-
 #### Paso 9: Sistema del extremo del robot
 "El n-ésimo sistema XYZ se coloca en el extremo del robot (herramienta), con su eje Z paralelo a Zn−1 y X e Y en cualquier dirección válida"  
-En nuestro caso hacemos que el cuarto sistema de referencia sea el mismo que el sistema del extremo del robot.  
+En nuestro caso hacemos que el cuarto sistema de referencia sea el mismo que el sistema del extremo del robot. 
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/66fbdf4507bf07e650ed32673ef3c702129f8fca/img/DH_Sistemas.png)
 
 #### Paso 10: Realizar la tabla DH  
 
