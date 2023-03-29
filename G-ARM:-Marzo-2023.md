@@ -218,12 +218,10 @@ Para esto necesitamos el tener la profundidad, hasta ahora teniamos dibujado los
 
 | Link  | Theta | d | a | Alpha |
 |-------|-------|---|---|-------|
-| 1 | $\theta_1$ | 130mm | 35mm | +90º|
-| 2 | $\theta_2$ | 0mm | 170mm | 0º|
-| 3 | $\theta_3$| 0mm | 170mm | 0º|
-| 4 | $\theta_3$| 0mm| 0mm| 0ª|
-
-// TODO Comprobar que sea efectivamente así.
+| 0->1 | $\theta_1$ | 130mm | 35mm | +90º|
+| 1->2 | $\theta_2$ | 0mm | 170mm | 0º|
+| 2->3 | $\theta_3$| 0mm | 170mm | 0º|
+| 3->4 | $\theta_3$| 0mm| 0mm| 0ª|
 
 ### Consideraciones con el URDF
 Es importante que el cero del archivo se sitúe donde se quiere que este el origen de ese link para que RVIZ coloque la TF ahí. Esto nos quitará muchos dolores de cabeza más adelante (estoy rehaciendo el URDF por esto). Esto es ir retirando los conjuntos de piezas de cada conjunto del robot e ir trasladándolos al (0,0) y exportarlo a (.dae).   
