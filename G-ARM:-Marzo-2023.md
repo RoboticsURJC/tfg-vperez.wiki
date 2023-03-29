@@ -231,4 +231,12 @@ Los ficheros (.dae) rápido acaban pesando más de 100mb y esto hace que no se p
 Aumentar este número hace disminuir el número de triángulos del modelo pero reduce el peso del fichero. Por ejemplo, cambiando la teselación de 1 a 10, reducimos en 10 el tamaño del archivo pero el modelo es prácticamente idéntico. Si bajamos más iremos perdiendo el detalle de las curvas.
 Antes: 114MB -> Después: 12MB. El rviz ha pasado de 4fps a 15fps. Solo tengo dos piezas. No veo diferencia entre el modelo detallado y el optimizado. Por lo que aún se puede reducir más. Si lo veo conveniente más adelante lo reduciré.  
 
+### Imprimiendo y montando el robot
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/9f552e948f363a3083757ee2b8ecd7feb3dfe2b9/img/TodasLasPiezas.JPEG)  
+#### Probando a atornillar la placa a la base
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/182a919a79ec6fe6756bf1b6b4d3fcd5b30ede8c/img/MostrandoPlacaEnBase.gif)  
+Queda bastante firme. Los agujeros concuerdan bien. He podido hacer que queden tan bien centrados debido a que las medidas de la pcb están publicadas en el repositorio de la placa.  
+Así queda montada la biela del tercer joint.
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/182a919a79ec6fe6756bf1b6b4d3fcd5b30ede8c/img/MostrandoLink2BielaEnBase.gif)
+
 
