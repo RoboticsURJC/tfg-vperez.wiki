@@ -270,6 +270,6 @@ Para ello voy a hacer uso de Tkinter y pyhton para lograr una interfaz muy simpl
   
 La aplicación debe de ser simple, en este caso permite mover cada joint por separado y mover el end-effector en XYZ usando la cinemática inversa.  
 Así queda la primera versión:  
-![](https://github.com/RoboticsURJC/tfg-vperez/blob/8f1a9df29d8a336b1fdb04392038fcbe14cd5312/img/PendantFirstView.gif)
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/8f1a9df29d8a336b1fdb04392038fcbe14cd5312/img/PendantFirstView.gif)  
 Todavía queda añadirle el backend para que se comunique con el robot. Esto es solo el apartado visual de la app.
 
