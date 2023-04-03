@@ -262,3 +262,14 @@ No está mal. Con los tornillos que lo unen al link 1, está en 183g. (El objeti
 #### Probando la nueva pieza en L que fija el motor
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/97d9d443452f6bb1eb26ad8d5b33ee0fb57d0572/img/MecanismoTension.gif)  
 
+#### Pendant
+Un pendant es un control remoto que permite a un operador controlar un brazo robótico de forma manual. Generalmente, se trata de un dispositivo portátil con botones, interruptores y joysticks que permite al operador del robot controlar los movimientos y las acciones del brazo robótico de forma intuitiva. 
+En nuestro caso vamos a hacer una aplicación que haga de pendant. Posteriormente, haciendo un "remapeo" de teclas se podría implementar con botones o similares.  
+  
+Para ello voy a hacer uso de Tkinter y pyhton para lograr una interfaz muy simple que utilice las librerías que he creado para comunicarse con el robot. Esta aplicación es muy útil para el usuario ya que permite controlar manualmente con delicadeza el robot y colocarlo en una determinada posición. Además, es muy útil para mi ya que puedo ir desarrollando el robot y probar que todo se mueve tal y como debe de una forma sencilla.  
+  
+La aplicación debe de ser simple, en este caso permite mover cada joint por separado y mover el end-effector en XYZ usando la cinemática inversa.  
+Así queda la primera versión:  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/83b5c05c795c9e427db55cea1faf282306b758d7/img/PendantFirstView.gif)  
+Todavía queda añadirle el backend para que se comunique con el robot. Esto es solo el apartado visual de la app.
+
