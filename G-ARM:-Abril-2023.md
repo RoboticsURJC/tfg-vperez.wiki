@@ -9,6 +9,12 @@ Lo siguiente que hice fue montar la base rotatoria para ver como quedaría. Desp
   
 Debe de rotar libremente pero no tener "backlash". 
 
-# Motores y poleas
+### Motores y poleas
 Lo siguiente fue montar la correa de abajo y los 3 motores en su sitio. El motor de abajo usa 3 arandelas para repartir la presión sobre más superficie pero no utiliza el sistema de los otros ejes ya que colisionaría con el final de carrera. Hace su función prácticamente igual de bien.  
- 
+
+### Probando el mecanismo RR "a mano"
+Tras montarlo, quiero probar como se mueve y los límites físicos del brazo.  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/832245745877c8b831b911045525367a8de4ac87/img/ProbandoAManoRR.gif)  
+
+Se comporta como en el diseño alámbrico y como en el primer prototipo y parece sólido y nada flexible.  
+
