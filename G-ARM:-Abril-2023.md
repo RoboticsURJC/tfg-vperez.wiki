@@ -18,3 +18,25 @@ Tras montarlo, quiero probar como se mueve y los límites físicos del brazo.
 
 Se comporta como en el diseño alámbrico y como en el primer prototipo y parece sólido y nada flexible.  
 
+### Primer eje móvil
+El primer eje que monté fue la base rotatoria. Poco después tuve que desmontarla para poder montar el resto pero grabé un video de como se movía: 
+
+Me sirvió para tantear el par de la articulación, intentando frenarla con la mano. Además de probar velocidades y aceleraciones.
+
+### Probando el robot con los 3-DOF instalados
+
+
+### Probando el robot levantando la carga máxima estimada (300g)
+
+
+El robot ha superado el objetivo de 300g de payload en su posición más extendida lo que me ha sorprendido. Los motores están funcionando por debajo de su corriente nominal por lo que apenas se calientan. Se podría aumentar todavía el par aumentando la potencia del motor hasta lo que indica el fabricante, pero por el momento es suficiente. La limitación está más en la estructura del robot que en la fuerza del mismo.
+  
+Además se puede ver como el robot es capaz de levantar más de 300g sin volcar, ya que tiene la mayoría de su peso en la base. Esto hace al robot más práctico ya que con unas patitas de goma puede usarse como un robot de escritorio y moverse fácilmente de una mesa de un estudiante a otra.  
+
+### Posición de reposo 
+La posición que debe tomar un brazo robótico una vez se apaga para evitar desplomarse se conoce como "posición de descanso" o "posición de reposo". Esta posición generalmente se encuentra en un punto donde el brazo está equilibrado y estable, lo que ayuda a prevenir que se caiga o se dañe debido a la gravedad o la falta de energía.  
+  
+Para que se vea la importancia de adaptar esta posición al cortar la energía al robot, he grabado el siguiente vídeo:  
+
+Es importante diseñar el robot de tal manera que tenga una posición de reposo, y no tratar de encontrarla una vez construido. Es algo que hay que pensar antes de construirlo. En este caso se repliega hacia dentro y mantiene el centro de gravedad encima del eje de rotación o ligeramente desviado hacia dentro del robot. La propia retención de los imanes del motor paso a paso, multiplicada por la reducción de 5 de la polea, hace que se mantenga en esa posición de descanso incluso con cierta carga en el end-effector.
+
