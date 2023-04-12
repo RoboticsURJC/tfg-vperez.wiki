@@ -19,16 +19,16 @@ Tras montarlo, quiero probar como se mueve y los límites físicos del brazo.
 Se comporta como en el diseño alámbrico y como en el primer prototipo y parece sólido y nada flexible.  
 
 ### Primer eje móvil
-El primer eje que monté fue la base rotatoria. Poco después tuve que desmontarla para poder montar el resto pero grabé un video de como se movía: 
-
+El primer eje que monté fue la base rotatoria. Poco después tuve que desmontarla para poder montar el resto pero grabé un video de como se movía:  
+ [Youtube Video](https://youtu.be/vpxIVVndxVY)  
 Me sirvió para tantear el par de la articulación, intentando frenarla con la mano. Además de probar velocidades y aceleraciones.
 
 ### Probando el robot con los 3-DOF instalados
-
-
+[Youtube Video](https://youtu.be/e8KNNEkAzV8)  
+  
 ### Probando el robot levantando la carga máxima estimada (300g)
-
-
+[Youtube Video](https://youtu.be/q6vEeio0BtU)  
+  
 El robot ha superado el objetivo de 300g de payload en su posición más extendida lo que me ha sorprendido. Los motores están funcionando por debajo de su corriente nominal por lo que apenas se calientan. Se podría aumentar todavía el par aumentando la potencia del motor hasta lo que indica el fabricante, pero por el momento es suficiente. La limitación está más en la estructura del robot que en la fuerza del mismo.
   
 Además se puede ver como el robot es capaz de levantar más de 300g sin volcar, ya que tiene la mayoría de su peso en la base. Esto hace al robot más práctico ya que con unas patitas de goma puede usarse como un robot de escritorio y moverse fácilmente de una mesa de un estudiante a otra.  
