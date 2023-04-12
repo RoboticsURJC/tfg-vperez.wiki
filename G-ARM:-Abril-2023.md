@@ -37,6 +37,8 @@ Además se puede ver como el robot es capaz de levantar más de 300g sin volcar,
 La posición que debe tomar un brazo robótico una vez se apaga para evitar desplomarse se conoce como "posición de descanso" o "posición de reposo". Esta posición generalmente se encuentra en un punto donde el brazo está equilibrado y estable, lo que ayuda a prevenir que se caiga o se dañe debido a la gravedad o la falta de energía.  
   
 Para que se vea la importancia de adaptar esta posición al cortar la energía al robot, he grabado el siguiente vídeo:  
-
+  
+[Youtube Video](https://youtu.be/OZmrKWzgRHo)  
+  
 Es importante diseñar el robot de tal manera que tenga una posición de reposo, y no tratar de encontrarla una vez construido. Es algo que hay que pensar antes de construirlo. En este caso se repliega hacia dentro y mantiene el centro de gravedad encima del eje de rotación o ligeramente desviado hacia dentro del robot. La propia retención de los imanes del motor paso a paso, multiplicada por la reducción de 5 de la polea, hace que se mantenga en esa posición de descanso incluso con cierta carga en el end-effector.
 
