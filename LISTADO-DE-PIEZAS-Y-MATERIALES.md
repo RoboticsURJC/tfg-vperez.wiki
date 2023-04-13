@@ -28,7 +28,8 @@ Todo con pared de 3 líneas y sin soportes. Altura de capa inicial: 0.3mm, altur
 | Motor L Spacer| #23 | 15%     | 2        | 3g           | ? 
 | Motor Spacer Bearing| #24 | 100%     | 2        | <1g           | ? 
 | Motor Base| #25 | 15%     | 1      | 53g           | ? 
-| Link 1-Parallel| #25 | 15%     | 1      | 23g           | ? 
+| Link 1-Parallel| #26 | 15%     | 1      | 23g           | ? 
+| EndStop Regulator| #27 | 15%     | 1      | 4g           | ? 
 Total PLA: 94g
 
 ## Compras
