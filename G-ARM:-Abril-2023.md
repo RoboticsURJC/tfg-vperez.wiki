@@ -42,3 +42,30 @@ Para que se vea la importancia de adaptar esta posición al cortar la energía a
   
 Es importante diseñar el robot de tal manera que tenga una posición de reposo, y no tratar de encontrarla una vez construido. Es algo que hay que pensar antes de construirlo. En este caso se repliega hacia dentro y mantiene el centro de gravedad encima del eje de rotación o ligeramente desviado hacia dentro del robot. La propia retención de los imanes del motor paso a paso, multiplicada por la reducción de 5 de la polea, hace que se mantenga en esa posición de descanso incluso con cierta carga en el end-effector.
 
+### Problema con el homing
+El "homing" es el proceso de establecer las coordenadas de referencia para la máquina. En GRBL, el "homing" se refiere a un procedimiento automatizado que lleva la máquina a un punto de origen conocido, lo que permite una mayor precisión en los movimientos posteriores.  
+En GRBL, el homing mueve el eje Z en Z+ (Z-, si así se configura) hasta chocar con el final de carrera. Posteriormente, mueve simultáneamente los ejes X e Y hasta sus respectivos finales de carrera.  
+El problema de nuestro robot es que el homing por defecto de grbl es que está pensado para máquinas en el que el movimiento de un eje no afecta a los otros. En este caso, la rotación de la base es independiente pero los otros dos grados de libertad cambian sus ángulos en función del otro joint.  
+En este vídeo se aprecia bien.  
+
+Como se ve, existe una condición de carrera. Depende de en que posición arranque puede completarlo bien o no. Necesitamos un homing seguro que pueda llevar cada eje a su límite físico sin colisionar consigo mismo.  
+
+#### Solución:
+La solución que se me ha ocurrido, y puede que sea la única sin modificar el firmware de GRBL, es:  
+- Llevar al joint 3 a su límite girando únicamente el joint 3.
+- Llevar al joint 2 a su límite girando en el mismo sentido el joint 2 y el joint 3.
+- Llevar al joint 1 a su límite girando únicamente el joint 1.
+De esta manera, gracias al paso 2, ambos ejes giran a la vez conservando el ángulo del link 3 respecto al link 2.  
+Así queda una demostración del "homing" custom para este robot:
+
+El "homing" custom se realiza a nivel de abstracción "Robot", por encima de "GrblApi" (lo que habla con GRBL desde el pc).  
+Hace uso de mensaje de "status" para conocer el estado de los pines X Y Z. Por eso la configuración que estoy creando para cargar en el firmware de la placa tiene desactivado el "homing" y solo poder usar el custom para evitar dañar el equipo.  
+
+
+### Límites en GRBL
+
+### Probando unos "waypoints" entre distintos ciclos de encendido
+Para probar que el "homing" está bien, defino una trayectoria y la repito antes y después de un apagado y un cambio a mano de todos los ejes.   
+Con esto me aseguro que solo sabrá donde está realmente si el "homing" es preciso y funcional.  
+
+
