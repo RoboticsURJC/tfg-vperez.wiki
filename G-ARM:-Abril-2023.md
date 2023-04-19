@@ -61,11 +61,11 @@ Así queda una demostración del "homing" custom para este robot:
 El "homing" custom se realiza a nivel de abstracción "Robot", por encima de "GrblApi" (lo que habla con GRBL desde el pc).  
 Hace uso de mensaje de "status" para conocer el estado de los pines X Y Z. Por eso la configuración que estoy creando para cargar en el firmware de la placa tiene desactivado el "homing" y solo poder usar el custom para evitar dañar el equipo.  
 
+En este video se ve el resultado final:  
+[Youtube Video](https://youtu.be/ubFAW46DZf8)  
+Es un poco lento pero es lo mejor que se puede conseguir en esta capa del software.
 
-### Límites en GRBL
-
-### Probando unos "waypoints" entre distintos ciclos de encendido
-Para probar que el "homing" está bien, defino una trayectoria y la repito antes y después de un apagado y un cambio a mano de todos los ejes.   
-Con esto me aseguro que solo sabrá donde está realmente si el "homing" es preciso y funcional.  
-
-
+### Probando la herramienta "Electroimán"
+Para probar el funcionamiento de la salida pwm de la placa, voy a instalarle la herramienta que tiene un electroimán y a recorrer una serie de puntos con una ciertas velocidades de aproximación. Lo hago mediante Universal Gcode Sender directamente con código G. Esto lo puedo hacer ya que para una configuración de ángulos de las articulaciones solo existe un punto 3D. (3DOF).  Aquí hago uso de los comandos que activan y desactivan esta salida y su pwm.  
+Aquí está el vídeo demostración moviendo un tornillo de un sitio a otro:  
+[Youtube Video](https://youtu.be/9WUIJ_LhI3Y)  
