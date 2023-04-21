@@ -89,3 +89,6 @@ He generado la siguiente tabla:
 | Iteración | Medición | 
 | --------- | -------- | 
 | 1         |    0     |
+
+Varianza:
+ErrorMedio:
