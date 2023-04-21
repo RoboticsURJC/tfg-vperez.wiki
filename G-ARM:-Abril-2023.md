@@ -92,3 +92,5 @@ He generado la siguiente tabla:
 
 Varianza:
 ErrorMedio:
+
+
