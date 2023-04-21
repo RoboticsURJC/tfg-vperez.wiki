@@ -69,3 +69,24 @@ Es un poco lento pero es lo mejor que se puede conseguir en esta capa del softwa
 Para probar el funcionamiento de la salida pwm de la placa, voy a instalarle la herramienta que tiene un electroimán y a recorrer una serie de puntos con una ciertas velocidades de aproximación. Lo hago mediante Universal Gcode Sender directamente con código G. Esto lo puedo hacer ya que para una configuración de ángulos de las articulaciones solo existe un punto 3D. (3DOF).  Aquí hago uso de los comandos que activan y desactivan esta salida y su pwm.  
 Aquí está el vídeo demostración moviendo un tornillo de un sitio a otro:  
 [Youtube Video](https://youtu.be/9WUIJ_LhI3Y)  
+
+### Problema: Flexión
+Al estar haciendo las pruebas de precisión, me percaté de una cosa. Como las piezas son de plástico, el brazo tiene un "efecto muelle". Si le aplicas una fuerza se dobla, y al dejar de aplicársela, vuelve a su posición normal.  
+En este vídeo muestro el efecto:  
+
+Esto ya nos va a dar una cierta incertidumbre a la hora de situar la punta en un cierto punto. Dependiendo del peso que esté cargando y demás factores.  En el vídeo se aprecia que la flexión es de +-2mm a una distancia de 30cm de la base. Cuánto más alejado esté mayor será el error.  
+
+#### ¿Qué he aprendido? ¿Cómo se podría mejorar?
+He aprendido que aunque una unión sea robusta, las piezas que la componen sufren deformaciones. En el caso de usar metal, por ejemplo aluminio, este efecto sería mucho menor. Aún así, lo que se busca en este proyecto es mantener el precio bajo y, sobre todo, que cualquiera pueda hacerse su brazo si posee una impresora 3D.  
+Se podría mejorar usando un rodamiento planar o incrementando la sección de la pieza. Es un poco más caro pero mejoraría mucho este efecto.  
+
+#### Pruebas de repetitividad
+Las pruebas de repetitividad constan de una serie de movimientos idénticos que llevan al robot a unas ciertas posiciones en las cuales se evalúa la desviación entre consecutivas repeticiones.  
+Aquí podemos ver un vídeo de la prueba:  
+
+He generado la siguiente tabla:  
+
+| Iteración | Medición | 
+ 
+| --------- | -------- | 
+| 1         |    0     |
