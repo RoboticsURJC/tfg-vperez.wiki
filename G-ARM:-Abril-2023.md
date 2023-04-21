@@ -87,6 +87,5 @@ Aquí podemos ver un vídeo de la prueba:
 He generado la siguiente tabla:  
 
 | Iteración | Medición | 
- 
 | --------- | -------- | 
 | 1         |    0     |
