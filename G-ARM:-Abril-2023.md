@@ -73,6 +73,7 @@ Aquí está el vídeo demostración moviendo un tornillo de un sitio a otro:
 ### Problema: Flexión
 Al estar haciendo las pruebas de precisión, me percaté de una cosa. Como las piezas son de plástico, el brazo tiene un "efecto muelle". Si le aplicas una fuerza se dobla, y al dejar de aplicársela, vuelve a su posición normal.  
 En este vídeo muestro el efecto:  
+[Youtube Video](https://youtu.be/vZheh9iE04E) 
 
 Esto ya nos va a dar una cierta incertidumbre a la hora de situar la punta en un cierto punto. Dependiendo del peso que esté cargando y demás factores.  En el vídeo se aprecia que la flexión es de +-2mm a una distancia de 30cm de la base. Cuánto más alejado esté mayor será el error.  
 
