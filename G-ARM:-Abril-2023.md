@@ -94,4 +94,9 @@ He generado la siguiente tabla:
 Varianza:
 ErrorMedio:
 
-
+#### Pruebas de consumo
+Es muy importante realizar pruebas de consumo del robot que estemos construyendo, con el fin de conocer cuál debería ser la fuente de alimentación idónea. Además es útil para saber si puede ser montado o no en un robot móvil que utilice baterías y ,saber así, cuánto tiempo puede estar usándose y si la fuente del robot móvil es capaz de suministrar dicha potencia.  
+Para ello, se necesita usar un multímetro en modo Amperímetro. Debe colocarse en serie para que la corriente circule a través del multímetro y marque así la corriente real que le llega al robot.  
+Para ello, he realizado un vídeo con una demo de como se debe hacer y los resultados y conclusiones de este brazo robot:  
+[Youtube Video](https://youtu.be/2MfBabEWZNo) 
+En resumidas cuentas, el robot es muy eficiente. Hasta el punto de poderse alimentar con cualquier cargador de portátil o fuentes muy simples de diferentes aparatos que encontramos por casa. Su consumo en movimientos rápidos no llega a 20W por lo que puede ser alimentado por robots móviles o baterías.  
