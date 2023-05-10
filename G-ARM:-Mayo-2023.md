@@ -1,7 +1,18 @@
-### Software de alto nivel
+## Software de alto nivel
 A partir de ahora, queda centrarse en el código de alto nivel. Es decir, las capas de abstracción que hay por encima de grbl.
 De momento me planteo los siguientes sub-objetivos:
 - Probar que la capa de abstracción de grbl para convertir ángulos, realmente calibre el robot al inicio y controle el robot en grados. (todavía no hay cinemática inversa).
 - Aprender a usar MoveIt con robots ya existentes para comprender la estructura de este framework.
 - Realizar un paquete de configuracion de prueba para un robot super simple hecho con urdf para aprender y comprobar que luego funciona bien.
 - Realizar el paquete real con los modelos del robot real.
+
+## Empezando con MoveIt!
+Lo primero de todo es descargarse un paquete de un robot y hacer pruebas con el. Yo he optado por usar el del tutorial de MoveIt!.
+Para obtenerlo solo hace falta seguir los [pasos](https://moveit.picknik.ai/humble/doc/tutorials/getting_started/getting_started.html). (Tarda casi 30 min en compilar, dependiendo del ordenador).  
+El robot que voy a usar es un Franka Emika Panda.  
+Lanzo la demo con:   
+```ros2 launch moveit2_tutorials demo.launch.py rviz_config:=panda_moveit_config_demo_empty.rviz```  
+  
+Voy a ir poniendo las curiosidades y preguntas que me han ido surgiendo, así como las respuestas que con las que he dado.
+
+### ¿Qué es _"Motion Planning"_ en RViz?
