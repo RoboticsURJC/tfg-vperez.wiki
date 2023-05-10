@@ -16,3 +16,6 @@ Lanzo la demo con:
 Voy a ir poniendo las curiosidades y preguntas que me han ido surgiendo, así como las respuestas que con las que he dado.
 
 ### ¿Qué es _"Motion Planning"_ en RViz?
+
+
+### ¿Qué es _"Move Group"_ en MoveIt?
