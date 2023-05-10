@@ -16,6 +16,13 @@ Lanzo la demo con:
 Voy a ir poniendo las curiosidades y preguntas que me han ido surgiendo, así como las respuestas que con las que he dado.
 
 ### ¿Qué es _"Motion Planning"_ en RViz?
+Se trata del plugin de MoveIt para RViz. 
 
+
+Fuente: [moveit2 doc](https://moveit.picknik.ai/humble/doc/concepts/motion_planning.html)  
+### Otros términos de la ventana del plugin
+- _"Robot Description"_:  
+- _"Planning Scene Topic"_:  
+- _"Robot Description"_:  
 
 ### ¿Qué es _"Move Group"_ en MoveIt?
