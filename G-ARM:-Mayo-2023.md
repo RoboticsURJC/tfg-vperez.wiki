@@ -27,3 +27,6 @@ Se trata del nodo ROS central de MoveIt. Todos los componentes del sistema se co
 Como resultado, publica en un topic un "Joint Trayectory Action" que será lo que nuestro controlador tiene que entender para poder controlar el robot.
 
 Fuente: [moveit doc](https://moveit.picknik.ai/humble/doc/concepts/move_group.html)
+
+### Otra terminología:
+- _Planning Group_:
