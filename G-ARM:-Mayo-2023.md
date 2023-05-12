@@ -6,6 +6,10 @@ De momento me planteo los siguientes sub-objetivos:
 - Realizar un paquete de configuracion de prueba para un robot super simple hecho con urdf para aprender y comprobar que luego funciona bien.
 - Realizar el paquete real con los modelos del robot real.
 
+## Probando que mi API robot funciona
+He tenido que hacer cambios en los ángulos zero (posición angular definida cuando el robot está en su posición de calibrado). 
+Por lo demás, ha funcionado bien. El proceso de calibración sigue siendo lento e impreciso. Se propone en un futuro modificar el firmware GRBL para realizar el calibrado a bajo nivel, lo que incrementaría notoriamente la precisión. A alto nivel hay demasiado retardo entre la señal y cuando se captura en el programa del ordenador.  
+
 ## Empezando con MoveIt!
 Lo primero de todo es descargarse un paquete de un robot y hacer pruebas con el. Yo he optado por usar el del tutorial de MoveIt!.
 Para obtenerlo solo hace falta seguir los [pasos](https://moveit.picknik.ai/humble/doc/tutorials/getting_started/getting_started.html). (Tarda casi 30 min en compilar, dependiendo del ordenador).  
@@ -30,3 +34,9 @@ Fuente: [moveit doc](https://moveit.picknik.ai/humble/doc/concepts/move_group.ht
 
 ### Otra terminología:
 - _Planning Group_:
+
+### Aprendiendo a crear el paquete MoveIt para un robot simple
+Para realizar esto, me he generado el URDF más simple del mundo, que tenga la forma aproximada de mi robot, es decir un RR.  
+Con esto, debería poder crear un robot muy simple para empezar.  Además puedo escalarlo y hacerlo grande ya que existe un bug conocido pero sin resolver en el asistente de configuración de MoveIt 2, que no permite hacer zoom ni tocar ninguna tecla, o el programa finaliza con una excepción de la librería Qt. Más adelante tendremos que ver como solucionamos este problema, ya que mi robot real es muy pequeño y apenas se ve lo que estás configurando.  
+Este es mi URDF simple:   
+
