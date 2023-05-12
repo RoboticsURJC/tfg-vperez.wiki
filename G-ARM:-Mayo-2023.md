@@ -44,8 +44,15 @@ Así queda en el asistente:
 Configurando por pasos:  
 
 
-- _Planning groups_: 
+- _Planning groups_: Nos permite definir nuestros grupos de articulaciones. El robot del tutorial tiene 3: uno del robot completo, otro del brazo y otro solo del actuador final. En este caso solo tenemos brazo.  
+  1. Click en (Add Group) y le damos el nombre que queramos, en mi caso "arm"
+  2. Seleccionamos un "_kinematic solver_" cualquiera (yo he elegido el primero). 
+  3. Seleccionamos un "_group default planner_" cualquiera (yo he elegido el primero). 
 
+Deberíamos obtener:  
+![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/15e3f630-f63e-4dd4-bcf5-b72521305255)
+
+- Bla
 Existe un bug conocido pero sin resolver en el asistente de configuración de MoveIt 2, que no permite hacer zoom ni tocar ninguna tecla, o el programa finaliza con una excepción de la librería Qt. Más adelante tendremos que ver como solucionamos este problema, ya que mi robot real es muy pequeño y apenas se ve lo que estás configurando.  
 
 
