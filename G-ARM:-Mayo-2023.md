@@ -41,7 +41,7 @@ Para realizar esto, voy a usar un robot simple que he encontrado en la [web](htt
 Así queda en el asistente:
 ![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/1ba0c380-5d34-44a3-9030-f68ee58c34c8)
 
-Configurando por pasos:  
+#### Configurando por pasos:  
 
 
 - _Planning groups_: Nos permite definir nuestros grupos de articulaciones. El robot del tutorial tiene 3: uno del robot completo, otro del brazo y otro solo del actuador final. En este caso solo tenemos brazo.  
