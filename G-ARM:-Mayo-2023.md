@@ -12,7 +12,9 @@ Para obtenerlo solo hace falta seguir los [pasos](https://moveit.picknik.ai/humb
 El robot que voy a usar es un Franka Emika Panda.  
 Lanzo la demo con:   
 ```ros2 launch moveit2_tutorials demo.launch.py rviz_config:=panda_moveit_config_demo_empty.rviz```  
-  
+
+![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/93083437-e9fa-4e11-8ba8-1747b7ccfbb1)
+
 Voy a ir poniendo las curiosidades y preguntas que me han ido surgiendo, así como las respuestas que con las que he dado.
 
 ### ¿Qué es _"Motion Planning"_ en RViz?
