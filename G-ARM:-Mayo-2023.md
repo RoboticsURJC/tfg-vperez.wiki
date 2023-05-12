@@ -36,7 +36,7 @@ Fuente: [moveit doc](https://moveit.picknik.ai/humble/doc/concepts/move_group.ht
 - _Planning Group_:
 
 ### Aprendiendo a crear el paquete MoveIt para un robot simple
-Para realizar esto, me he generado el URDF más simple del mundo, que tenga la forma aproximada de mi robot, es decir un RR.  
-Con esto, debería poder crear un robot muy simple para empezar.  Además puedo escalarlo y hacerlo grande ya que existe un bug conocido pero sin resolver en el asistente de configuración de MoveIt 2, que no permite hacer zoom ni tocar ninguna tecla, o el programa finaliza con una excepción de la librería Qt. Más adelante tendremos que ver como solucionamos este problema, ya que mi robot real es muy pequeño y apenas se ve lo que estás configurando.  
-Este es mi URDF simple:   
+Para realizar esto, voy a usar un robot simple que he encontrado en la [web](https://github.com/NPS-SRL/SPART/blob/master/URDF_models/SC_3DoF.urdf). He tenido que añadirle límites en los joints, para que el asistente lo pueda tomar y he añadido las máscaras de colisión para que pueda usarlas en el asistente más adelante.  
+Además puedo escalarlo y hacerlo grande ya que existe un bug conocido pero sin resolver en el asistente de configuración de MoveIt 2, que no permite hacer zoom ni tocar ninguna tecla, o el programa finaliza con una excepción de la librería Qt. Más adelante tendremos que ver como solucionamos este problema, ya que mi robot real es muy pequeño y apenas se ve lo que estás configurando.  
+
 
