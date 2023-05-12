@@ -36,7 +36,16 @@ Fuente: [moveit doc](https://moveit.picknik.ai/humble/doc/concepts/move_group.ht
 - _Planning Group_:
 
 ### Aprendiendo a crear el paquete MoveIt para un robot simple
-Para realizar esto, voy a usar un robot simple que he encontrado en la [web](https://github.com/NPS-SRL/SPART/blob/master/URDF_models/SC_3DoF.urdf). He tenido que añadirle límites en los joints, para que el asistente lo pueda tomar y he añadido las máscaras de colisión para que pueda usarlas en el asistente más adelante.  
-Además puedo escalarlo y hacerlo grande ya que existe un bug conocido pero sin resolver en el asistente de configuración de MoveIt 2, que no permite hacer zoom ni tocar ninguna tecla, o el programa finaliza con una excepción de la librería Qt. Más adelante tendremos que ver como solucionamos este problema, ya que mi robot real es muy pequeño y apenas se ve lo que estás configurando.  
+Para realizar esto, voy a usar un robot simple que he encontrado en la [web](https://github.com/NPS-SRL/SPART/blob/master/URDF_models/SC_3DoF.urdf). He tenido que añadirle límites en los joints, para que el asistente lo pueda tomar y he añadido las máscaras de colisión para que pueda usarlas en el asistente más adelante. Además he modificado el tamaño de los links y de la base con el fin de poder ver todo el robot bien en el asistente y para que se asemeje más al mio.  
+
+Así queda en el asistente:
+![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/1ba0c380-5d34-44a3-9030-f68ee58c34c8)
+
+Configurando por pasos:  
+
+
+- _Planning groups_: 
+
+Existe un bug conocido pero sin resolver en el asistente de configuración de MoveIt 2, que no permite hacer zoom ni tocar ninguna tecla, o el programa finaliza con una excepción de la librería Qt. Más adelante tendremos que ver como solucionamos este problema, ya que mi robot real es muy pequeño y apenas se ve lo que estás configurando.  
 
 
