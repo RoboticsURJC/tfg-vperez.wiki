@@ -18,13 +18,12 @@ Lanzo la demo con:
 Voy a ir poniendo las curiosidades y preguntas que me han ido surgiendo, así como las respuestas que con las que he dado.
 
 ### ¿Qué es _"Motion Planning"_ en RViz?
-Se trata del plugin de MoveIt para RViz. 
-
+Es el plugin de MoveIt! para RViz. Ofrece una serie de funcionalidades para poder controlar el robot con una interfaz gráfica sencilla. Además ofrece la posibilidad de usar distintos planificadores. Se tratan de planificadores generalistas, pero MoveIt se comunica con ellos de tal manera que sirven para resolver cinemáticas de robots.
 
 Fuente: [moveit2 doc](https://moveit.picknik.ai/humble/doc/concepts/motion_planning.html)  
-### Otros términos de la ventana del plugin
-- _"Robot Description"_:  
-- _"Planning Scene Topic"_:  
-- _"Robot Description"_:  
 
 ### ¿Qué es _"Move Group"_ en MoveIt?
+Se trata del nodo ROS central de MoveIt. Todos los componentes del sistema se comunican con el. Recibe la información de los sensores, actuadores, configuraciones, descripciones del robot etc.  
+Como resultado, publica en un topic un "Joint Trayectory Action" que será lo que nuestro controlador tiene que entender para poder controlar el robot.
+
+Fuente: [moveit doc](https://moveit.picknik.ai/humble/doc/concepts/move_group.html)
