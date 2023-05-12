@@ -42,18 +42,38 @@ Así queda en el asistente:
 ![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/1ba0c380-5d34-44a3-9030-f68ee58c34c8)
 
 #### Configurando por pasos:  
-- _Self collisions_: 
+Primero lanzo el asistente con:   
+`ros2 launch moveit_setup_assistant setup_assistant.launch.py`  
+Después le doy a crear un nuevo paquete y selecciono el .urdf o .xacro a utilizar. (Debe estar alojado en un directorio que sea un paquete de ROS, estar compilado y ser un workspace activo, de lo contrario el programa se cerrará solo y no sabrás porqué).
 
+- _Self collisions_: En este apartado se configuran las colisiones del robot consigo mismo. Esto es importante para que el planificador no trace una ruta a través de ti mismo y acabes rompiendo el robot. Te permite hacer a mano o automáticamente la matrix de colisiones (que links pueden colisionar con otros). 
+  1. La _sampling density_ y el porcentaje de colisiones los dejamos como están.
+  2. Le damos a _generate collision matrix_ y se generará automáticamente.
+
+- _Virtual joints_: Sirve para configurar una relación de links entre un link externo y la base del robot. Es útil para montarlo sobre una base móvil.
+  1. Le ponemos el nombre que queramos.
+  2. Elegimos como child el link de la base del robot y como parent ponemos el nombre del que será el link al que se conectará en un futuro.
+  3. El joint será de tipo fixed.
 
 - _Planning groups_: Nos permite definir nuestros grupos de articulaciones. El robot del tutorial tiene 3: uno del robot completo, otro del brazo y otro solo del actuador final. En este caso solo tenemos brazo.  
   1. Click en (Add Group) y le damos el nombre que queramos, en mi caso "arm"
   2. Seleccionamos un "_kinematic solver_" cualquiera (yo he elegido el primero). 
   3. Seleccionamos un "_group default planner_" cualquiera (yo he elegido el primero). 
+  4. Pulsamos sobre __Add kinematic chain__ y seleccionamos como base link al link de la base y como tip link al end-effector. En nuestro caso debería añadirse todo el brazo.
+  5. Luego añadimos todos los links y joints dando a editar sobre links y joints.
+  Deberíamos obtener:  
+  ![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/15e3f630-f63e-4dd4-bcf5-b72521305255)
 
-Deberíamos obtener:  
-![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/15e3f630-f63e-4dd4-bcf5-b72521305255)
+- _Robot poses_ : Aquí se definen unas posiciones base que puede tener el robot: pinzas abiertas o cerradas, una posición de reposo, o una posición de home. Tendremos que definir las posiciones moviendo cada joint. Es sencillo.
 
-- Bla
+- _End effector__: Aquí añadiremos el end-effector poniendo como parent link el propio link del end-effector y como grupo el del brazo creado antes.
+-_Passive links_: de momento vamos a pasar de esta configuración ya que no tenemos links pasivos.
+
+A las demás opciones le damos que lo cree automáticamente y le damos a crear el paquete.   
+Como vemos se ha creado en la ruta que le hemos dado:  
+
+![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/1baf1ae2-5231-44c2-a4ed-3390ad52b0e6)  
+
 Existe un bug conocido pero sin resolver en el asistente de configuración de MoveIt 2, que no permite hacer zoom ni tocar ninguna tecla, o el programa finaliza con una excepción de la librería Qt. Más adelante tendremos que ver como solucionamos este problema, ya que mi robot real es muy pequeño y apenas se ve lo que estás configurando.  
 
 
