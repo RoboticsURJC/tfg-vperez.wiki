@@ -66,7 +66,7 @@ Después le doy a crear un nuevo paquete y selecciono el .urdf o .xacro a utiliz
 
 - _Robot poses_ : Aquí se definen unas posiciones base que puede tener el robot: pinzas abiertas o cerradas, una posición de reposo, o una posición de home. Tendremos que definir las posiciones moviendo cada joint. Es sencillo.
 
-- _End effector__: Aquí añadiremos el end-effector poniendo como parent link el propio link del end-effector y como grupo el del brazo creado antes.
+- _End effector__: Aquí añadiremos el end-effector poniendo como parent link el propio link del end-effector y no ponemos grupo.
 -_Passive links_: de momento vamos a pasar de esta configuración ya que no tenemos links pasivos.
 
 A las demás opciones le damos que lo cree automáticamente y le damos a crear el paquete.   
@@ -74,6 +74,13 @@ Como vemos se ha creado en la ruta que le hemos dado:
 
 ![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/1baf1ae2-5231-44c2-a4ed-3390ad52b0e6)  
 
+
+Consideraciones:
+- En el urdf hay que poner todos los números como Doubles y no como enteros ya que si no se quejan algunos planificadores.
+- Si usas joints virtuales recuerda que necesitarán que exista ese parent, de lo contrario no funcionará.
+
 Existe un bug conocido pero sin resolver en el asistente de configuración de MoveIt 2, que no permite hacer zoom ni tocar ninguna tecla, o el programa finaliza con una excepción de la librería Qt. Más adelante tendremos que ver como solucionamos este problema, ya que mi robot real es muy pequeño y apenas se ve lo que estás configurando.  
 
+Si todo lo hemos hecho bien, que no sale a la primera nunca, podremos hacer uso de nuestro robot en moveit. Por ejemplo he probado a ponerle dos posiciones a mano y que resuelva la cinemática:  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/4271aaae67802d3e3eb0301bc3acde21b4bd1d8c/img/firstRobotMoveit.gif)  
 
