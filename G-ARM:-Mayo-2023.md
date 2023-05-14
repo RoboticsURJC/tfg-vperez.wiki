@@ -85,4 +85,9 @@ Si todo lo hemos hecho bien, que no sale a la primera nunca, podremos hacer uso 
 Una vez que sabemos como crear un paquete de MoveIt, vamos a hacerlo con el robot real. Como ya expliqué anteriormente, hay que generar un URDF a partir de ficheros (.dae) para que el aspecto visual sea excelente.  
 Primero vamos a generar el URDF de nuestro robot, considerando los sistemas de referencias similares al Denavit-Hartemberg calculado anteriormente.  Es fácil hacer los 3 grados de libertad sin hacer los paralelogramos. Así queda el URDF del robot por el momento:   
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/b39bf9308ab82a41eb7a9f398da728b1fd6a0e06/img/rviz_g_arm_simple.png)   
-![](https://github.com/RoboticsURJC/tfg-vperez/blob/6a03f0b65c705d1de453d4baac30642484b5ba73/img/GIF_rviz_simple_garm.gif)
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/6a03f0b65c705d1de453d4baac30642484b5ba73/img/GIF_rviz_simple_garm.gif)  
+  
+### Colisiones
+Algo muy importante para que se pueda implementar en MoveIt, es que el URDF tenga definido la máscara de colisión de cada link.  
+Hay varias maneras de definir las máscaras de colisión, una de ellas es usando una malla de tipo STL. Son ligeras y no es muy complejo de calcular para el analizador de colisiones. Además es fácil de crear ya que solo hace falta exportarlo en formato STL lo que ya teníamos. Otra opción es englobar la pieza en una caja o un cilindro de unas dimensiones tales que toda la pieza quede contenida en él. Es un poco más laborioso pero es muy rápido de computar. Para un robot de 5 o 6 DOF es mucho mejor usar mallas ya que el propio robot puede colisionar con él mismo fácilmente. En nuestro caso al solo tener 3DOF y por su forma, no colisiona consigo mismo. Solo colisionaría con los elementos de la escena, por lo que creo que no habría gran diferencia en cuanto a funcionalidad pero si en cuanto a rendimiento. Es por esto que lo voy a hacer a partir de bloques y cilindros.  
+Una vez definidas las máscaras de colisión quedaría así:  
