@@ -32,9 +32,6 @@ Como resultado, publica en un topic un "Joint Trayectory Action" que será lo qu
 
 Fuente: [moveit doc](https://moveit.picknik.ai/humble/doc/concepts/move_group.html)
 
-### Otra terminología:
-- _Planning Group_:
-
 ### Aprendiendo a crear el paquete MoveIt para un robot simple
 Para realizar esto, voy a usar un robot simple que he encontrado en la [web](https://github.com/NPS-SRL/SPART/blob/master/URDF_models/SC_3DoF.urdf). He tenido que añadirle límites en los joints, para que el asistente lo pueda tomar y he añadido las máscaras de colisión para que pueda usarlas en el asistente más adelante. Además he modificado el tamaño de los links y de la base con el fin de poder ver todo el robot bien en el asistente y para que se asemeje más al mio.  
 
@@ -67,7 +64,7 @@ Después le doy a crear un nuevo paquete y selecciono el .urdf o .xacro a utiliz
 - _Robot poses_ : Aquí se definen unas posiciones base que puede tener el robot: pinzas abiertas o cerradas, una posición de reposo, o una posición de home. Tendremos que definir las posiciones moviendo cada joint. Es sencillo.
 
 - _End effector__: Aquí añadiremos el end-effector poniendo como parent link el propio link del end-effector y no ponemos grupo.
--_Passive links_: de momento vamos a pasar de esta configuración ya que no tenemos links pasivos.
+- _Passive links_: de momento vamos a pasar de esta configuración ya que no tenemos links pasivos.
 
 A las demás opciones le damos que lo cree automáticamente y le damos a crear el paquete.   
 Como vemos se ha creado en la ruta que le hemos dado:  
