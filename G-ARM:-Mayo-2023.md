@@ -82,3 +82,6 @@ Si todo lo hemos hecho bien, que no sale a la primera nunca, podremos hacer uso 
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/4271aaae67802d3e3eb0301bc3acde21b4bd1d8c/img/firstRobotMoveit.gif)  
 
 ## G-Arm en ROS 2
+Una vez que sabemos como crear un paquete de MoveIt, vamos a hacerlo con el robot real. Como ya expliqué anteriormente, hay que generar un URDF a partir de ficheros (.dae) para que el aspecto visual sea excelente.  
+Primero vamos a generar el URDF de nuestro robot, considerando los sistemas de referencias similares al Denavit-Hartemberg calculado anteriormente.  Es fácil hacer los 3 grados de libertad sin hacer los paralelogramos. Así queda el URDF del robot por el momento:   
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/b39bf9308ab82a41eb7a9f398da728b1fd6a0e06/img/rviz_g_arm_simple.png)   
