@@ -91,3 +91,6 @@ Primero vamos a generar el URDF de nuestro robot, considerando los sistemas de r
 Algo muy importante para que se pueda implementar en MoveIt, es que el URDF tenga definido la máscara de colisión de cada link.  
 Hay varias maneras de definir las máscaras de colisión, una de ellas es usando una malla de tipo STL. Son ligeras y no es muy complejo de calcular para el analizador de colisiones. Además es fácil de crear ya que solo hace falta exportarlo en formato STL lo que ya teníamos. Otra opción es englobar la pieza en una caja o un cilindro de unas dimensiones tales que toda la pieza quede contenida en él. Es un poco más laborioso pero es muy rápido de computar. Para un robot de 5 o 6 DOF es mucho mejor usar mallas ya que el propio robot puede colisionar con él mismo fácilmente. En nuestro caso al solo tener 3DOF y por su forma, no colisiona consigo mismo. Solo colisionaría con los elementos de la escena, por lo que creo que no habría gran diferencia en cuanto a funcionalidad pero si en cuanto a rendimiento. Es por esto que lo voy a hacer a partir de bloques y cilindros.  
 Una vez definidas las máscaras de colisión quedaría así:  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/8548c6b52d442a18308132a003ff78dc074b0918/img/GIF_rviz_simple_collisions.gif)  
+
+  
