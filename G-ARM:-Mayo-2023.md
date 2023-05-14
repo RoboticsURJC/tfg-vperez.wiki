@@ -84,3 +84,4 @@ Existe un bug conocido pero sin resolver en el asistente de configuración de Mo
 Si todo lo hemos hecho bien, que no sale a la primera nunca, podremos hacer uso de nuestro robot en moveit. Por ejemplo he probado a ponerle dos posiciones a mano y que resuelva la cinemática:  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/4271aaae67802d3e3eb0301bc3acde21b4bd1d8c/img/firstRobotMoveit.gif)  
 
+## G-Arm en ROS 2
