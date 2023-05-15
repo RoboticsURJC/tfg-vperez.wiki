@@ -93,4 +93,10 @@ Hay varias maneras de definir las máscaras de colisión, una de ellas es usando
 Una vez definidas las máscaras de colisión quedaría así:  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/8548c6b52d442a18308132a003ff78dc074b0918/img/GIF_rviz_simple_collisions.gif)  
 
+### Creando los paralelogramos
+
+Aquí es usando un solo joint mimic (sabía de antemano gracias a DH que necesitaba 2):  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/8c38b0ee178bfb5d0546c4f2af2e7ab547bb9626/img/GIF_rviz_end_effector_mimic_bad_working.gif)  
   
+Así es como he logrado que siempre sea paralelo al suelo, como ocurre con el robot real:  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/8c38b0ee178bfb5d0546c4f2af2e7ab547bb9626/img/GIF_rviz_end_effector_mimic.gif)  
