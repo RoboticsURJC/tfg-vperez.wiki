@@ -98,6 +98,12 @@ Esta es la parte más compleja del URDF. Salvo el end-effector, el resto en el m
 
 Aquí es usando un solo joint mimic (sabía de antemano gracias a DH que necesitaba 2):  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/8c38b0ee178bfb5d0546c4f2af2e7ab547bb9626/img/GIF_rviz_end_effector_mimic_bad_working.gif)  
-  
+Como vemos anula bien la rotación del primer link, pero no la del segundo.   
+#### Solución:  
+Se me ha ocurrido usar dos joints mimics, siendo uno intermedio con un link invisible. El funcionamiento es:  
+
+``` 
+base-> [joint1] -> motores -> [joint2] -> link1 -> [joint3] -> link2 -> [joint mimic inverso joint2] -> link_invisible -> [joint mimic inverso joint3] -> end_effector
+```
 Así es como he logrado que siempre sea paralelo al suelo, como ocurre con el robot real:  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/8c38b0ee178bfb5d0546c4f2af2e7ab547bb9626/img/GIF_rviz_end_effector_mimic.gif)  
