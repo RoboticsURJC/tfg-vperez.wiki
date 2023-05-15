@@ -94,6 +94,7 @@ Una vez definidas las máscaras de colisión quedaría así:
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/8548c6b52d442a18308132a003ff78dc074b0918/img/GIF_rviz_simple_collisions.gif)  
 
 ### Creando los paralelogramos
+Esta es la parte más compleja del URDF. Salvo el end-effector, el resto en el mundo digital es solo estético y para colisiones ya que las dinámicas se pueden conseguir con la primera cadena cinemática. En la vida real sirven para mantener el end-effector paralelo al suelo. Como ya conté en meses pasados, URDF NO soporta cadenas cinemáticas cerradas por lo que nos tenemos que apañar con joints mimicos y links invisibles.  
 
 Aquí es usando un solo joint mimic (sabía de antemano gracias a DH que necesitaba 2):  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/8c38b0ee178bfb5d0546c4f2af2e7ab547bb9626/img/GIF_rviz_end_effector_mimic_bad_working.gif)  
