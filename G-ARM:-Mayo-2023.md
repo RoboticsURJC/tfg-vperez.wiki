@@ -105,5 +105,11 @@ Se me ha ocurrido usar dos joints mimics, siendo uno intermedio con un link invi
 ``` 
 base-> [joint1] -> motores -> [joint2] -> link1 -> [joint3] -> link2 -> [joint mimic inverso joint2] -> link_invisible -> [joint mimic inverso joint3] -> end_effector
 ```
+^
+(Esto está desactualizado ya que se mejoró más adelante).  
+
 Así es como he logrado que siempre sea paralelo al suelo, como ocurre con el robot real:  
-![](https://github.com/RoboticsURJC/tfg-vperez/blob/8c38b0ee178bfb5d0546c4f2af2e7ab547bb9626/img/GIF_rviz_end_effector_mimic.gif)  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/8c38b0ee178bfb5d0546c4f2af2e7ab547bb9626/img/GIF_rviz_end_effector_mimic.gif)   
+
+### Problema acople angular entre link1 y link2
+Haciendo pruebas me di cuenta 
