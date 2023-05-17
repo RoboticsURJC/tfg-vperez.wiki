@@ -104,12 +104,22 @@ Se me ha ocurrido usar dos joints mimics, siendo uno intermedio con un link invi
 
 ``` 
 base-> [joint1] -> motores -> [joint2] -> link1 -> [joint3] -> link2 -> [joint mimic inverso joint2] -> link_invisible -> [joint mimic inverso joint3] -> end_effector
-```
-^
+```  
 (Esto está desactualizado ya que se mejoró más adelante).  
 
 Así es como he logrado que siempre sea paralelo al suelo, como ocurre con el robot real:  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/8c38b0ee178bfb5d0546c4f2af2e7ab547bb9626/img/GIF_rviz_end_effector_mimic.gif)   
 
 ### Problema acople angular entre link1 y link2
-Haciendo pruebas me di cuenta 
+Haciendo pruebas me di cuenta de que en el robot real el joint físico entre el link1 y el link2 (brazos del robot), en realidad es pasivo y no es el llamado joint3 como pensaba. Por lo que la dinámica no era la real. Había hecho un URDF con los 3 grados de libertad desacoplados. Pero la realidad es que el ángulo entre link1 y link2 es consecuencia de la acción de dos motores por lo que no se puede definir como yo lo estaba haciendo, y la rótula es un link pasivo.  
+#### Solución:
+Me costó dar con la solución pero gracias a que anteriormente había hecho que el end-effector fuese paralelo al suelo, di con ella. El comportamiento es similar, utilizar links y joints invisibles intermedios con el comportamiento "mimic". En mi caso la expresión que define el ángulo del codo es: (j3-j2).
+En URDF usando el componente de joint "mimic" no puede moverse al son de dos padres. Por lo que hace falta hacer dos joints, uno intermedio y el real. Para realizar esta operación de resta, lo que hago es hacer un primer joint con un link invisible que copie el ángulo del joint 3 (multiplicador=1).   
+```angulo joint_intermedio = angulo joint3 [link1->link_intermedio]```   
+Después hago la resta, es decir un joint que este unido al anterior pero que haga un mimic del joint 2 con multiplicador negativo (multiplicador=-1).   
+```angulo joint_nuevo = angulo joint_intermedio - angulo joint2 [link_intermedio->link_2]```    
+Conclusión:  
+Es costoso de hacer pero el resultado es fidedigno a la realidad, que es lo importante. Realizar todos los paralelogramos supondrá hacer joints intermedios mimicos por dosier, pero es viable.  
+Aquí dejo una prueba del comportamiento correcto del nuevo modelo URDF:  
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/c6cb80a5539e3415a9dde81939468c9d3514b809/img/GIF_rviz_desacoupled.gif)  
+
