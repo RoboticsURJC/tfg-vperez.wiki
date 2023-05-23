@@ -123,5 +123,6 @@ Es costoso de hacer pero el resultado es fidedigno a la realidad, que es lo impo
 Aquí dejo una prueba del comportamiento correcto del nuevo modelo URDF:  
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/c6cb80a5539e3415a9dde81939468c9d3514b809/img/GIF_rviz_desacoupled.gif)  
 ### Añadiendo el resto de links y joints pasivos
-Es una tarea muy tediosa pero gracias a este tipo de joints que añadieron a partir de ROS Groovy, se puede implementar.  
+Es una tarea muy tediosa pero gracias a este tipo de joints que añadieron a partir de ROS Groovy, se puede implementar.   
+![](https://github.com/RoboticsURJC/tfg-vperez/blob/e616d40001e38e71196b8d926aa001bc0bb013cd/img/GIF_URDF_visual_complete.gif)  
 
