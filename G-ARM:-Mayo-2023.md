@@ -127,5 +127,9 @@ Es una tarea muy tediosa pero gracias a este tipo de joints que añadieron a par
     
 ![](https://github.com/RoboticsURJC/tfg-vperez/blob/e616d40001e38e71196b8d926aa001bc0bb013cd/img/GIF_URDF_visual_complete.gif)  
 ### Colisiones para estos links "estéticos"
+He llegado a la conclusión de que la mayor parte de las colisiones deberían ser lo más ajustadas al modelo. Los rectángulos no se adaptan lo suficientemente bien y no podemos hacer colisiones precisas del brazo con los límites de cada articulación (útil para evitar daños contra si mismo). 
+Es por esto que voy a usar mallas STL. 
+Para ello, abrimos los .dae en FreeCAD y lo re-exportamos como STL.
+Es muy importante añadir: scale="0.001 0.001 0.001" en el apartado de la geometría de colisión para que la malla STL se escale a un 1% ya que por defecto, como STL no contiene una escala de medida en mm, hay que reducir el tamaño. Si no lo hacemos veremos una malla enorme en el Rviz.
 
 
