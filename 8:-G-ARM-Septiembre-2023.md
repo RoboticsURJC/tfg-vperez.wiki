@@ -19,3 +19,5 @@ Añadiendo la siguiente línea utiliza una acción llamada move_action del propi
 Pero obtengo este error:
 ![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/360ee687-4630-4837-9f08-92eb13f3530b)
 (Esa acción existe por lo que no sé cuál es el problema)
+Buscando en los resultados que puede devolver una acción, este significa: _# The goal was terminated by the action server without an external request. -> int8 STATUS_ABORTED   = 6._
+
