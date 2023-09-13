@@ -2,3 +2,7 @@ Tras 3 meses de escritura de la memoria del TFG, se retoma esta WIKI debido a qu
 ### Guía DIY  
 Realmente no supuso mayor problema ya que todos los recursos están en este repositorio. Solamente hizo falta aclarar bien los pasos y concretar las rutas en las que se encuentran los recursos y el software del que dependen.
 ### Ejemplo de uso en la asignatura de Robótica Industrial
+El objetivo se estableció con Julio Lora. Consta en realizar una trayectoria (con algo en la punta del robot) para simular una operación de soldadura. 
+Para esto pensé que lo ideal es utilizar Moveit ya que te resuelve las cinemáticas y te permite visualizar todo en el ordenador. Pero he tenido problemas al utilizar la API de programación que proporcionan. Primeramente, probé con Python. Resulta que no está totalmente funcional a día de hoy en Moveit2 (Para ROS1 sí) pero existe un paquete llamado [Pymoveit2](https://github.com/AndrejOrsula/pymoveit2). Tras instalarlo 
+de fuentes en mi workspace no he conseguido hacerlo funcionar. Obtengo el siguiente error:
+
