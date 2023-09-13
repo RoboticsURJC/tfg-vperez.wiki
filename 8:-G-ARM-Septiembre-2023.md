@@ -14,3 +14,8 @@ Por lo visto no está usando el nombre de mi controlador, el necesita otro. ¿C�
 Añadiendo esto último, le digo que utilice este servicio (que si existe). Ahora no se mueve el robot en el Rviz pero no saca ningún error.
 ![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/0b3d227c-9089-493a-9372-b415a21a64e9)
 En el Rviz aparece como parpadeante. Quizás si se quiera mover pero el plugin de Rviz no le esté dejando.
+Añadiendo la siguiente línea utiliza una acción llamada move_action del propio moveit.
+![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/6c3345e3-df57-47c8-afc2-1e344dffb59b)
+Pero obtengo este error:
+![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/360ee687-4630-4837-9f08-92eb13f3530b)
+
