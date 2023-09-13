@@ -1,1 +1,4 @@
-s
+Tras 3 meses de escritura de la memoria del TFG, se retoma esta WIKI debido a que se ha decidido incluir dos anexos a la memoria en los cuales es necesario realizar más desarrollo. El primero consiste en realizar una guía sencilla DIY para que siguiendo unos pasos puedas acceder a todos los recursos y montar tu propio robot G-Arm. El segundo consiste en un ejemplo de uso de este robot en la asignatura de Robótica Industrial de mi carrera.
+### Guía DIY  
+Realmente no supuso mayor problema ya que todos los recursos están en este repositorio. Solamente hizo falta aclarar bien los pasos y concretar las rutas en las que se encuentran los recursos y el software del que dependen.
+### Ejemplo de uso en la asignatura de Robótica Industrial
