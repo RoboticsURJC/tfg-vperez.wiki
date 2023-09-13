@@ -6,3 +6,8 @@ El objetivo se estableció con Julio Lora. Consta en realizar una trayectoria (c
 Para esto pensé que lo ideal es utilizar Moveit ya que te resuelve las cinemáticas y te permite visualizar todo en el ordenador. Pero he tenido problemas al utilizar la API de programación que proporcionan. Primeramente, probé con Python. Resulta que no está totalmente funcional a día de hoy en Moveit2 (Para ROS1 sí) pero existe un paquete llamado [Pymoveit2](https://github.com/AndrejOrsula/pymoveit2). Tras instalarlo 
 de fuentes en mi workspace no he conseguido hacerlo funcionar. Obtengo el siguiente error:
 
+
+
+![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/5b76f860-6273-464e-a0f3-f6d95c239a03)
+
+
