@@ -11,3 +11,5 @@ de fuentes en mi workspace no he conseguido hacerlo funcionar. Obtengo el siguie
 ![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/5b76f860-6273-464e-a0f3-f6d95c239a03)
 
 Por lo visto no está usando el nombre de mi controlador, el necesita otro. ¿Cómo puedo cambiarlo?
+Añadiendo esto último, le digo que utilice este servicio (que si existe). Ahora no se mueve el robot en el Rviz pero no saca ningún error.
+![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/0b3d227c-9089-493a-9372-b415a21a64e9)
