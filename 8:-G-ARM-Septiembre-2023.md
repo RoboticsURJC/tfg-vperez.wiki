@@ -21,3 +21,8 @@ Pero obtengo este error:
 (Esa acción existe por lo que no sé cuál es el problema)
 Buscando en los resultados que puede devolver una acción, este significa: _# The goal was terminated by the action server without an external request. -> int8 STATUS_ABORTED   = 6._
 
+
+![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/ba48e91b-1370-46a7-aa1e-7f6941c4c0d7)
+
+
+
