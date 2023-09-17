@@ -32,3 +32,11 @@ Buscando en los resultados que puede devolver una acción, este significa: _# Th
 
 ![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/d6508d43-49ca-4cf1-9f67-d00fcec19d6a)
 
+![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/137e645a-2b93-4801-a60d-3a284b1ec552)
+
+Si retiro el joint3 (el unico no directo en esa rama de la cadena) si la construye pero falla al tratar de resolverlo ya que depende de joint3. Como se ve, con esto si se pone el Marcador visual del Rviz sobre el end-effector pero al tratar de moverlo con la mano, se cierra el programa (depende de un joint no existente).
+![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/08245202-dae0-40e4-9cdf-23c960b9ff02)
+
+
+
+
