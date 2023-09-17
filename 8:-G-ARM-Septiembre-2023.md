@@ -24,5 +24,10 @@ Buscando en los resultados que puede devolver una acción, este significa: _# Th
 
 ![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/ba48e91b-1370-46a7-aa1e-7f6941c4c0d7)
 
+![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/7a8b4d1f-0051-4d7d-8a36-b3f704d9c06c)
+
+![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/d7f1cbc9-ab52-4770-9054-072967178959)
+
+![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/9c0a09aa-4744-43fa-bf49-907b1b062260)
 
 
