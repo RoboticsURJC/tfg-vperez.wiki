@@ -44,3 +44,5 @@ Si retiro el joint3 (el unico no directo en esa rama de la cadena) si la constru
 ![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/ef8e2033-b666-4832-b659-f6d02cd1b34b)
 
 ![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/1c53193e-1100-4d32-a2b0-27d0a88ab3b8)
+
+![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/c2e40f24-5c13-4447-834d-2528296b814f)
