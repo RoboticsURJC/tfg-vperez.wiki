@@ -46,13 +46,14 @@ Yo realicé mi robot URDF idéntico al real, donde cada joint estaba en el sitio
 ![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/9842105a-1694-48b8-8c73-cc6bbfd0b62a)  
 Tras casi tirar la toalla, se me ocurrió la siguiente idea: Intercambiar los nombres del joint3 y uno de sus mimícos (aquel con multiplicador igual a 1 positivo). En principio solo esto debería engañar a Moveit y así tener los 3DOF dentro de la misma cadena y comportarse igual que el robot real. En el 
 siguiente dibujo se muestra:
-
+![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/b02ac6ea-96c0-4b29-85f1-7d722211b30e)  
 
 Funcionó! Ya no está el error y puedo mover la cabeza del robot a mano.
 ![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/8da41116-f06f-4148-b85b-870f053ea60d)  
 
-![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/ef8e2033-b666-4832-b659-f6d02cd1b34b)
+![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/ef8e2033-b666-4832-b659-f6d02cd1b34b)  
 
+Peeeero... Seguía abortando el plan hecho en el código de C++, aunque al menos ahora lo aceptaba rápido. Vi en la terminal del launcher este error:
 ![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/1c53193e-1100-4d32-a2b0-27d0a88ab3b8)
 
 ![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/c2e40f24-5c13-4447-834d-2528296b814f)
