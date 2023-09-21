@@ -57,3 +57,6 @@ Peeeero... Seguía abortando el plan hecho en el código de C++, aunque al menos
 ![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/1c53193e-1100-4d32-a2b0-27d0a88ab3b8)
 
 ![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/c2e40f24-5c13-4447-834d-2528296b814f)
+
+
+![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/1c2f9ac6-8736-4175-b9e9-ed0e6f4b2753)
