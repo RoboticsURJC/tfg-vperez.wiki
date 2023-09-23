@@ -62,5 +62,16 @@ Finalmente, la solución fue encontrada! Al añadir position_only_ik: True en el
 
 El siguiente paso que se ha llevado a cabo es implementar un programa en python usando Pymoveit2 para moverse a lo largo de unos puntos. Esto es realmente sencillo y a funcionado a la perfección. 
 
-Peeeero... ha surgido un nuevo problema. Algunos puntos llega a ellos pero no es capaz de alcanzarlos/salir de ellos. Esta vez la solución se encontró más rápido: cambiar el parámetro execute_via_moveit a False en la configuración de pymoveit2. Ahora no solo alcanza todos los puntos posibles sino que lo hace muy rápido y en la terminal de Rviz se ve el progreso sin problemas.
+Peeeero... ha surgido un nuevo problema. Algunos puntos llega a ellos pero no es capaz de alcanzarlos/salir de ellos. Esta vez la solución se encontró más rápido: cambiar el parámetro execute_via_moveit a False en la configuración de pymoveit2. Ahora no solo alcanza todos los puntos posibles sino que lo hace muy rápido y en la terminal de Rviz se ve el progreso sin problemas.  
+  
+Para hacer las pruebas generé un programa en python que genera polígonos y devuelve sus puntos para posteriormente trazarlos con el robot. Aquí abajo dejo el cuadrado y el corazón (uno de pocos puntos y otro de muchos):
+
+
+El resultado es excepcional, tan es así que el robot real realiza lo mismo y resulta en un dibujo perfecto:
+
+
+
+
+En este punto concluye este trabajo de fin de grado que tantos dolores de cabeza me ha dado y que se ha ganado mi **CORAZÓN**. La cantidad de cosas que he aprendido durante este proyecto no tienen precio. Una experiencia dura pero muy gratificante que quedará para la posteridad y servirá a muchos estudiantes a realizar proyectos y aprender tanto como yo he aprendido con él. Aquí despido esta Wiki con amor, Vidal.
+
 
