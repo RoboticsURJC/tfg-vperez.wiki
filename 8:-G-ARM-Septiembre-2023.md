@@ -58,5 +58,9 @@ Peeeero... Seguía abortando el plan hecho en el código de C++, aunque al menos
 
 ![image](https://github.com/RoboticsURJC/tfg-vperez/assets/56694109/c2e40f24-5c13-4447-834d-2528296b814f)
 
-Finalmente, 
+Finalmente, la solución fue encontrada! Al añadir position_only_ik: True en el kinematics.yaml y aumentando los tiempos e iteraciones del solver en ese mismo fichero ya si podía alcanzar las posiciones sin problema. Aunque el comentario de error del launcher persiste, no afecta en nada al funcionamiento final.
+
+El siguiente paso que se ha llevado a cabo es implementar un programa en python usando Pymoveit2 para moverse a lo largo de unos puntos. Esto es realmente sencillo y a funcionado a la perfección. 
+
+Peeeero... ha surgido un nuevo problema. Algunos puntos llega a ellos pero no es capaz de alcanzarlos/salir de ellos. Esta vez la solución se encontró más rápido: cambiar el parámetro execute_via_moveit a False en la configuración de pymoveit2. Ahora no solo alcanza todos los puntos posibles sino que lo hace muy rápido y en la terminal de Rviz se ve el progreso sin problemas.
 
