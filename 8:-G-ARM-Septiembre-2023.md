@@ -71,7 +71,7 @@ El resultado es excepcional, tan es así que el robot real realiza lo mismo y re
 
 
 
-
+# FIN
 En este punto concluye este trabajo de fin de grado que tantos dolores de cabeza me ha dado y que se ha ganado mi **CORAZÓN**. La cantidad de cosas que he aprendido durante este proyecto no tienen precio. Una experiencia dura pero muy gratificante que quedará para la posteridad y servirá a muchos estudiantes a realizar proyectos y aprender tanto como yo he aprendido con él. Aquí despido esta Wiki con amor, Vidal.
 
 
